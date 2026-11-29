@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:03:45+01:00",
+ "updated": "2026-11-29T18:02:57+01:00",
  "resultsLabel": "Sa 28.11. / Nacht auf So",
  "results": [
   {
@@ -70,6 +70,14 @@
    "text": "Die Knicks sind nach der Niederlage gegen Miami im Cup ausgeschieden, Memphis hat das Viertelfinale erreicht"
   },
   {
+   "tag": "Warriors",
+   "text": "Stephen Curry macht in der Reha laut Golden State gute Fortschritte, ein Comeback rückt näher"
+  },
+  {
+   "tag": "Pistons",
+   "text": "Detroit muss womöglich länger auf Cade Cunningham verzichten, er soll sich zunächst auskurieren"
+  },
+  {
    "tag": "Meilenstein",
    "text": "Kevin Durant knackt als fünfter Spieler der NBA-Geschichte die Marke von 33.000 Karrierepunkten"
   },
@@ -84,14 +92,6 @@
   {
    "tag": "Comeback",
    "text": "Dylan Harper und De'Aaron Fox sind bei den Spurs nach ihren Verletzungen zurück"
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Josh Giddey fehlte den Bulls gegen Indiana mit Knöchelbeschwerden, Chicago gewann trotzdem 108:107"
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Stephen Curry fällt bei den Warriors weiter aus, Golden State sucht ohne ihn nach Rhythmus im Angriff"
   },
   {
    "tag": "Ergebnis",
@@ -531,6 +531,54 @@
    "away": "Houston Rockets",
    "home": "LA Clippers",
    "iso": "2026-12-11T03:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Milwaukee Bucks",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-12T22:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Charlotte Hornets",
+   "home": "Washington Wizards",
+   "iso": "2026-12-13T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Philadelphia 76ers",
+   "iso": "2026-12-13T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Cleveland Cavaliers",
+   "iso": "2026-12-13T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Miami Heat",
+   "iso": "2026-12-13T01:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "home": "Phoenix Suns",
+   "iso": "2026-12-13T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Utah Jazz",
+   "iso": "2026-12-13T02:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Portland Trail Blazers",
+   "iso": "2026-12-13T03:00:00Z",
    "tv": []
   }
  ],
@@ -1732,7 +1780,7 @@
     -124
    ]
   ],
-  "updated": "2026-11-29T06:03:45+01:00",
+  "updated": "2026-11-29T18:02:57+01:00",
   "rosters": {
    "Gladiators Trier": [
     {
@@ -4399,7 +4447,7 @@
    },
    {
     "tag": "WM 2027",
-    "text": "Neben Deutschland lösten am Freitag auch Frankreich, Kroatien, Polen und Australien ihr WM-Ticket"
+    "text": "Neben Deutschland lösten am Freitag auch Frankreich, Kroatien, Polen und Australien ihr WM-Ticket, am Sonntag folgte Neuseeland"
    }
   ],
   "results": [
@@ -4506,7 +4554,7 @@
     -20
    ]
   ],
-  "updated": "2026-11-29T06:03:45+01:00",
+  "updated": "2026-11-29T18:02:57+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -5443,42 +5491,63 @@
     "table": [
      [
       "Australien",
-      9,
+      10,
       0,
-      271
+      300
      ],
      [
       "Neuseeland",
-      7,
+      8,
       2,
-      179
+      212
+     ],
+     [
+      "Iran",
+      6,
+      4,
+      53
      ],
      [
       "Philippinen",
       5,
-      4,
-      40
+      5,
+      27
      ],
      [
       "Jordanien",
       5,
-      4,
-      77
-     ],
-     [
-      "Iran",
       5,
-      4,
-      40
+      48
      ],
      [
       "Syrien",
       2,
-      7,
-      -224
+      8,
+      -257
      ]
     ],
     "results": [
+     {
+      "away": "Australien",
+      "home": "Jordanien",
+      "as": 99,
+      "hs": 70,
+      "note": "So 29.11."
+     },
+     {
+      "away": "Philippinen",
+      "home": "Iran",
+      "as": 72,
+      "hs": 85,
+      "note": "So 29.11."
+     },
+     {
+      "away": "Neuseeland",
+      "home": "Syrien",
+      "as": 116,
+      "hs": 83,
+      "note": "So 29.11."
+     },
      {
       "away": "Neuseeland",
       "home": "Jordanien",
@@ -5545,21 +5614,6 @@
     ],
     "games": [
      {
-      "away": "Neuseeland",
-      "home": "Syrien",
-      "iso": "2026-11-29T06:00:00Z"
-     },
-     {
-      "away": "Philippinen",
-      "home": "Iran",
-      "iso": "2026-11-29T09:00:00Z"
-     },
-     {
-      "away": "Australien",
-      "home": "Jordanien",
-      "iso": "2026-11-29T12:00:00Z"
-     },
-     {
       "away": "Syrien",
       "home": "Australien",
       "date": "Fr 26.02.2027 · Uhrzeit offen"
@@ -5598,9 +5652,9 @@
     "table": [
      [
       "Japan",
-      7,
+      8,
       2,
-      134
+      145
      ],
      [
       "Libanon",
@@ -5621,19 +5675,26 @@
       21
      ],
      [
+      "Katar",
+      4,
+      6,
+      -78
+     ],
+     [
       "Saudi-Arabien",
       4,
       5,
       -24
-     ],
-     [
-      "Katar",
-      4,
-      5,
-      -67
      ]
     ],
     "results": [
+     {
+      "away": "Japan",
+      "home": "Katar",
+      "as": 84,
+      "hs": 73,
+      "note": "So 29.11."
+     },
      {
       "away": "China",
       "home": "Saudi-Arabien",
@@ -5699,11 +5760,6 @@
      }
     ],
     "games": [
-     {
-      "away": "Japan",
-      "home": "Katar",
-      "iso": "2026-11-29T13:00:00Z"
-     },
      {
       "away": "Südkorea",
       "home": "Saudi-Arabien",
@@ -6057,7 +6113,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 29.11.2026 früh (seit den Spielen vom 27.11.2026 keine weiteren Ergebnisse), Tabellen inkl. der Ergebnisse aus der 1. Runde. Quellen: sportschau.de, fiba.basketball, olympics.com."
+  "groupsNote": "Stand 29.11.2026, 18 Uhr (neu: vier Asien-Ergebnisse vom 29.11.; Europa-Spiele vom 29.11. liefen beim Update noch), Tabellen inkl. der Ergebnisse aus der 1. Runde. Quellen: sportschau.de, fiba.basketball, olympics.com."
  },
  "rosters": {
   "Atlanta Hawks": [
