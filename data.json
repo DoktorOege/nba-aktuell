@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:08:28+01:00",
+ "updated": "2026-11-30T18:01:50+01:00",
  "resultsLabel": "So 29.11. / Nacht auf Mo",
  "results": [
   {
@@ -132,7 +132,7 @@
   },
   {
    "tag": "Statistik",
-   "text": "Giannis Antetokounmpo kam erstmals seit 2015 von der Bank und erzielte trotzdem 36 Punkte beim 124:119 der Heat in Cleveland."
+   "text": "Giannis Antetokounmpo kam wegen Beschwerden an der linken Achillessehne erstmals seit fast elf Jahren von der Bank und erzielte trotzdem 36 Punkte beim 124:119 der Heat in Cleveland."
   },
   {
    "tag": "Liga",
@@ -145,6 +145,14 @@
   {
    "tag": "NBA Cup",
    "text": "Die Gruppenphase des NBA Cups ist vorbei, die K.o.-Runde mit dem Finale am 11. Dezember steht fest."
+  },
+  {
+   "tag": "Verletzung",
+   "text": "OG Anunoby ist nach vier verpassten Spielen wegen einer Wadenzerrung zurück im Aufgebot der Knicks."
+  },
+  {
+   "tag": "WM 2027",
+   "text": "Nikola Jokić lässt nach der Niederlage der Nuggets in Toronto offen, ob er im nächsten Sommer bei der WM für Serbien spielt."
   }
  ],
  "days": [
@@ -1226,7 +1234,7 @@
     ]
    },
    {
-    "away": "FC Bayern München",
+    "away": "Gladiators Trier",
     "home": "EWE Baskets Oldenburg",
     "iso": "2026-12-06T14:00:00Z",
     "time": "15:00",
@@ -1254,7 +1262,7 @@
    },
    {
     "away": "Telekom Baskets Bonn",
-    "home": "Gladiators Trier",
+    "home": "FC Bayern München",
     "iso": "2026-12-06T17:00:00Z",
     "time": "18:00",
     "tv": [
@@ -1328,7 +1336,7 @@
    },
    {
     "away": "Rostock Seawolves",
-    "home": "FC Bayern München",
+    "home": "Gladiators Trier",
     "iso": "2026-12-20T14:00:00Z",
     "time": "15:00",
     "tv": [
@@ -1336,7 +1344,7 @@
     ]
    },
    {
-    "away": "Gladiators Trier",
+    "away": "FC Bayern München",
     "home": "Science City Jena",
     "iso": "2026-12-20T14:00:00Z",
     "time": "15:00",
@@ -1372,7 +1380,7 @@
     ]
    },
    {
-    "away": "Gladiators Trier",
+    "away": "FC Bayern München",
     "home": "Phoenix Hagen",
     "iso": "2026-12-26T14:00:00Z",
     "time": "15:00",
@@ -1381,7 +1389,7 @@
     ]
    },
    {
-    "away": "FC Bayern München",
+    "away": "Gladiators Trier",
     "home": "ratiopharm Ulm",
     "iso": "2026-12-26T15:30:00Z",
     "time": "16:30",
@@ -1446,13 +1454,13 @@
   ],
   "table": [
    [
-    "Gladiators Trier",
+    "FC Bayern München",
     9,
     1,
     248
    ],
    [
-    "FC Bayern München",
+    "Gladiators Trier",
     7,
     2,
     87
@@ -1506,10 +1514,10 @@
     -18
    ],
    [
-    "Rasta Vechta",
+    "Chemnitz 99ers",
     4,
     6,
-    -43
+    22
    ],
    [
     "ratiopharm Ulm",
@@ -1518,10 +1526,10 @@
     -27
    ],
    [
-    "EWE Baskets Oldenburg",
+    "Rasta Vechta",
     4,
     6,
-    -91
+    -43
    ],
    [
     "Veolia Towers Hamburg",
@@ -1530,10 +1538,10 @@
     -64
    ],
    [
-    "Chemnitz 99ers",
+    "EWE Baskets Oldenburg",
     4,
     6,
-    22
+    -91
    ],
    [
     "Löwen Braunschweig",
@@ -4470,7 +4478,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-11-30T06:08:28+01:00"
+  "updated": "2026-11-30T18:01:50+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4697,7 +4705,7 @@
     -20
    ]
   ],
-  "updated": "2026-11-30T06:08:28+01:00",
+  "updated": "2026-11-30T18:01:50+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6272,7 +6280,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 30.11.2026, 6 Uhr (neu: alle Europa-Ergebnisse vom 29.11. sowie die letzten Spiele vom 29.11. in Amerika und Asien; Gruppe K, Gruppe L und Amerika-Gruppe E spielen am 30.11.), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball, olympics.com."
+  "groupsNote": "Stand 30.11.2026, 18 Uhr (neu: alle Europa-Ergebnisse vom 29.11. sowie die letzten Spiele vom 29.11. in Amerika und Asien; Gruppe K, Gruppe L und Amerika-Gruppe E spielen am 30.11.), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball, olympics.com."
  },
  "rosters": {
   "Atlanta Hawks": [
