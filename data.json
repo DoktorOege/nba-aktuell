@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:04:12+01:00",
+ "updated": "2026-12-01T18:02:04+01:00",
  "resultsLabel": "Mo 30.11. / Nacht auf Di",
  "results": [
   {
@@ -72,6 +72,26 @@
  ],
  "news": [
   {
+   "tag": "Coach",
+   "text": "Kings-Coach Doug Christie steht nach dem schwachen Saisonstart und der Niederlage gegen New Orleans massiv unter Druck."
+  },
+  {
+   "tag": "Liga",
+   "text": "Die Waiver-Reihenfolge richtet sich ab sofort nach den Bilanzen der laufenden Saison statt nach der Vorsaison."
+  },
+  {
+   "tag": "Expansion",
+   "text": "Commissioner Adam Silver nennt Las Vegas und Seattle als klare Favoriten für eine Erweiterung der Liga."
+  },
+  {
+   "tag": "Gerücht",
+   "text": "Anthony Davis soll sich im Dezember mit der Wizards-Führung über seine Zukunft in Washington austauschen."
+  },
+  {
+   "tag": "Nationalteam",
+   "text": "Team USA hat sich mit einem 117:69 gegen Kolumbien vorzeitig für die WM 2027 qualifiziert."
+  },
+  {
    "tag": "Verletzung",
    "text": "Bucks-Center Myles Turner hat sich das Innenband im rechten Knie gezerrt und fällt mindestens sechs Wochen aus."
   },
@@ -88,14 +108,6 @@
    "text": "Die Utah Jazz holen Scorer Cam Thomas und entlassen dafür Center Tony Bradley."
   },
   {
-   "tag": "Überraschung",
-   "text": "Milwaukee (4-18) bezwingt San Antonio 132:125 und fügt den Spurs erst die fünfte Saisonniederlage zu."
-  },
-  {
-   "tag": "Tabelle",
-   "text": "Nach dem 110:105 gegen die Lakers liegen Houston und L.A. mit je 16-5 gleichauf hinter Spitzenreiter San Antonio."
-  },
-  {
    "tag": "Coach",
    "text": "Die Washington Wizards haben Headcoach Brian Keefe entlassen, Adam Caporn übernimmt bis Saisonende als Interimstrainer."
   },
@@ -106,10 +118,6 @@
   {
    "tag": "Deutsche",
    "text": "Franz Wagner führte Orlando mit 31 Punkten zum 108:101-Sieg in Detroit, Tristan da Silva steuerte neun Zähler bei."
-  },
-  {
-   "tag": "NBA Cup",
-   "text": "Die Gruppenphase des NBA Cups ist vorbei, die K.o.-Runde mit dem Finale am 11. Dezember steht fest."
   }
  ],
  "days": [
@@ -536,6 +544,72 @@
    "home": "Sacramento Kings",
    "iso": "2026-12-14T02:00:00Z",
    "tv": []
+  },
+  {
+   "away": "Toronto Raptors",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-15T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Detroit Pistons",
+   "iso": "2026-12-15T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "home": "Orlando Magic",
+   "iso": "2026-12-15T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Boston Celtics",
+   "iso": "2026-12-15T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Miami Heat",
+   "home": "Chicago Bulls",
+   "iso": "2026-12-15T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Milwaukee Bucks",
+   "home": "Dallas Mavericks",
+   "iso": "2026-12-15T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-15T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Houston Rockets",
+   "iso": "2026-12-15T01:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Phoenix Suns",
+   "iso": "2026-12-15T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "home": "Utah Jazz",
+   "iso": "2026-12-15T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "home": "Los Angeles Lakers",
+   "iso": "2026-12-15T03:00:00Z",
+   "tv": []
   }
  ],
  "prime": [
@@ -700,7 +774,7 @@
   ],
   [
    "New Orleans Pelicans",
-   6,
+   7,
    15
   ],
   [
@@ -716,7 +790,7 @@
   [
    "Sacramento Kings",
    2,
-   17
+   18
   ]
  ],
  "players": [
@@ -4395,7 +4469,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-01T06:04:12+01:00"
+  "updated": "2026-12-01T18:02:04+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4613,7 +4687,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-01T06:04:12+01:00",
+  "updated": "2026-12-01T18:02:04+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6200,7 +6274,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 1.12.2026, 6 Uhr (neu: alle Ergebnisse vom 30.11. in Europa-Gruppen K und L sowie Amerika-Gruppe E; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 1.12.2026, 18 Uhr (neu: alle Ergebnisse vom 30.11. in Europa-Gruppen K und L sowie Amerika-Gruppe E; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
