@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:02:59+01:00",
+ "updated": "2026-12-02T18:03:15+01:00",
  "resultsLabel": "Di 1.12. / Nacht auf Mi",
  "results": [
   {
@@ -47,20 +47,16 @@
   {
    "away": "Utah Jazz",
    "home": "Golden State Warriors",
-   "as": 88,
-   "hs": 78,
-   "status": "live",
-   "clock": "4. Viertel 8:24",
-   "note": "Zwischenstand 4. Viertel (8:24) – bei Datenstand noch nicht beendet"
+   "as": 114,
+   "hs": 110,
+   "note": "Ace Bailey 26 Pkt · Yaxel Lendeborg 22 Pkt"
   },
   {
    "away": "Minnesota Timberwolves",
    "home": "Portland Trail Blazers",
-   "as": 49,
-   "hs": 47,
-   "status": "live",
-   "clock": "2. Viertel 3:29",
-   "note": "Zwischenstand 2. Viertel (3:29) – bei Datenstand noch nicht beendet"
+   "as": 113,
+   "hs": 104,
+   "note": "Jonathan Kuminga 20 Pkt · Toumani Camara 26 Pkt"
   }
  ],
  "featured": 4,
@@ -83,6 +79,34 @@
  ],
  "news": [
   {
+   "tag": "Comeback",
+   "text": "Stephen Curry trainiert ab Freitag wieder voll mit; nach seinem Muskelfaserriss im Rumpf könnte er schon Anfang nächster Woche zurückkehren."
+  },
+  {
+   "tag": "Verletzung",
+   "text": "Kawhi Leonard soll bei den Raptors noch diese Woche für Kontakttraining freigegeben werden, ein Einsatz steht aber noch nicht unmittelbar bevor."
+  },
+  {
+   "tag": "Verletzung",
+   "text": "Philadelphia geht bei Jaylen Brown (Oberschenkel) vorsichtig vor; eine Rückkehr noch in dieser Woche ist möglich."
+  },
+  {
+   "tag": "Schiedsrichter",
+   "text": "Raptors-Coach Darko Rajakovic kritisierte nach der Niederlage in Houston die Unparteiischen scharf – Toronto kam auf 14 Freiwürfe, die Rockets auf 39. Eine Geldstrafe gilt als wahrscheinlich."
+  },
+  {
+   "tag": "Jazz",
+   "text": "Neuzugang Cam Thomas feierte sein Debüt für Utah, das in Golden State mit 114:110 gewann; Ace Bailey erzielte 26 Punkte."
+  },
+  {
+   "tag": "Spieltag",
+   "text": "Minnesota siegte 113:104 in Portland und rückt im Westen auf 16:6 heran; Houston und San Antonio führen mit je 17:5."
+  },
+  {
+   "tag": "Thunder",
+   "text": "Aday Mara und Nikola Topić stehen Oklahoma City gegen Brooklyn wieder zur Verfügung."
+  },
+  {
    "tag": "Auszeichnung",
    "text": "Victor Wembanyama (Spurs) und Giannis Antetokounmpo (Heat) sind die Spieler des Monats November."
   },
@@ -91,36 +115,12 @@
    "text": "Yaxel Lendeborg (Warriors) und AJ Dybantsa (Wizards) wurden zu den Rookies des Monats gekürt."
   },
   {
-   "tag": "Coach",
-   "text": "Washington hat sich von Headcoach Brian Keefe getrennt, Adam Caporn übernimmt vorerst als Interimstrainer."
-  },
-  {
-   "tag": "Comeback",
-   "text": "Tyrese Haliburton ist nach seiner Oberschenkelzerrung zurück und spielt bei den Pacers zunächst mit Minutenbegrenzung."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Cavaliers-Big-Man Norchad Omier fällt mit einem Teilriss der Plantarfaszie im linken Fuß drei bis sechs Wochen aus."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Die Knicks müssen auf Andre Drummond, Josh Hart und Jordan Clarkson verzichten; James Wiseman rückt in die Rotation."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Bei Detroit stehen Cade Cunningham, Kevin Huerter und Paul Reed vor dem Duell mit Memphis auf der Kippe."
-  },
-  {
-   "tag": "Magic",
-   "text": "Für Jonathan Isaac gibt es laut Orlandos Präsident Jeff Weltman weiter keinen Zeitplan fürs Saisondebüt; Kevin Porter Jr. steht vor seinem ersten Einsatz."
-  },
-  {
    "tag": "Arena",
-   "text": "Die Mavericks haben sich mit der Stadt Dallas auf den Bau einer neuen Arena in der Innenstadt geeinigt."
+   "text": "Die Mavericks haben sich mit der Stadt Dallas doch noch auf den Bau einer neuen Arena in der Innenstadt geeinigt."
   },
   {
-   "tag": "Spieltag",
-   "text": "Pascal Siakam (38 Punkte) und Scottie Barnes (39) glänzten in der Nacht; Spitzenreiter Philadelphia steht nun bei 17 Siegen."
+   "tag": "Nationalteam",
+   "text": "Die USA haben sich bereits für die FIBA-WM 2027 qualifiziert."
   }
  ],
  "days": [
@@ -318,7 +318,9 @@
    "away": "Miami Heat",
    "home": "Indiana Pacers",
    "iso": "2026-12-08T00:00:00Z",
-   "tv": []
+   "tv": [
+    "sky"
+   ]
   },
   {
    "away": "Charlotte Hornets",
@@ -408,7 +410,9 @@
    "away": "Milwaukee Bucks",
    "home": "Memphis Grizzlies",
    "iso": "2026-12-12T22:00:00Z",
-   "tv": []
+   "tv": [
+    "sky"
+   ]
   },
   {
    "away": "Charlotte Hornets",
@@ -556,18 +560,6 @@
    "home": "Los Angeles Lakers",
    "iso": "2026-12-15T03:00:00Z",
    "tv": []
-  },
-  {
-   "away": "San Antonio Spurs",
-   "home": "Cleveland Cavaliers",
-   "iso": "2026-12-16T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Denver Nuggets",
-   "home": "Portland Trail Blazers",
-   "iso": "2026-12-16T04:00:00Z",
-   "tv": []
   }
  ],
  "prime": [
@@ -692,17 +684,17 @@
   ],
   [
    "Minnesota Timberwolves",
-   15,
-   6
-  ],
-  [
-   "Portland Trail Blazers",
-   14,
+   16,
    6
   ],
   [
    "Memphis Grizzlies",
    15,
+   7
+  ],
+  [
+   "Portland Trail Blazers",
+   14,
    7
   ],
   [
@@ -716,12 +708,12 @@
    8
   ],
   [
-   "Golden State Warriors",
+   "Oklahoma City Thunder",
    11,
-   9
+   10
   ],
   [
-   "Oklahoma City Thunder",
+   "Golden State Warriors",
    11,
    10
   ],
@@ -742,7 +734,7 @@
   ],
   [
    "Utah Jazz",
-   4,
+   5,
    17
   ],
   [
@@ -794,15 +786,15 @@
   {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "gp": 18,
+   "gp": 19,
    "min": 32.3,
-   "pts": 28.5,
-   "reb": 13.1,
+   "pts": 28.4,
+   "reb": 12.8,
    "ast": 5.2,
    "stl": 0.9,
-   "blk": 1.2,
-   "fg": 59.6,
-   "tp": 21.1
+   "blk": 1.1,
+   "fg": 60.2,
+   "tp": 25.0
   },
   {
    "name": "Stephen Curry",
@@ -820,15 +812,15 @@
   {
    "name": "Scottie Barnes",
    "team": "Toronto Raptors",
-   "gp": 14,
-   "min": 34.7,
-   "pts": 26.6,
-   "reb": 6.8,
-   "ast": 4.9,
-   "stl": 1.6,
+   "gp": 15,
+   "min": 34.9,
+   "pts": 27.5,
+   "reb": 6.6,
+   "ast": 5.2,
+   "stl": 1.7,
    "blk": 1.2,
-   "fg": 50.3,
-   "tp": 30.6
+   "fg": 50.6,
+   "tp": 30.9
   },
   {
    "name": "Jayson Tatum",
@@ -844,19 +836,6 @@
    "tp": 32.3
   },
   {
-   "name": "Jalen Brunson",
-   "team": "New York Knicks",
-   "gp": 20,
-   "min": 34.6,
-   "pts": 25.9,
-   "reb": 3.1,
-   "ast": 5.9,
-   "stl": 0.9,
-   "blk": 0.3,
-   "fg": 42.9,
-   "tp": 37.8
-  },
-  {
    "name": "Jamal Murray",
    "team": "Denver Nuggets",
    "gp": 18,
@@ -868,6 +847,19 @@
    "blk": 0.9,
    "fg": 49.8,
    "tp": 44.0
+  },
+  {
+   "name": "Jalen Brunson",
+   "team": "New York Knicks",
+   "gp": 21,
+   "min": 34.6,
+   "pts": 25.9,
+   "reb": 3.1,
+   "ast": 5.9,
+   "stl": 0.8,
+   "blk": 0.3,
+   "fg": 42.9,
+   "tp": 37.3
   },
   {
    "name": "Anthony Davis",
@@ -883,6 +875,19 @@
    "tp": 33.3
   },
   {
+   "name": "Donovan Mitchell",
+   "team": "Cleveland Cavaliers",
+   "gp": 20,
+   "min": 33.6,
+   "pts": 25.2,
+   "reb": 4.4,
+   "ast": 5.2,
+   "stl": 1.6,
+   "blk": 0.5,
+   "fg": 48.8,
+   "tp": 33.8
+  },
+  {
    "name": "Darius Acuff Jr.",
    "team": "Sacramento Kings",
    "gp": 20,
@@ -896,43 +901,17 @@
    "tp": 31.5
   },
   {
-   "name": "Donovan Mitchell",
-   "team": "Cleveland Cavaliers",
-   "gp": 19,
-   "min": 33.5,
-   "pts": 25.1,
-   "reb": 4.5,
-   "ast": 5.3,
-   "stl": 1.6,
-   "blk": 0.5,
-   "fg": 49.1,
-   "tp": 34.6
-  },
-  {
    "name": "Tyrese Maxey",
    "team": "Philadelphia 76ers",
-   "gp": 20,
-   "min": 35.2,
-   "pts": 24.9,
-   "reb": 3.1,
-   "ast": 5.8,
+   "gp": 21,
+   "min": 35.3,
+   "pts": 25.1,
+   "reb": 3.0,
+   "ast": 5.7,
    "stl": 1.0,
-   "blk": 0.5,
-   "fg": 48.2,
-   "tp": 36.1
-  },
-  {
-   "name": "Devin Booker",
-   "team": "Phoenix Suns",
-   "gp": 19,
-   "min": 34.8,
-   "pts": 24.8,
-   "reb": 2.8,
-   "ast": 5.2,
-   "stl": 1.2,
-   "blk": 0.3,
-   "fg": 46.6,
-   "tp": 34.8
+   "blk": 0.4,
+   "fg": 48.1,
+   "tp": 35.2
   },
   {
    "name": "Franz Wagner",
@@ -948,6 +927,19 @@
    "tp": 24.4
   },
   {
+   "name": "Nikola Jokić",
+   "team": "Denver Nuggets",
+   "gp": 19,
+   "min": 36.9,
+   "pts": 24.4,
+   "reb": 11.1,
+   "ast": 8.8,
+   "stl": 1.6,
+   "blk": 0.8,
+   "fg": 53.0,
+   "tp": 32.1
+  },
+  {
    "name": "Cooper Flagg",
    "team": "Dallas Mavericks",
    "gp": 19,
@@ -961,17 +953,17 @@
    "tp": 31.9
   },
   {
-   "name": "Nikola Jokić",
-   "team": "Denver Nuggets",
-   "gp": 19,
-   "min": 36.9,
-   "pts": 24.4,
-   "reb": 11.1,
-   "ast": 8.8,
-   "stl": 1.6,
-   "blk": 0.8,
-   "fg": 53.0,
-   "tp": 32.1
+   "name": "Devin Booker",
+   "team": "Phoenix Suns",
+   "gp": 20,
+   "min": 34.9,
+   "pts": 24.2,
+   "reb": 2.8,
+   "ast": 5.3,
+   "stl": 1.1,
+   "blk": 0.3,
+   "fg": 46.0,
+   "tp": 34.2
   },
   {
    "name": "Cade Cunningham",
@@ -1002,18 +994,18 @@
   {
    "name": "Deni Avdija",
    "team": "Portland Trail Blazers",
-   "gp": 18,
-   "min": 31.9,
-   "pts": 23.9,
-   "reb": 6.6,
-   "ast": 5.8,
+   "gp": 19,
+   "min": 32.1,
+   "pts": 23.7,
+   "reb": 7.1,
+   "ast": 5.9,
    "stl": 1.1,
-   "blk": 0.4,
-   "fg": 50.7,
-   "tp": 39.4
+   "blk": 0.5,
+   "fg": 50.0,
+   "tp": 37.5
   }
  ],
- "playersAsOf": "Stand 1.12. (nach den Spielen vom 30.11.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 2.12. (nach den Spielen vom 1.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
   "resultsLabel": "So 22.11. / 10. Spieltag",
   "results": [
@@ -4427,7 +4419,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-02T06:02:59+01:00"
+  "updated": "2026-12-02T18:03:15+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4645,7 +4637,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-02T06:02:59+01:00",
+  "updated": "2026-12-02T18:03:15+01:00",
   "groups": [
    {
     "name": "Gruppe K",
