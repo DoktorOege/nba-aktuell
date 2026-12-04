@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:21:09+01:00",
+ "updated": "2026-12-04T18:02:26+01:00",
  "resultsLabel": "Do 3.12. / Nacht auf Fr",
  "results": [
   {
@@ -19,8 +19,8 @@
   {
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",
-   "as": 100,
-   "hs": 112,
+   "as": 109,
+   "hs": 118,
    "note": "Deni Avdija 27 Pkt, 8 Reb, 10 Ast"
   }
  ],
@@ -39,6 +39,14 @@
  ],
  "news": [
   {
+   "tag": "MVP-Rennen",
+   "text": "Im aktuellen Kia-MVP-Ranking der NBA hat Victor Wembanyama (Spurs) Luka Dončić von Platz eins verdrängt; der Franzose liegt bei rund 31 Punkten und 12 Rebounds pro Spiel."
+  },
+  {
+   "tag": "NBA Cup",
+   "text": "Die K.-o.-Runde des NBA Cups beginnt: In der Nacht auf Samstag treffen Philadelphia auf Atlanta und San Antonio auf Dallas, in der Nacht auf Sonntag Boston auf Detroit und Memphis auf Portland – alle vier Viertelfinals laufen bei Prime Video."
+  },
+  {
    "tag": "Kings",
    "text": "Sacramento hat sich nach dem 2:19-Start von Head Coach Doug Christie getrennt; GM Scott Perry fordert mehr Verantwortung und Struktur im Team."
   },
@@ -53,10 +61,6 @@
   {
    "tag": "Spieltag",
    "text": "Cleveland gewinnt 116:104 in Chicago und beendet die Serie der Bulls von vier Siegen in Folge."
-  },
-  {
-   "tag": "NBA Cup",
-   "text": "Vor dem Viertelfinale des NBA Cups führt Victor Wembanyama das MVP-Ranking des Turniers an; die K.-o.-Spiele laufen in Deutschland bei Prime Video."
   },
   {
    "tag": "Trade",
@@ -95,7 +99,8 @@
      "tv": [
       "prime"
      ],
-     "prime": true
+     "prime": true,
+     "tag": "NBA Cup Viertelfinale"
     },
     {
      "away": "San Antonio Spurs",
@@ -105,7 +110,8 @@
      "tv": [
       "prime"
      ],
-     "prime": true
+     "prime": true,
+     "tag": "NBA Cup Viertelfinale"
     }
    ]
   },
@@ -120,7 +126,8 @@
      "tv": [
       "prime"
      ],
-     "prime": true
+     "prime": true,
+     "tag": "NBA Cup Viertelfinale"
     },
     {
      "away": "Memphis Grizzlies",
@@ -130,7 +137,8 @@
      "tv": [
       "prime"
      ],
-     "prime": true
+     "prime": true,
+     "tag": "NBA Cup Viertelfinale"
     }
    ]
   }
@@ -332,8 +340,7 @@
    "iso": "2026-12-13T20:30:00Z",
    "tv": [
     "prime"
-   ],
-   "prime": true
+   ]
   },
   {
    "away": "Detroit Pistons",
@@ -720,15 +727,15 @@
   {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "gp": 19,
-   "min": 32.3,
-   "pts": 28.4,
-   "reb": 12.8,
-   "ast": 5.2,
+   "gp": 20,
+   "min": 32.4,
+   "pts": 28.5,
+   "reb": 12.9,
+   "ast": 5.1,
    "stl": 0.9,
-   "blk": 1.1,
-   "fg": 60.2,
-   "tp": 25.0
+   "blk": 1.2,
+   "fg": 60.4,
+   "tp": 26.8
   },
   {
    "name": "Stephen Curry",
@@ -796,32 +803,6 @@
    "tp": 37.2
   },
   {
-   "name": "Anthony Davis",
-   "team": "Washington Wizards",
-   "gp": 18,
-   "min": 34.2,
-   "pts": 25.3,
-   "reb": 10.1,
-   "ast": 2.3,
-   "stl": 1.2,
-   "blk": 1.2,
-   "fg": 53.1,
-   "tp": 33.3
-  },
-  {
-   "name": "Donovan Mitchell",
-   "team": "Cleveland Cavaliers",
-   "gp": 20,
-   "min": 33.6,
-   "pts": 25.2,
-   "reb": 4.4,
-   "ast": 5.2,
-   "stl": 1.6,
-   "blk": 0.5,
-   "fg": 48.8,
-   "tp": 33.8
-  },
-  {
    "name": "Tyrese Maxey",
    "team": "Philadelphia 76ers",
    "gp": 22,
@@ -846,6 +827,32 @@
    "blk": 0.2,
    "fg": 41.0,
    "tp": 31.8
+  },
+  {
+   "name": "Donovan Mitchell",
+   "team": "Cleveland Cavaliers",
+   "gp": 21,
+   "min": 33.7,
+   "pts": 25.0,
+   "reb": 4.4,
+   "ast": 5.1,
+   "stl": 1.6,
+   "blk": 0.5,
+   "fg": 48.5,
+   "tp": 33.8
+  },
+  {
+   "name": "Anthony Davis",
+   "team": "Washington Wizards",
+   "gp": 19,
+   "min": 34.4,
+   "pts": 24.9,
+   "reb": 10.3,
+   "ast": 2.4,
+   "stl": 1.2,
+   "blk": 1.3,
+   "fg": 52.6,
+   "tp": 32.6
   },
   {
    "name": "Cooper Flagg",
@@ -913,6 +920,19 @@
    "tp": 32.9
   },
   {
+   "name": "Deni Avdija",
+   "team": "Portland Trail Blazers",
+   "gp": 20,
+   "min": 32.2,
+   "pts": 23.9,
+   "reb": 7.1,
+   "ast": 6.1,
+   "stl": 1.0,
+   "blk": 0.5,
+   "fg": 50.2,
+   "tp": 38.2
+  },
+  {
    "name": "Austin Reaves",
    "team": "Los Angeles Lakers",
    "gp": 16,
@@ -924,22 +944,9 @@
    "blk": 0.3,
    "fg": 48.2,
    "tp": 40.0
-  },
-  {
-   "name": "Deni Avdija",
-   "team": "Portland Trail Blazers",
-   "gp": 19,
-   "min": 32.1,
-   "pts": 23.7,
-   "reb": 7.1,
-   "ast": 5.9,
-   "stl": 1.1,
-   "blk": 0.5,
-   "fg": 50.0,
-   "tp": 37.5
   }
  ],
- "playersAsOf": "Stand 3.12. (nach den Spielen vom 2.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 4.12. (nach den Spielen vom 3.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
   "resultsLabel": "Do 3.12. / Nachholspiel 1. Spieltag",
   "results": [
@@ -4347,7 +4354,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-04T06:21:09+01:00"
+  "updated": "2026-12-04T18:02:26+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4565,7 +4572,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-04T06:21:09+01:00",
+  "updated": "2026-12-04T18:02:26+01:00",
   "groups": [
    {
     "name": "Gruppe K",
