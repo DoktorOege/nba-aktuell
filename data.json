@@ -1,111 +1,66 @@
 {
- "updated": "2026-12-03T18:03:09+01:00",
- "resultsLabel": "Mi 2.12. / Nacht auf Do",
+ "updated": "2026-12-04T06:21:09+01:00",
+ "resultsLabel": "Do 3.12. / Nacht auf Fr",
  "results": [
   {
-   "away": "Memphis Grizzlies",
-   "home": "Detroit Pistons",
-   "as": 89,
-   "hs": 97,
-   "note": "Daniss Jenkins 24 Pkt · Ty Jerome 17 Pkt"
+   "away": "Washington Wizards",
+   "home": "Miami Heat",
+   "as": 121,
+   "hs": 125,
+   "note": "Giannis Antetokounmpo 29 Pkt · Kyshawn George 28 Pkt"
   },
   {
-   "away": "Denver Nuggets",
-   "home": "Philadelphia 76ers",
-   "as": 103,
-   "hs": 119,
-   "note": "Tyrese Maxey 26 Pkt · Jamal Murray 39 Pkt"
+   "away": "Cleveland Cavaliers",
+   "home": "Chicago Bulls",
+   "as": 116,
+   "hs": 104,
+   "note": "Jarrett Allen 22 Pkt · Buddy Hield 17 Pkt"
   },
   {
-   "away": "Charlotte Hornets",
-   "home": "Boston Celtics",
-   "as": 99,
-   "hs": 105,
-   "note": "Paul George 21 Pkt · Coby White 25 Pkt"
-  },
-  {
-   "away": "Orlando Magic",
-   "home": "Dallas Mavericks",
-   "as": 104,
-   "hs": 96,
-   "note": "Franz Wagner 26 Pkt · Cooper Flagg 28 Pkt"
-  },
-  {
-   "away": "New York Knicks",
-   "home": "Milwaukee Bucks",
-   "as": 103,
-   "hs": 114,
-   "note": "Kyle Kuzma 23 Pkt · OG Anunoby 20 Pkt"
-  },
-  {
-   "away": "Los Angeles Lakers",
-   "home": "New Orleans Pelicans",
-   "as": 129,
-   "hs": 123,
-   "note": "Luka Dončić 45 Pkt · Bryce McGowens 22 Pkt"
-  },
-  {
-   "away": "Brooklyn Nets",
-   "home": "Oklahoma City Thunder",
-   "as": 119,
-   "hs": 111,
-   "note": "Michael Porter Jr. 35 Pkt · Shai Gilgeous-Alexander 33 Pkt"
-  },
-  {
-   "away": "Indiana Pacers",
-   "home": "Atlanta Hawks",
-   "as": 127,
-   "hs": 119,
-   "note": "Pascal Siakam 24 Pkt · Jalen Johnson 26 Pkt"
-  },
-  {
-   "away": "Toronto Raptors",
-   "home": "San Antonio Spurs",
-   "as": 109,
-   "hs": 120,
-   "note": "Victor Wembanyama 34 Pkt · Allen Graves 25 Pkt"
-  },
-  {
-   "away": "Sacramento Kings",
-   "home": "Phoenix Suns",
-   "as": 101,
-   "hs": 116,
-   "note": "Devin Booker 31 Pkt · Darius Acuff Jr. 23 Pkt"
-  },
-  {
-   "away": "Minnesota Timberwolves",
-   "home": "LA Clippers",
-   "as": 124,
-   "hs": 122,
-   "note": "Bones Hyland 32 Pkt · Brook Lopez 26 Pkt, 11 Reb"
+   "away": "Utah Jazz",
+   "home": "Portland Trail Blazers",
+   "as": 100,
+   "hs": 112,
+   "note": "Deni Avdija 27 Pkt, 8 Reb, 10 Ast"
   }
  ],
- "featured": 5,
+ "featured": 0,
  "highlights": [
   {
-   "title": "Dončić mit 45 Punkten",
-   "text": "Luka Dončić führt die Lakers mit 45 Punkten zum 129:123-Auswärtssieg in New Orleans.",
-   "game": 5
+   "title": "Klay Thompson überholt Ray Allen",
+   "text": "Beim 125:121 der Heat gegen Washington schiebt sich Klay Thompson auf Rang drei der ewigen Dreier-Bestenliste. Giannis Antetokounmpo steuert 29 Punkte und 13 Rebounds bei.",
+   "game": 0
   },
   {
-   "title": "Nets überraschen in Oklahoma City",
-   "text": "Brooklyn gewinnt 119:111 beim Meister – Michael Porter Jr. erzielt 35 Punkte, Shai Gilgeous-Alexander kommt auf 33.",
-   "game": 6
-  },
-  {
-   "title": "Wagner führt Orlando zum Sieg",
-   "text": "Franz Wagner steuert 26 Punkte zum 104:96 der Magic in Dallas bei; Cooper Flagg hält mit 28 Punkten dagegen.",
-   "game": 3
+   "title": "Cavaliers stoppen die Bulls",
+   "text": "Cleveland gewinnt 116:104 in Chicago und beendet die Siegesserie der Bulls nach vier Spielen. Jarrett Allen kommt auf 22 Punkte und 12 Rebounds.",
+   "game": 1
   }
  ],
  "news": [
   {
-   "tag": "Trade",
-   "text": "Der Tausch ist perfekt: Phoenix gibt Jalen Green an New Orleans ab und bekommt Dejounte Murray plus zwei Zweitrunden-Picks."
+   "tag": "Kings",
+   "text": "Sacramento hat sich nach dem 2:19-Start von Head Coach Doug Christie getrennt; GM Scott Perry fordert mehr Verantwortung und Struktur im Team."
   },
   {
    "tag": "Kings",
-   "text": "Nach dem ligaweit schlechtesten Start (2:19) wird in Sacramento eine Trennung von Head Coach Doug Christie erwartet."
+   "text": "Malik Monk soll sich am Montag geweigert haben, eingewechselt zu werden, und wurde laut Berichten vom Klub mit einer kleinen Geldstrafe belegt."
+  },
+  {
+   "tag": "Rekord",
+   "text": "Klay Thompson (Heat) ist jetzt die Nummer drei der ewigen Dreier-Liste der NBA und hat Ray Allen hinter sich gelassen."
+  },
+  {
+   "tag": "Spieltag",
+   "text": "Cleveland gewinnt 116:104 in Chicago und beendet die Serie der Bulls von vier Siegen in Folge."
+  },
+  {
+   "tag": "NBA Cup",
+   "text": "Vor dem Viertelfinale des NBA Cups führt Victor Wembanyama das MVP-Ranking des Turniers an; die K.-o.-Spiele laufen in Deutschland bei Prime Video."
+  },
+  {
+   "tag": "Trade",
+   "text": "Der Tausch ist perfekt: Phoenix gibt Jalen Green an New Orleans ab und bekommt Dejounte Murray plus zwei Zweitrunden-Picks."
   },
   {
    "tag": "Lakers",
@@ -126,55 +81,9 @@
   {
    "tag": "Verletzung",
    "text": "Karl-Anthony Towns (Knicks) fehlte in Milwaukee kurzfristig mit Beschwerden an der rechten Achillessehne."
-  },
-  {
-   "tag": "Spurs",
-   "text": "Victor Wembanyama erzielt 34 Punkte beim 120:109 gegen Toronto; San Antonio übernimmt mit 18:5 die Spitze im Westen."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Zach LaVine (Kings) fällt wegen Beschwerden an der rechten Patellasehne mindestens zwei weitere Wochen aus."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Pistons-Center Jalen Duren hat sich bei einem Training in der G League den Knöchel verstaucht."
-  },
-  {
-   "tag": "Comeback",
-   "text": "Stephen Curry trainiert ab Freitag wieder voll mit; nach seinem Muskelfaserriss im Rumpf könnte er schon Anfang nächster Woche zurückkehren."
-  },
-  {
-   "tag": "Auszeichnung",
-   "text": "Victor Wembanyama (Spurs) und Giannis Antetokounmpo (Heat) sind die Spieler des Monats November."
   }
  ],
  "days": [
-  {
-   "label": "Do 3.12. – Nacht auf Freitag",
-   "games": [
-    {
-     "away": "Washington Wizards",
-     "home": "Miami Heat",
-     "time": "01:30",
-     "iso": "2026-12-04T00:30:00Z",
-     "tv": []
-    },
-    {
-     "away": "Cleveland Cavaliers",
-     "home": "Chicago Bulls",
-     "time": "02:00",
-     "iso": "2026-12-04T01:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Utah Jazz",
-     "home": "Portland Trail Blazers",
-     "time": "04:00",
-     "iso": "2026-12-04T03:00:00Z",
-     "tv": []
-    }
-   ]
-  },
   {
    "label": "Fr 4.12. – Nacht auf Samstag",
    "games": [
@@ -199,27 +108,34 @@
      "prime": true
     }
    ]
+  },
+  {
+   "label": "Sa 5.12. – Nacht auf Sonntag",
+   "games": [
+    {
+     "away": "Boston Celtics",
+     "home": "Detroit Pistons",
+     "time": "01:30",
+     "iso": "2026-12-06T00:30:00Z",
+     "tv": [
+      "prime"
+     ],
+     "prime": true
+    },
+    {
+     "away": "Memphis Grizzlies",
+     "home": "Portland Trail Blazers",
+     "time": "04:00",
+     "iso": "2026-12-06T03:00:00Z",
+     "tv": [
+      "prime"
+     ],
+     "prime": true
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Boston Celtics",
-   "home": "Detroit Pistons",
-   "iso": "2026-12-06T00:30:00Z",
-   "tv": [
-    "prime"
-   ],
-   "prime": true
-  },
-  {
-   "away": "Memphis Grizzlies",
-   "home": "Portland Trail Blazers",
-   "iso": "2026-12-06T03:00:00Z",
-   "tv": [
-    "prime"
-   ],
-   "prime": true
-  },
   {
    "away": "Phoenix Suns",
    "home": "Houston Rockets",
@@ -602,16 +518,6 @@
  ],
  "prime": [
   {
-   "away": "Boston Celtics",
-   "home": "Detroit Pistons",
-   "iso": "2026-12-06T00:30:00Z"
-  },
-  {
-   "away": "Memphis Grizzlies",
-   "home": "Portland Trail Blazers",
-   "iso": "2026-12-06T03:00:00Z"
-  },
-  {
    "away": "Toronto Raptors",
    "home": "Oklahoma City Thunder",
    "iso": "2026-12-13T20:30:00Z"
@@ -624,13 +530,13 @@
    5
   ],
   [
-   "Detroit Pistons",
+   "Miami Heat",
    14,
    7
   ],
   [
-   "Miami Heat",
-   13,
+   "Detroit Pistons",
+   14,
    7
   ],
   [
@@ -655,16 +561,16 @@
   ],
   [
    "Cleveland Cavaliers",
-   9,
-   12
-  ],
-  [
-   "Chicago Bulls",
-   8,
+   10,
    12
   ],
   [
    "Toronto Raptors",
+   8,
+   13
+  ],
+  [
+   "Chicago Bulls",
    8,
    13
   ],
@@ -676,7 +582,7 @@
   [
    "Washington Wizards",
    7,
-   14
+   15
   ],
   [
    "Brooklyn Nets",
@@ -717,7 +623,7 @@
   ],
   [
    "Portland Trail Blazers",
-   14,
+   15,
    7
   ],
   [
@@ -763,7 +669,7 @@
   [
    "Utah Jazz",
    5,
-   17
+   18
   ],
   [
    "Sacramento Kings",
@@ -1035,8 +941,15 @@
  ],
  "playersAsOf": "Stand 3.12. (nach den Spielen vom 2.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "So 22.11. / 10. Spieltag",
+  "resultsLabel": "Do 3.12. / Nachholspiel 1. Spieltag",
   "results": [
+   {
+    "away": "Würzburg Baskets",
+    "home": "Skyliners Frankfurt",
+    "as": 84,
+    "hs": 90,
+    "note": "Nachholspiel 1. Spieltag · Do 3.12."
+   },
    {
     "away": "ratiopharm Ulm",
     "home": "Telekom Baskets Bonn",
@@ -1099,17 +1012,14 @@
     "as": 97,
     "hs": 91,
     "note": "10. Spieltag · Fr 20.11. · n. V."
-   },
-   {
-    "away": "Mitteldeutscher BC",
-    "home": "FC Bayern München",
-    "as": 61,
-    "hs": 91,
-    "note": "9. Spieltag · So 15.11."
    }
   ],
-  "featured": 1,
+  "featured": 0,
   "news": [
+   {
+    "tag": "Nachholspiel",
+    "text": "Skyliners Frankfurt schlagen Würzburg 90:84 und sind nach dem Nachholspiel des 1. Spieltags mit 6:3 Siegen Tabellenfünfter."
+   },
    {
     "tag": "Nationalteam",
     "text": "Nach dem gelösten WM-Ticket verliert das DBB-Team zum Jahresabschluss 92:94 gegen Polen in Frankfurt"
@@ -1145,21 +1055,6 @@
   ],
   "days": [
    {
-    "label": "Do 3.12. – Nachholspiel 1. Spieltag",
-    "games": [
-     {
-      "away": "Würzburg Baskets",
-      "home": "Skyliners Frankfurt",
-      "iso": "2026-12-03T17:30:00Z",
-      "time": "18:30",
-      "tv": [
-       "dyn"
-      ],
-      "tag": "Nachholspiel 1. Spieltag"
-     }
-    ]
-   },
-   {
     "label": "Sa 5.12. – 11. Spieltag",
     "games": [
      {
@@ -1190,55 +1085,60 @@
       ]
      }
     ]
+   },
+   {
+    "label": "So 6.12. – 11. Spieltag",
+    "games": [
+     {
+      "away": "ALBA Berlin",
+      "home": "Mitteldeutscher BC",
+      "iso": "2026-12-06T14:00:00Z",
+      "time": "15:00",
+      "tv": [
+       "dyn"
+      ]
+     },
+     {
+      "away": "Gladiators Trier",
+      "home": "EWE Baskets Oldenburg",
+      "iso": "2026-12-06T14:00:00Z",
+      "time": "15:00",
+      "tv": [
+       "dyn"
+      ]
+     },
+     {
+      "away": "Science City Jena",
+      "home": "Phoenix Hagen",
+      "iso": "2026-12-06T14:00:00Z",
+      "time": "15:00",
+      "tv": [
+       "dyn"
+      ]
+     },
+     {
+      "away": "Skyliners Frankfurt",
+      "home": "Löwen Braunschweig",
+      "iso": "2026-12-06T15:30:00Z",
+      "time": "16:30",
+      "tv": [
+       "dyn"
+      ]
+     },
+     {
+      "away": "Telekom Baskets Bonn",
+      "home": "FC Bayern München",
+      "iso": "2026-12-06T17:00:00Z",
+      "time": "18:00",
+      "tv": [
+       "dyn"
+      ],
+      "tag": "Dyn Topspiel"
+     }
+    ]
    }
   ],
   "broadcasts": [
-   {
-    "away": "ALBA Berlin",
-    "home": "Mitteldeutscher BC",
-    "iso": "2026-12-06T14:00:00Z",
-    "time": "15:00",
-    "tv": [
-     "dyn"
-    ]
-   },
-   {
-    "away": "Gladiators Trier",
-    "home": "EWE Baskets Oldenburg",
-    "iso": "2026-12-06T14:00:00Z",
-    "time": "15:00",
-    "tv": [
-     "dyn"
-    ]
-   },
-   {
-    "away": "Science City Jena",
-    "home": "Phoenix Hagen",
-    "iso": "2026-12-06T14:00:00Z",
-    "time": "15:00",
-    "tv": [
-     "dyn"
-    ]
-   },
-   {
-    "away": "Skyliners Frankfurt",
-    "home": "Löwen Braunschweig",
-    "iso": "2026-12-06T15:30:00Z",
-    "time": "16:30",
-    "tv": [
-     "dyn"
-    ]
-   },
-   {
-    "away": "Telekom Baskets Bonn",
-    "home": "FC Bayern München",
-    "iso": "2026-12-06T17:00:00Z",
-    "time": "18:00",
-    "tv": [
-     "dyn"
-    ],
-    "tag": "Dyn Topspiel"
-   },
    {
     "away": "Bamberg Baskets",
     "home": "ratiopharm Ulm",
@@ -1447,6 +1347,12 @@
     75
    ],
    [
+    "Skyliners Frankfurt",
+    6,
+    3,
+    28
+   ],
+   [
     "MHP Riesen Ludwigsburg",
     6,
     4,
@@ -1457,12 +1363,6 @@
     6,
     4,
     13
-   ],
-   [
-    "Skyliners Frankfurt",
-    5,
-    3,
-    22
    ],
    [
     "Bamberg Baskets",
@@ -1477,16 +1377,16 @@
     -5
    ],
    [
-    "Würzburg Baskets",
-    4,
-    5,
-    -18
-   ],
-   [
     "Chemnitz 99ers",
     4,
     6,
     22
+   ],
+   [
+    "Würzburg Baskets",
+    4,
+    6,
+    -24
    ],
    [
     "ratiopharm Ulm",
@@ -1533,24 +1433,24 @@
   ],
   "highlights": [
    {
+    "title": "Frankfurt gewinnt das Nachholspiel",
+    "text": "Die Skyliners setzen sich im Nachholspiel des 1. Spieltags 90:84 gegen Würzburg durch und springen mit 6:3 Siegen auf Rang fünf.",
+    "game": 0
+   },
+   {
     "title": "Bayern bleibt das Maß der Dinge",
     "text": "Der Spitzenreiter gewinnt auch das zweite Saisonduell mit dem Meister ALBA: Nach einem starken Start in die zweite Halbzeit steht ein 90:79 vor 14.500 Fans in Berlin. Johannes Voigtmann war bester Münchner Werfer.",
-    "game": 1
+    "game": 2
    },
    {
     "title": "Chemnitz knackt die Trierer Festung",
     "text": "Nach sieben Siegen am Stück kassiert Trier die erste Heimpleite der Saison. Chemnitz hält die Gladiators beim Dreier klein und gewinnt 93:80, Phlandrous Fleming Jr. glänzt mit 22 Punkten, 6 Rebounds und 6 Assists.",
-    "game": 5
+    "game": 6
    },
    {
     "title": "Vechta jubelt nach Verlängerung",
     "text": "Rasta Vechta entführt nach Overtime ein 97:91 aus Würzburg – ein Krimi zum Auftakt des 10. Spieltags.",
-    "game": 8
-   },
-   {
-    "title": "Bonn bleibt zu Hause makellos",
-    "text": "Mit dem klaren 89:72 gegen Ulm feiern die Telekom Baskets im achten Heimspiel den achten Sieg über alle Wettbewerbe.",
-    "game": 0
+    "game": 9
    }
   ],
   "players": [
@@ -4447,7 +4347,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-03T18:03:09+01:00"
+  "updated": "2026-12-04T06:21:09+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4665,7 +4565,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-03T18:03:09+01:00",
+  "updated": "2026-12-04T06:21:09+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6252,7 +6152,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 3.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 4.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
