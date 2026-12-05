@@ -1,120 +1,88 @@
 {
- "updated": "2026-12-04T18:02:26+01:00",
- "resultsLabel": "Do 3.12. / Nacht auf Fr",
+ "updated": "2026-12-05T06:24:09+01:00",
+ "resultsLabel": "Fr 4.12. / Nacht auf Sa",
  "results": [
   {
-   "away": "Washington Wizards",
-   "home": "Miami Heat",
-   "as": 121,
-   "hs": 125,
-   "note": "Giannis Antetokounmpo 29 Pkt · Kyshawn George 28 Pkt"
+   "away": "Philadelphia 76ers",
+   "home": "Atlanta Hawks",
+   "as": 98,
+   "hs": 107,
+   "prime": true,
+   "note": "NBA Cup Viertelfinale · Aaron Wiggins 18 Pkt (alle im 4. Viertel) · LeBron James 28 Pkt"
   },
   {
-   "away": "Cleveland Cavaliers",
-   "home": "Chicago Bulls",
-   "as": 116,
-   "hs": 104,
-   "note": "Jarrett Allen 22 Pkt · Buddy Hield 17 Pkt"
-  },
-  {
-   "away": "Utah Jazz",
-   "home": "Portland Trail Blazers",
-   "as": 109,
-   "hs": 118,
-   "note": "Deni Avdija 27 Pkt, 8 Reb, 10 Ast"
+   "away": "San Antonio Spurs",
+   "home": "Dallas Mavericks",
+   "as": 129,
+   "hs": 122,
+   "prime": true,
+   "note": "NBA Cup Viertelfinale · Victor Wembanyama 40 Pkt · Cooper Flagg 38 Pkt · De'Aaron Fox 13 Ast"
   }
  ],
  "featured": 0,
  "highlights": [
   {
-   "title": "Klay Thompson überholt Ray Allen",
-   "text": "Beim 125:121 der Heat gegen Washington schiebt sich Klay Thompson auf Rang drei der ewigen Dreier-Bestenliste. Giannis Antetokounmpo steuert 29 Punkte und 13 Rebounds bei.",
+   "title": "Wiggins schießt Atlanta ins Halbfinale",
+   "text": "Aaron Wiggins erzielt alle seine 18 Punkte im Schlussviertel und führt die Hawks zum 107:98 gegen Philadelphia. LeBron James kommt für die 76ers auf 28 Punkte, Atlanta verliert Lu Dort früh mit einer Schulterprellung.",
    "game": 0
   },
   {
-   "title": "Cavaliers stoppen die Bulls",
-   "text": "Cleveland gewinnt 116:104 in Chicago und beendet die Siegesserie der Bulls nach vier Spielen. Jarrett Allen kommt auf 22 Punkte und 12 Rebounds.",
+   "title": "Spurs gewinnen das Texas-Duell",
+   "text": "San Antonio setzt sich im Viertelfinale 129:122 in Dallas durch. Victor Wembanyama liefert 40 Punkte, De'Aaron Fox verteilt 13 Assists – Cooper Flaggs 38 Punkte reichen den Mavericks nicht.",
    "game": 1
   }
  ],
  "news": [
   {
-   "tag": "MVP-Rennen",
-   "text": "Im aktuellen Kia-MVP-Ranking der NBA hat Victor Wembanyama (Spurs) Luka Dončić von Platz eins verdrängt; der Franzose liegt bei rund 31 Punkten und 12 Rebounds pro Spiel."
+   "tag": "NBA Cup",
+   "text": "Atlanta steht nach dem 107:98 gegen Philadelphia im Halbfinale des NBA Cups; Aaron Wiggins entscheidet die Partie mit 18 Punkten im letzten Viertel."
   },
   {
    "tag": "NBA Cup",
-   "text": "Die K.-o.-Runde des NBA Cups beginnt: In der Nacht auf Samstag treffen Philadelphia auf Atlanta und San Antonio auf Dallas, in der Nacht auf Sonntag Boston auf Detroit und Memphis auf Portland – alle vier Viertelfinals laufen bei Prime Video."
+   "text": "San Antonio gewinnt das Texas-Duell in Dallas 129:122 und zieht ins Halbfinale ein; Wembanyama (40) übertrumpft Cooper Flagg (38)."
   },
   {
-   "tag": "Kings",
-   "text": "Sacramento hat sich nach dem 2:19-Start von Head Coach Doug Christie getrennt; GM Scott Perry fordert mehr Verantwortung und Struktur im Team."
-  },
-  {
-   "tag": "Kings",
-   "text": "Malik Monk soll sich am Montag geweigert haben, eingewechselt zu werden, und wurde laut Berichten vom Klub mit einer kleinen Geldstrafe belegt."
-  },
-  {
-   "tag": "Rekord",
-   "text": "Klay Thompson (Heat) ist jetzt die Nummer drei der ewigen Dreier-Liste der NBA und hat Ray Allen hinter sich gelassen."
-  },
-  {
-   "tag": "Spieltag",
-   "text": "Cleveland gewinnt 116:104 in Chicago und beendet die Serie der Bulls von vier Siegen in Folge."
-  },
-  {
-   "tag": "Trade",
-   "text": "Der Tausch ist perfekt: Phoenix gibt Jalen Green an New Orleans ab und bekommt Dejounte Murray plus zwei Zweitrunden-Picks."
-  },
-  {
-   "tag": "Lakers",
-   "text": "Luka Dončić legt beim Sieg in New Orleans 45 Punkte, 12 Rebounds, 11 Assists und 5 Steals auf und sieht seine Zukunft langfristig in Los Angeles."
-  },
-  {
-   "tag": "Spieltag",
-   "text": "Philadelphia gewinnt auch ohne LeBron James und Joel Embiid 119:103 gegen Denver und steht bei 18:5 – Jamal Murray traf für die Nuggets 39 Punkte."
-  },
-  {
-   "tag": "Nuggets",
-   "text": "Nach der dritten Niederlage in Folge denkt Denver-Coach David Adelman über Änderungen in der Startformation nach."
-  },
-  {
-   "tag": "Knicks",
-   "text": "Vierte Pleite in Serie für New York: Jalen Brunson kam in Milwaukee erneut nicht an die Freiwurflinie, Coach Mike Brown kritisiert die Schiedsrichter."
+   "tag": "NBA Cup",
+   "text": "In der Nacht auf Sonntag folgen die letzten Viertelfinals: Boston in Detroit (01:30 Uhr) und Memphis in Portland (04:00 Uhr), beide live bei Prime Video. Halbfinals und Finale steigen ab Dienstag in Las Vegas."
   },
   {
    "tag": "Verletzung",
-   "text": "Karl-Anthony Towns (Knicks) fehlte in Milwaukee kurzfristig mit Beschwerden an der rechten Achillessehne."
+   "text": "Detroit muss gegen Boston erneut auf Cade Cunningham verzichten, der wegen Kniebeschwerden das sechste Spiel in Folge verpasst; Portland plant ohne Damian Lillard (Wade)."
+  },
+  {
+   "tag": "Hawks",
+   "text": "Lu Dort musste im Viertelfinale gegen Philadelphia früh mit einer Prellung an der linken Schulter raus; weitere Untersuchungen sind möglich."
+  },
+  {
+   "tag": "Warriors",
+   "text": "Stephen Curry ist nach seiner Bauchmuskelzerrung zurück im Training und peilt ein Comeback am Montag in New Orleans an."
+  },
+  {
+   "tag": "Pacers",
+   "text": "Bitterer Rückschlag für Indiana: Quenton Jackson hat einen Ermüdungsbruch im Fuß (Jones-Fraktur) und fällt 10 bis 12 Wochen aus."
+  },
+  {
+   "tag": "Blazers",
+   "text": "Portlands Präsident Dewayne Hankins legt sein Amt nieder."
+  },
+  {
+   "tag": "Expansion",
+   "text": "Bei der geplanten NBA-Erweiterung nach Las Vegas gilt die Investorengruppe um die Familie Laurie inzwischen als Favorit."
+  },
+  {
+   "tag": "Magic",
+   "text": "Franz Wagner spielt eine Karrieresaison mit 24,6 Punkten, 7,9 Assists und 7,1 Rebounds im Schnitt; Tristan da Silva traf beim Sieg in Dallas alle sieben Dreier."
+  },
+  {
+   "tag": "Trade",
+   "text": "Der Tausch ist perfekt: Phoenix gibt Jalen Green an New Orleans ab und bekommt Dejounte Murray plus Zweitrunden-Picks – laut Berichten auf Wunsch von Devin Booker nach einem echten Aufbauspieler."
+  },
+  {
+   "tag": "Spurs",
+   "text": "Tobias Harris hat seine Wadenverletzung auskuriert und arbeitet an der Fitness für sein Spurs-Debüt."
   }
  ],
  "days": [
-  {
-   "label": "Fr 4.12. – Nacht auf Samstag",
-   "games": [
-    {
-     "away": "Philadelphia 76ers",
-     "home": "Atlanta Hawks",
-     "time": "01:00",
-     "iso": "2026-12-05T00:00:00Z",
-     "tv": [
-      "prime"
-     ],
-     "prime": true,
-     "tag": "NBA Cup Viertelfinale"
-    },
-    {
-     "away": "San Antonio Spurs",
-     "home": "Dallas Mavericks",
-     "time": "03:30",
-     "iso": "2026-12-05T02:30:00Z",
-     "tv": [
-      "prime"
-     ],
-     "prime": true,
-     "tag": "NBA Cup Viertelfinale"
-    }
-   ]
-  },
   {
    "label": "Sa 5.12. – Nacht auf Sonntag",
    "games": [
@@ -141,51 +109,63 @@
      "tag": "NBA Cup Viertelfinale"
     }
    ]
+  },
+  {
+   "label": "So 6.12. – Nacht auf Montag",
+   "games": [
+    {
+     "away": "Phoenix Suns",
+     "home": "Houston Rockets",
+     "time": "21:30",
+     "iso": "2026-12-06T20:30:00Z",
+     "tv": []
+    },
+    {
+     "away": "Milwaukee Bucks",
+     "home": "Utah Jazz",
+     "time": "23:00",
+     "iso": "2026-12-06T22:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Orlando Magic",
+     "home": "Cleveland Cavaliers",
+     "time": "00:00",
+     "iso": "2026-12-06T23:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Washington Wizards",
+     "home": "New York Knicks",
+     "time": "00:00",
+     "iso": "2026-12-06T23:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "LA Clippers",
+     "home": "Minnesota Timberwolves",
+     "time": "01:00",
+     "iso": "2026-12-07T00:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Los Angeles Lakers",
+     "home": "Oklahoma City Thunder",
+     "time": "01:00",
+     "iso": "2026-12-07T00:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Sacramento Kings",
+     "home": "Denver Nuggets",
+     "time": "03:00",
+     "iso": "2026-12-07T02:00:00Z",
+     "tv": []
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Phoenix Suns",
-   "home": "Houston Rockets",
-   "iso": "2026-12-06T20:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Milwaukee Bucks",
-   "home": "Utah Jazz",
-   "iso": "2026-12-06T22:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Orlando Magic",
-   "home": "Cleveland Cavaliers",
-   "iso": "2026-12-06T23:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Washington Wizards",
-   "home": "New York Knicks",
-   "iso": "2026-12-06T23:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "LA Clippers",
-   "home": "Minnesota Timberwolves",
-   "iso": "2026-12-07T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Los Angeles Lakers",
-   "home": "Oklahoma City Thunder",
-   "iso": "2026-12-07T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Sacramento Kings",
-   "home": "Denver Nuggets",
-   "iso": "2026-12-07T02:00:00Z",
-   "tv": []
-  },
   {
    "away": "Miami Heat",
    "home": "Indiana Pacers",
@@ -521,6 +501,24 @@
    "home": "Minnesota Timberwolves",
    "iso": "2026-12-17T02:30:00Z",
    "tv": []
+  },
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Indiana Pacers",
+   "iso": "2026-12-18T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Philadelphia 76ers",
+   "iso": "2026-12-18T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Denver Nuggets",
+   "iso": "2026-12-18T02:00:00Z",
+   "tv": []
   }
  ],
  "prime": [
@@ -534,7 +532,7 @@
   [
    "Philadelphia 76ers",
    18,
-   5
+   6
   ],
   [
    "Miami Heat",
@@ -547,13 +545,13 @@
    7
   ],
   [
-   "Boston Celtics",
+   "Atlanta Hawks",
    14,
    8
   ],
   [
-   "Atlanta Hawks",
-   13,
+   "Boston Celtics",
+   14,
    8
   ],
   [
@@ -610,7 +608,7 @@
  "west": [
   [
    "San Antonio Spurs",
-   18,
+   19,
    5
   ],
   [
@@ -639,14 +637,14 @@
    8
   ],
   [
-   "Dallas Mavericks",
-   12,
-   9
-  ],
-  [
    "Denver Nuggets",
    11,
    9
+  ],
+  [
+   "Dallas Mavericks",
+   12,
+   10
   ],
   [
    "Golden State Warriors",
@@ -1024,20 +1022,8 @@
   "featured": 0,
   "news": [
    {
-    "tag": "Nachholspiel",
-    "text": "Skyliners Frankfurt schlagen Würzburg 90:84 und sind nach dem Nachholspiel des 1. Spieltags mit 6:3 Siegen Tabellenfünfter."
-   },
-   {
-    "tag": "Nationalteam",
-    "text": "Nach dem gelösten WM-Ticket verliert das DBB-Team zum Jahresabschluss 92:94 gegen Polen in Frankfurt"
-   },
-   {
-    "tag": "EuroLeague",
-    "text": "Bayern verspielt gegen Maccabi Tel Aviv eine Führung und verliert nach einem 2:17-Lauf in der Schlussphase 79:87 zu Hause"
-   },
-   {
-    "tag": "Spielplan",
-    "text": "Nach der Länderspielpause geht es am Donnerstag, 3.12., 18:30 Uhr weiter: Frankfurt empfängt Würzburg im Nachholspiel vom 1. Spieltag"
+    "tag": "Spieltag",
+    "text": "Der 11. Spieltag startet am Samstag: Chemnitz empfängt Rostock (16 Uhr), Ludwigsburg spielt gegen Würzburg (18:30 Uhr) und Vechta gegen Hamburg (20 Uhr)."
    },
    {
     "tag": "Topspiel",
@@ -1048,16 +1034,24 @@
     "text": "Chemnitz gegen Rostock am Samstag, 5.12., 16 Uhr, läuft kostenlos bei Sport Bild, MDR und Dyn Sport Mix"
    },
    {
+    "tag": "EuroLeague",
+    "text": "Bayern verliert auch gegen Paris zu Hause (77:87); Andreas Obst fordert danach mehr Ehrlichkeit von seinen Mitspielern."
+   },
+   {
+    "tag": "Nachholspiel",
+    "text": "Skyliners Frankfurt schlagen Würzburg 90:84 und sind nach dem Nachholspiel des 1. Spieltags mit 6:3 Siegen Tabellenfünfter."
+   },
+   {
     "tag": "Tabelle",
     "text": "Bayern (9:1) führt vor Trier (7:2) sowie Rostock und Bonn (je 7:3), Jena und Hagen (je 2:8) bilden das Schlusslicht"
    },
    {
-    "tag": "Nachholspiel",
-    "text": "Braunschweig gegen ALBA aus dem 3. Spieltag steigt am Mittwoch, 16.12., um 20 Uhr"
+    "tag": "Montagsspiel",
+    "text": "Den 11. Spieltag beschließt Ulm gegen Bamberg am Montag, 7.12., um 20 Uhr."
    },
    {
-    "tag": "Liga",
-    "text": "Laut Ligareport 2025/26 erzielen die 18 BBL-Clubs zum dritten Mal in Folge einen Umsatzrekord (186,5 Mio. Euro)"
+    "tag": "Nachholspiel",
+    "text": "Braunschweig gegen ALBA aus dem 3. Spieltag steigt am Mittwoch, 16.12., um 20 Uhr"
    }
   ],
   "days": [
@@ -4354,7 +4348,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-04T18:02:26+01:00"
+  "updated": "2026-12-05T06:24:09+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4572,7 +4566,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-04T18:02:26+01:00",
+  "updated": "2026-12-05T06:24:09+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6159,7 +6153,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 4.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 5.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
