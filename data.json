@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:24:09+01:00",
+ "updated": "2026-12-05T18:02:22+01:00",
  "resultsLabel": "Fr 4.12. / Nacht auf Sa",
  "results": [
   {
@@ -43,11 +43,11 @@
   },
   {
    "tag": "NBA Cup",
-   "text": "In der Nacht auf Sonntag folgen die letzten Viertelfinals: Boston in Detroit (01:30 Uhr) und Memphis in Portland (04:00 Uhr), beide live bei Prime Video. Halbfinals und Finale steigen ab Dienstag in Las Vegas."
+   "text": "In der Nacht auf Sonntag folgen die letzten Viertelfinals: Boston in Detroit (01:30 Uhr) und Memphis in Portland (04:00 Uhr), beide bei Prime Video. Die Halbfinals steigen in der Nacht auf Mittwoch, das Finale am 11.12. (deutsche Zeit 12.12., 02:00 Uhr) im Hinkle Fieldhouse in Indianapolis."
   },
   {
    "tag": "Verletzung",
-   "text": "Detroit muss gegen Boston erneut auf Cade Cunningham verzichten, der wegen Kniebeschwerden das sechste Spiel in Folge verpasst; Portland plant ohne Damian Lillard (Wade)."
+   "text": "Detroit muss gegen Boston weiter ohne Cade Cunningham auskommen; bei Portland fehlt Damian Lillard (Wade) erneut, Jrue Holiday (Schulter) und Robert Williams (krank) sind fraglich."
   },
   {
    "tag": "Hawks",
@@ -62,12 +62,12 @@
    "text": "Bitterer Rückschlag für Indiana: Quenton Jackson hat einen Ermüdungsbruch im Fuß (Jones-Fraktur) und fällt 10 bis 12 Wochen aus."
   },
   {
-   "tag": "Blazers",
-   "text": "Portlands Präsident Dewayne Hankins legt sein Amt nieder."
+   "tag": "Mavericks",
+   "text": "Kyrie Irving zog sich im Viertelfinale gegen die Spurs beim Hechtsprung nach einem losen Ball eine Rückenprellung zu; ein Ausfall ist noch nicht bestätigt."
   },
   {
-   "tag": "Expansion",
-   "text": "Bei der geplanten NBA-Erweiterung nach Las Vegas gilt die Investorengruppe um die Familie Laurie inzwischen als Favorit."
+   "tag": "Spurs",
+   "text": "Wembanyama hält die Spurs-Starting-Five für die beste der Liga – das Quintett mit Harper, Castle, Fox und Vassell hat die beste Plus-Minus-Bilanz aller Aufstellungen."
   },
   {
    "tag": "Magic",
@@ -78,8 +78,8 @@
    "text": "Der Tausch ist perfekt: Phoenix gibt Jalen Green an New Orleans ab und bekommt Dejounte Murray plus Zweitrunden-Picks – laut Berichten auf Wunsch von Devin Booker nach einem echten Aufbauspieler."
   },
   {
-   "tag": "Spurs",
-   "text": "Tobias Harris hat seine Wadenverletzung auskuriert und arbeitet an der Fitness für sein Spurs-Debüt."
+   "tag": "Kings",
+   "text": "Malik Monk wurde laut Berichten von den Kings mit einer Geldstrafe belegt; außerdem ist Kevin Love nach eigener Aussage im Halb-Ruhestand, aber offen für NBA-Angebote."
   }
  ],
  "days": [
@@ -519,6 +519,78 @@
    "home": "Denver Nuggets",
    "iso": "2026-12-18T02:00:00Z",
    "tv": []
+  },
+  {
+   "away": "Oklahoma City Thunder",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Miami Heat",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Washington Wizards",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Boston Celtics",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Brooklyn Nets",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Detroit Pistons",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Toronto Raptors",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Houston Rockets",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Phoenix Suns",
+   "home": "Milwaukee Bucks",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "New Orleans Pelicans",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
   }
  ],
  "prime": [
@@ -946,8 +1018,15 @@
  ],
  "playersAsOf": "Stand 4.12. (nach den Spielen vom 3.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "Do 3.12. / Nachholspiel 1. Spieltag",
+  "resultsLabel": "Sa 5.12. / 11. Spieltag",
   "results": [
+   {
+    "away": "Rostock Seawolves",
+    "home": "Chemnitz 99ers",
+    "as": 88,
+    "hs": 87,
+    "note": "11. Spieltag · Sa 5.12."
+   },
    {
     "away": "Würzburg Baskets",
     "home": "Skyliners Frankfurt",
@@ -1010,20 +1089,13 @@
     "as": 86,
     "hs": 67,
     "note": "10. Spieltag · Sa 21.11."
-   },
-   {
-    "away": "Rasta Vechta",
-    "home": "Würzburg Baskets",
-    "as": 97,
-    "hs": 91,
-    "note": "10. Spieltag · Fr 20.11. · n. V."
    }
   ],
   "featured": 0,
   "news": [
    {
     "tag": "Spieltag",
-    "text": "Der 11. Spieltag startet am Samstag: Chemnitz empfängt Rostock (16 Uhr), Ludwigsburg spielt gegen Würzburg (18:30 Uhr) und Vechta gegen Hamburg (20 Uhr)."
+    "text": "Rostock gewinnt zum Start des 11. Spieltags 88:87 in Chemnitz. Am Abend folgen Ludwigsburg gegen Würzburg (18:30 Uhr) und Vechta gegen Hamburg (20 Uhr)."
    },
    {
     "tag": "Topspiel",
@@ -1031,7 +1103,7 @@
    },
    {
     "tag": "Free-TV",
-    "text": "Chemnitz gegen Rostock am Samstag, 5.12., 16 Uhr, läuft kostenlos bei Sport Bild, MDR und Dyn Sport Mix"
+    "text": "Chemnitz gegen Rostock lief zusätzlich kostenlos bei Sport Bild, MDR und Dyn Sport Mix."
    },
    {
     "tag": "EuroLeague",
@@ -1043,7 +1115,7 @@
    },
    {
     "tag": "Tabelle",
-    "text": "Bayern (9:1) führt vor Trier (7:2) sowie Rostock und Bonn (je 7:3), Jena und Hagen (je 2:8) bilden das Schlusslicht"
+    "text": "Bayern (9:1) führt vor Rostock (8:3), Trier (7:2) und Bonn (7:3); Jena und Hagen (je 2:8) bilden das Schlusslicht."
    },
    {
     "tag": "Montagsspiel",
@@ -1065,7 +1137,10 @@
       "time": "16:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "status": "final",
+      "as": 88,
+      "hs": 87
      },
      {
       "away": "Würzburg Baskets",
@@ -1330,16 +1405,16 @@
     248
    ],
    [
+    "Rostock Seawolves",
+    8,
+    3,
+    90
+   ],
+   [
     "Gladiators Trier",
     7,
     2,
     87
-   ],
-   [
-    "Rostock Seawolves",
-    7,
-    3,
-    89
    ],
    [
     "Telekom Baskets Bonn",
@@ -1378,12 +1453,6 @@
     -5
    ],
    [
-    "Chemnitz 99ers",
-    4,
-    6,
-    22
-   ],
-   [
     "Würzburg Baskets",
     4,
     6,
@@ -1414,6 +1483,12 @@
     -91
    ],
    [
+    "Chemnitz 99ers",
+    4,
+    7,
+    21
+   ],
+   [
     "Löwen Braunschweig",
     3,
     7,
@@ -1434,24 +1509,24 @@
   ],
   "highlights": [
    {
+    "title": "Rostock gewinnt den Ostkrimi",
+    "text": "Die Seawolves setzen sich zum Auftakt des 11. Spieltags mit 88:87 in Chemnitz durch und klettern mit 8:3 Siegen auf Rang zwei.",
+    "game": 0
+   },
+   {
     "title": "Frankfurt gewinnt das Nachholspiel",
     "text": "Die Skyliners setzen sich im Nachholspiel des 1. Spieltags 90:84 gegen Würzburg durch und springen mit 6:3 Siegen auf Rang fünf.",
-    "game": 0
+    "game": 1
    },
    {
     "title": "Bayern bleibt das Maß der Dinge",
     "text": "Der Spitzenreiter gewinnt auch das zweite Saisonduell mit dem Meister ALBA: Nach einem starken Start in die zweite Halbzeit steht ein 90:79 vor 14.500 Fans in Berlin. Johannes Voigtmann war bester Münchner Werfer.",
-    "game": 2
+    "game": 3
    },
    {
     "title": "Chemnitz knackt die Trierer Festung",
     "text": "Nach sieben Siegen am Stück kassiert Trier die erste Heimpleite der Saison. Chemnitz hält die Gladiators beim Dreier klein und gewinnt 93:80, Phlandrous Fleming Jr. glänzt mit 22 Punkten, 6 Rebounds und 6 Assists.",
-    "game": 6
-   },
-   {
-    "title": "Vechta jubelt nach Verlängerung",
-    "text": "Rasta Vechta entführt nach Overtime ein 97:91 aus Würzburg – ein Krimi zum Auftakt des 10. Spieltags.",
-    "game": 9
+    "game": 7
    }
   ],
   "players": [
@@ -4348,7 +4423,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-05T06:24:09+01:00"
+  "updated": "2026-12-05T18:02:22+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4566,7 +4641,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-05T06:24:09+01:00",
+  "updated": "2026-12-05T18:02:22+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6153,7 +6228,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 5.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 5.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
