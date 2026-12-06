@@ -1,115 +1,93 @@
 {
- "updated": "2026-12-05T18:02:22+01:00",
- "resultsLabel": "Fr 4.12. / Nacht auf Sa",
+ "updated": "2026-12-06T06:22:21+01:00",
+ "resultsLabel": "Sa 5.12. / Nacht auf So",
  "results": [
   {
-   "away": "Philadelphia 76ers",
-   "home": "Atlanta Hawks",
-   "as": 98,
-   "hs": 107,
+   "away": "Boston Celtics",
+   "home": "Detroit Pistons",
+   "as": 117,
+   "hs": 103,
    "prime": true,
-   "note": "NBA Cup Viertelfinale · Aaron Wiggins 18 Pkt (alle im 4. Viertel) · LeBron James 28 Pkt"
+   "note": "NBA Cup Viertelfinale · Jayson Tatum 27 Pkt, 6 Reb, 6 Ast · Ausar Thompson 18 Pkt, 13 Reb, 10 Ast"
   },
   {
-   "away": "San Antonio Spurs",
-   "home": "Dallas Mavericks",
-   "as": 129,
-   "hs": 122,
+   "away": "Memphis Grizzlies",
+   "home": "Portland Trail Blazers",
+   "as": 102,
+   "hs": 88,
    "prime": true,
-   "note": "NBA Cup Viertelfinale · Victor Wembanyama 40 Pkt · Cooper Flagg 38 Pkt · De'Aaron Fox 13 Ast"
+   "note": "NBA Cup Viertelfinale · Cam Spencer 24 Pkt, 7 Ast · Deni Avdija 23 Pkt, 9 Reb"
   }
  ],
  "featured": 0,
  "highlights": [
   {
-   "title": "Wiggins schießt Atlanta ins Halbfinale",
-   "text": "Aaron Wiggins erzielt alle seine 18 Punkte im Schlussviertel und führt die Hawks zum 107:98 gegen Philadelphia. LeBron James kommt für die 76ers auf 28 Punkte, Atlanta verliert Lu Dort früh mit einer Schulterprellung.",
+   "title": "Celtics stürmen ins Halbfinale",
+   "text": "Boston gewinnt das Cup-Viertelfinale in Detroit 117:103 – der Schlüssel war ein 38:23 im dritten Viertel. Jayson Tatum führt die Celtics mit 27 Punkten an, im Halbfinale wartet Atlanta.",
    "game": 0
   },
   {
-   "title": "Spurs gewinnen das Texas-Duell",
-   "text": "San Antonio setzt sich im Viertelfinale 129:122 in Dallas durch. Victor Wembanyama liefert 40 Punkte, De'Aaron Fox verteilt 13 Assists – Cooper Flaggs 38 Punkte reichen den Mavericks nicht.",
+   "title": "Triple-Double von Ausar Thompson",
+   "text": "Ohne Cade Cunningham und Jalen Duren hält Ausar Thompson die Pistons mit 18 Punkten, 13 Rebounds und 10 Assists im Spiel – am Ende reicht es nicht.",
+   "game": 0
+  },
+  {
+   "title": "Memphis macht das Halbfinale komplett",
+   "text": "Die Grizzlies gewinnen in Portland 102:88 und treffen im Cup-Halbfinale auf San Antonio. Cam Spencer führt Memphis mit 24 Punkten und 7 Assists an, Deni Avdija kommt für die Blazers auf 23 Punkte.",
    "game": 1
   }
  ],
  "news": [
   {
    "tag": "NBA Cup",
-   "text": "Atlanta steht nach dem 107:98 gegen Philadelphia im Halbfinale des NBA Cups; Aaron Wiggins entscheidet die Partie mit 18 Punkten im letzten Viertel."
+   "text": "Boston gewinnt das Viertelfinale in Detroit 117:103 und trifft im Halbfinale auf Atlanta; Jayson Tatum erzielt 27 Punkte."
   },
   {
    "tag": "NBA Cup",
-   "text": "San Antonio gewinnt das Texas-Duell in Dallas 129:122 und zieht ins Halbfinale ein; Wembanyama (40) übertrumpft Cooper Flagg (38)."
+   "text": "Memphis gewinnt 102:88 in Portland und spielt im Halbfinale gegen San Antonio; Cam Spencer erzielt 24 Punkte für die Grizzlies."
+  },
+  {
+   "tag": "Pistons",
+   "text": "Ausar Thompson gelingt beim Aus im Cup ein Triple-Double (18 Punkte, 13 Rebounds, 10 Assists); Cade Cunningham fehlte wegen Kniebeschwerden das sechste Spiel in Folge."
   },
   {
    "tag": "NBA Cup",
-   "text": "In der Nacht auf Sonntag folgen die letzten Viertelfinals: Boston in Detroit (01:30 Uhr) und Memphis in Portland (04:00 Uhr), beide bei Prime Video. Die Halbfinals steigen in der Nacht auf Mittwoch, das Finale am 11.12. (deutsche Zeit 12.12., 02:00 Uhr) im Hinkle Fieldhouse in Indianapolis."
+   "text": "Atlanta und San Antonio hatten bereits am Freitag das Halbfinale erreicht – die Semifinals steigen am Dienstag, die Anwurfzeiten stehen noch nicht fest."
+  },
+  {
+   "tag": "Comeback",
+   "text": "Stephen Curry soll am Montag gegen New Orleans nach seiner Rumpfverletzung wieder für Golden State auflaufen."
+  },
+  {
+   "tag": "Expansion",
+   "text": "Die sogenannte Laurie-Gruppe gilt als Favorit auf ein mögliches neues NBA-Team in Las Vegas."
+  },
+  {
+   "tag": "Blazers",
+   "text": "Portlands Präsident Dewayne Hankins tritt von seinem Posten zurück."
   },
   {
    "tag": "Verletzung",
-   "text": "Detroit muss gegen Boston weiter ohne Cade Cunningham auskommen; bei Portland fehlt Damian Lillard (Wade) erneut, Jrue Holiday (Schulter) und Robert Williams (krank) sind fraglich."
+   "text": "Pacers-Guard Quenton Jackson hat einen Jones-Bruch im Fuß erlitten und fällt 10 bis 12 Wochen aus."
   },
   {
-   "tag": "Hawks",
-   "text": "Lu Dort musste im Viertelfinale gegen Philadelphia früh mit einer Prellung an der linken Schulter raus; weitere Untersuchungen sind möglich."
+   "tag": "Knicks",
+   "text": "Karl-Anthony Towns und Andre Drummond sind für das Heimspiel gegen Washington wieder einsatzbereit, OG Anunoby ist wegen Oberschenkelproblemen fraglich."
   },
   {
-   "tag": "Warriors",
-   "text": "Stephen Curry ist nach seiner Bauchmuskelzerrung zurück im Training und peilt ein Comeback am Montag in New Orleans an."
+   "tag": "Verletzung",
+   "text": "Jazz-Guard Josh Green fällt mit einer Knöchelverstauchung mindestens zehn Tage aus."
   },
   {
-   "tag": "Pacers",
-   "text": "Bitterer Rückschlag für Indiana: Quenton Jackson hat einen Ermüdungsbruch im Fuß (Jones-Fraktur) und fällt 10 bis 12 Wochen aus."
+   "tag": "Nuggets",
+   "text": "Denver steht laut Teamquellen trotz vier Niederlagen aus fünf Spielen zu Coach David Adelman; Spencer Jones lässt seinen verletzten Daumen von einem Spezialisten untersuchen."
   },
   {
-   "tag": "Mavericks",
-   "text": "Kyrie Irving zog sich im Viertelfinale gegen die Spurs beim Hechtsprung nach einem losen Ball eine Rückenprellung zu; ein Ausfall ist noch nicht bestätigt."
-  },
-  {
-   "tag": "Spurs",
-   "text": "Wembanyama hält die Spurs-Starting-Five für die beste der Liga – das Quintett mit Harper, Castle, Fox und Vassell hat die beste Plus-Minus-Bilanz aller Aufstellungen."
-  },
-  {
-   "tag": "Magic",
-   "text": "Franz Wagner spielt eine Karrieresaison mit 24,6 Punkten, 7,9 Assists und 7,1 Rebounds im Schnitt; Tristan da Silva traf beim Sieg in Dallas alle sieben Dreier."
-  },
-  {
-   "tag": "Trade",
-   "text": "Der Tausch ist perfekt: Phoenix gibt Jalen Green an New Orleans ab und bekommt Dejounte Murray plus Zweitrunden-Picks – laut Berichten auf Wunsch von Devin Booker nach einem echten Aufbauspieler."
-  },
-  {
-   "tag": "Kings",
-   "text": "Malik Monk wurde laut Berichten von den Kings mit einer Geldstrafe belegt; außerdem ist Kevin Love nach eigener Aussage im Halb-Ruhestand, aber offen für NBA-Angebote."
+   "tag": "Kevin Love",
+   "text": "Kevin Love bezeichnet sich als „halb im Ruhestand“, ist für Angebote aus der NBA aber weiter offen."
   }
  ],
  "days": [
-  {
-   "label": "Sa 5.12. – Nacht auf Sonntag",
-   "games": [
-    {
-     "away": "Boston Celtics",
-     "home": "Detroit Pistons",
-     "time": "01:30",
-     "iso": "2026-12-06T00:30:00Z",
-     "tv": [
-      "prime"
-     ],
-     "prime": true,
-     "tag": "NBA Cup Viertelfinale"
-    },
-    {
-     "away": "Memphis Grizzlies",
-     "home": "Portland Trail Blazers",
-     "time": "04:00",
-     "iso": "2026-12-06T03:00:00Z",
-     "tv": [
-      "prime"
-     ],
-     "prime": true,
-     "tag": "NBA Cup Viertelfinale"
-    }
-   ]
-  },
   {
    "label": "So 6.12. – Nacht auf Montag",
    "games": [
@@ -163,35 +141,44 @@
      "tv": []
     }
    ]
+  },
+  {
+   "label": "Mo 7.12. – Nacht auf Dienstag",
+   "games": [
+    {
+     "away": "Miami Heat",
+     "home": "Indiana Pacers",
+     "time": "01:00",
+     "iso": "2026-12-08T00:00:00Z",
+     "tv": [
+      "sky"
+     ]
+    },
+    {
+     "away": "Charlotte Hornets",
+     "home": "Toronto Raptors",
+     "time": "01:30",
+     "iso": "2026-12-08T00:30:00Z",
+     "tv": []
+    },
+    {
+     "away": "Brooklyn Nets",
+     "home": "Chicago Bulls",
+     "time": "02:00",
+     "iso": "2026-12-08T01:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Golden State Warriors",
+     "home": "New Orleans Pelicans",
+     "time": "02:00",
+     "iso": "2026-12-08T01:00:00Z",
+     "tv": []
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Miami Heat",
-   "home": "Indiana Pacers",
-   "iso": "2026-12-08T00:00:00Z",
-   "tv": [
-    "sky"
-   ]
-  },
-  {
-   "away": "Charlotte Hornets",
-   "home": "Toronto Raptors",
-   "iso": "2026-12-08T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Brooklyn Nets",
-   "home": "Chicago Bulls",
-   "iso": "2026-12-08T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Golden State Warriors",
-   "home": "New Orleans Pelicans",
-   "iso": "2026-12-08T01:00:00Z",
-   "tv": []
-  },
   {
    "away": "New York Knicks",
    "home": "Charlotte Hornets",
@@ -207,6 +194,12 @@
   {
    "away": "Indiana Pacers",
    "home": "Washington Wizards",
+   "iso": "2026-12-11T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Detroit Pistons",
+   "home": "Philadelphia 76ers",
    "iso": "2026-12-11T00:00:00Z",
    "tv": []
   },
@@ -501,96 +494,6 @@
    "home": "Minnesota Timberwolves",
    "iso": "2026-12-17T02:30:00Z",
    "tv": []
-  },
-  {
-   "away": "Portland Trail Blazers",
-   "home": "Indiana Pacers",
-   "iso": "2026-12-18T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Dallas Mavericks",
-   "home": "Philadelphia 76ers",
-   "iso": "2026-12-18T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Atlanta Hawks",
-   "home": "Denver Nuggets",
-   "iso": "2026-12-18T02:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Oklahoma City Thunder",
-   "home": "Charlotte Hornets",
-   "iso": "2026-12-19T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "LA Clippers",
-   "home": "Miami Heat",
-   "iso": "2026-12-19T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "New York Knicks",
-   "home": "Washington Wizards",
-   "iso": "2026-12-19T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Utah Jazz",
-   "home": "Boston Celtics",
-   "iso": "2026-12-19T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Orlando Magic",
-   "home": "Brooklyn Nets",
-   "iso": "2026-12-19T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Cleveland Cavaliers",
-   "home": "Detroit Pistons",
-   "iso": "2026-12-19T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Golden State Warriors",
-   "home": "Toronto Raptors",
-   "iso": "2026-12-19T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Houston Rockets",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Phoenix Suns",
-   "home": "Milwaukee Bucks",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Los Angeles Lakers",
-   "home": "Minnesota Timberwolves",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Sacramento Kings",
-   "home": "New Orleans Pelicans",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Chicago Bulls",
-   "home": "San Antonio Spurs",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
   }
  ],
  "prime": [
@@ -612,9 +515,9 @@
    7
   ],
   [
-   "Detroit Pistons",
-   14,
-   7
+   "Boston Celtics",
+   15,
+   8
   ],
   [
    "Atlanta Hawks",
@@ -622,7 +525,7 @@
    8
   ],
   [
-   "Boston Celtics",
+   "Detroit Pistons",
    14,
    8
   ],
@@ -699,12 +602,12 @@
    6
   ],
   [
-   "Portland Trail Blazers",
-   15,
-   7
+   "Memphis Grizzlies",
+   16,
+   8
   ],
   [
-   "Memphis Grizzlies",
+   "Portland Trail Blazers",
    15,
    8
   ],
@@ -784,15 +687,15 @@
   {
    "name": "Victor Wembanyama",
    "team": "San Antonio Spurs",
-   "gp": 21,
-   "min": 31.0,
-   "pts": 31.0,
-   "reb": 12.5,
-   "ast": 3.2,
+   "gp": 22,
+   "min": 31.2,
+   "pts": 31.4,
+   "reb": 12.2,
+   "ast": 3.1,
    "stl": 1.5,
-   "blk": 3.8,
-   "fg": 53.8,
-   "tp": 32.6
+   "blk": 3.7,
+   "fg": 54.1,
+   "tp": 33.1
   },
   {
    "name": "Giannis Antetokounmpo",
@@ -873,17 +776,17 @@
    "tp": 37.2
   },
   {
-   "name": "Tyrese Maxey",
-   "team": "Philadelphia 76ers",
-   "gp": 22,
-   "min": 35.2,
-   "pts": 25.1,
-   "reb": 3.4,
-   "ast": 5.7,
-   "stl": 1.2,
-   "blk": 0.4,
-   "fg": 47.6,
-   "tp": 34.5
+   "name": "Cooper Flagg",
+   "team": "Dallas Mavericks",
+   "gp": 21,
+   "min": 34.3,
+   "pts": 25.2,
+   "reb": 6.5,
+   "ast": 6.9,
+   "stl": 2.1,
+   "blk": 1.0,
+   "fg": 47.4,
+   "tp": 31.4
   },
   {
    "name": "Darius Acuff Jr.",
@@ -925,17 +828,17 @@
    "tp": 32.6
   },
   {
-   "name": "Cooper Flagg",
-   "team": "Dallas Mavericks",
-   "gp": 20,
-   "min": 34.0,
-   "pts": 24.6,
-   "reb": 6.5,
-   "ast": 6.9,
-   "stl": 2.2,
-   "blk": 1.0,
-   "fg": 47.0,
-   "tp": 31.6
+   "name": "Tyrese Maxey",
+   "team": "Philadelphia 76ers",
+   "gp": 23,
+   "min": 35.4,
+   "pts": 24.7,
+   "reb": 3.4,
+   "ast": 5.7,
+   "stl": 1.3,
+   "blk": 0.4,
+   "fg": 46.4,
+   "tp": 33.1
   },
   {
    "name": "Franz Wagner",
@@ -1016,10 +919,24 @@
    "tp": 40.0
   }
  ],
- "playersAsOf": "Stand 4.12. (nach den Spielen vom 3.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 6.12. (nach den Spielen vom 4.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
   "resultsLabel": "Sa 5.12. / 11. Spieltag",
   "results": [
+   {
+    "away": "Veolia Towers Hamburg",
+    "home": "Rasta Vechta",
+    "as": 102,
+    "hs": 110,
+    "note": "11. Spieltag · Sa 5.12."
+   },
+   {
+    "away": "Würzburg Baskets",
+    "home": "MHP Riesen Ludwigsburg",
+    "as": 81,
+    "hs": 88,
+    "note": "11. Spieltag · Sa 5.12."
+   },
    {
     "away": "Rostock Seawolves",
     "home": "Chemnitz 99ers",
@@ -1075,47 +992,29 @@
     "as": 93,
     "hs": 80,
     "note": "10. Spieltag · Sa 21.11."
-   },
-   {
-    "away": "Bamberg Baskets",
-    "home": "Löwen Braunschweig",
-    "as": 82,
-    "hs": 75,
-    "note": "10. Spieltag · Sa 21.11."
-   },
-   {
-    "away": "Rostock Seawolves",
-    "home": "Science City Jena",
-    "as": 86,
-    "hs": 67,
-    "note": "10. Spieltag · Sa 21.11."
    }
   ],
   "featured": 0,
   "news": [
    {
     "tag": "Spieltag",
-    "text": "Rostock gewinnt zum Start des 11. Spieltags 88:87 in Chemnitz. Am Abend folgen Ludwigsburg gegen Würzburg (18:30 Uhr) und Vechta gegen Hamburg (20 Uhr)."
+    "text": "Am Samstag gewinnen Rostock in Chemnitz (88:87), Ludwigsburg gegen Würzburg (88:81) und Vechta gegen Hamburg (110:102)."
+   },
+   {
+    "tag": "Heute",
+    "text": "Am Sonntag spielen ab 15 Uhr MBC gegen ALBA, Oldenburg gegen Trier und Hagen gegen Jena, um 16:30 Uhr Braunschweig gegen Frankfurt."
    },
    {
     "tag": "Topspiel",
-    "text": "Dyn-Topspiel des 11. Spieltags: Bayern gegen Bonn am Sonntag, 6.12., um 18 Uhr"
+    "text": "Dyn-Topspiel des 11. Spieltags: Bayern gegen Bonn am Sonntag, 6.12., um 18 Uhr."
    },
    {
-    "tag": "Free-TV",
-    "text": "Chemnitz gegen Rostock lief zusätzlich kostenlos bei Sport Bild, MDR und Dyn Sport Mix."
+    "tag": "Tabelle",
+    "text": "Bayern (9:1) führt vor Rostock (8:3), Trier (7:2) und Bonn (7:3); Ludwigsburg springt mit 7:4 auf Rang fünf."
    },
    {
     "tag": "EuroLeague",
     "text": "Bayern verliert auch gegen Paris zu Hause (77:87); Andreas Obst fordert danach mehr Ehrlichkeit von seinen Mitspielern."
-   },
-   {
-    "tag": "Nachholspiel",
-    "text": "Skyliners Frankfurt schlagen Würzburg 90:84 und sind nach dem Nachholspiel des 1. Spieltags mit 6:3 Siegen Tabellenfünfter."
-   },
-   {
-    "tag": "Tabelle",
-    "text": "Bayern (9:1) führt vor Rostock (8:3), Trier (7:2) und Bonn (7:3); Jena und Hagen (je 2:8) bilden das Schlusslicht."
    },
    {
     "tag": "Montagsspiel",
@@ -1123,45 +1022,14 @@
    },
    {
     "tag": "Nachholspiel",
-    "text": "Braunschweig gegen ALBA aus dem 3. Spieltag steigt am Mittwoch, 16.12., um 20 Uhr"
+    "text": "Braunschweig gegen ALBA aus dem 3. Spieltag steigt am Mittwoch, 16.12., um 20 Uhr."
+   },
+   {
+    "tag": "Ausblick",
+    "text": "Nach dem Montagsspiel folgt eine Pause bis zum 12. Spieltag ab Freitag, 18.12. (Hamburg gegen Ludwigsburg)."
    }
   ],
   "days": [
-   {
-    "label": "Sa 5.12. – 11. Spieltag",
-    "games": [
-     {
-      "away": "Rostock Seawolves",
-      "home": "Chemnitz 99ers",
-      "iso": "2026-12-05T15:00:00Z",
-      "time": "16:00",
-      "tv": [
-       "dyn"
-      ],
-      "status": "final",
-      "as": 88,
-      "hs": 87
-     },
-     {
-      "away": "Würzburg Baskets",
-      "home": "MHP Riesen Ludwigsburg",
-      "iso": "2026-12-05T17:30:00Z",
-      "time": "18:30",
-      "tv": [
-       "dyn"
-      ]
-     },
-     {
-      "away": "Veolia Towers Hamburg",
-      "home": "Rasta Vechta",
-      "iso": "2026-12-05T19:00:00Z",
-      "time": "20:00",
-      "tv": [
-       "dyn"
-      ]
-     }
-    ]
-   },
    {
     "label": "So 6.12. – 11. Spieltag",
     "games": [
@@ -1212,18 +1080,23 @@
       "tag": "Dyn Topspiel"
      }
     ]
+   },
+   {
+    "label": "Mo 7.12. – 11. Spieltag",
+    "games": [
+     {
+      "away": "Bamberg Baskets",
+      "home": "ratiopharm Ulm",
+      "iso": "2026-12-07T19:00:00Z",
+      "time": "20:00",
+      "tv": [
+       "dyn"
+      ]
+     }
+    ]
    }
   ],
   "broadcasts": [
-   {
-    "away": "Bamberg Baskets",
-    "home": "ratiopharm Ulm",
-    "iso": "2026-12-07T19:00:00Z",
-    "time": "20:00",
-    "tv": [
-     "dyn"
-    ]
-   },
    {
     "away": "ALBA Berlin",
     "home": "Löwen Braunschweig",
@@ -1423,16 +1296,16 @@
     75
    ],
    [
+    "MHP Riesen Ludwigsburg",
+    7,
+    4,
+    24
+   ],
+   [
     "Skyliners Frankfurt",
     6,
     3,
     28
-   ],
-   [
-    "MHP Riesen Ludwigsburg",
-    6,
-    4,
-    17
    ],
    [
     "Mitteldeutscher BC",
@@ -1453,28 +1326,16 @@
     -5
    ],
    [
-    "Würzburg Baskets",
-    4,
+    "Rasta Vechta",
+    5,
     6,
-    -24
+    -35
    ],
    [
     "ratiopharm Ulm",
     4,
     6,
     -27
-   ],
-   [
-    "Rasta Vechta",
-    4,
-    6,
-    -43
-   ],
-   [
-    "Veolia Towers Hamburg",
-    4,
-    6,
-    -64
    ],
    [
     "EWE Baskets Oldenburg",
@@ -1487,6 +1348,18 @@
     4,
     7,
     21
+   ],
+   [
+    "Würzburg Baskets",
+    4,
+    7,
+    -31
+   ],
+   [
+    "Veolia Towers Hamburg",
+    4,
+    7,
+    -72
    ],
    [
     "Löwen Braunschweig",
@@ -1509,27 +1382,40 @@
   ],
   "highlights": [
    {
+    "title": "Vechta gewinnt das Punktefestival",
+    "text": "Rasta Vechta schlägt die Veolia Towers Hamburg in einer offensiv geprägten Partie 110:102 und steht jetzt bei 5:6 Siegen.",
+    "game": 0
+   },
+   {
+    "title": "Ludwigsburg bleibt oben dran",
+    "text": "Die MHP Riesen besiegen Würzburg 88:81 und schieben sich mit 7:4 Siegen auf Rang fünf; für Würzburg ist es die zweite Niederlage binnen drei Tagen.",
+    "game": 1
+   },
+   {
     "title": "Rostock gewinnt den Ostkrimi",
     "text": "Die Seawolves setzen sich zum Auftakt des 11. Spieltags mit 88:87 in Chemnitz durch und klettern mit 8:3 Siegen auf Rang zwei.",
-    "game": 0
+    "game": 2
    },
    {
     "title": "Frankfurt gewinnt das Nachholspiel",
     "text": "Die Skyliners setzen sich im Nachholspiel des 1. Spieltags 90:84 gegen Würzburg durch und springen mit 6:3 Siegen auf Rang fünf.",
-    "game": 1
-   },
-   {
-    "title": "Bayern bleibt das Maß der Dinge",
-    "text": "Der Spitzenreiter gewinnt auch das zweite Saisonduell mit dem Meister ALBA: Nach einem starken Start in die zweite Halbzeit steht ein 90:79 vor 14.500 Fans in Berlin. Johannes Voigtmann war bester Münchner Werfer.",
     "game": 3
-   },
-   {
-    "title": "Chemnitz knackt die Trierer Festung",
-    "text": "Nach sieben Siegen am Stück kassiert Trier die erste Heimpleite der Saison. Chemnitz hält die Gladiators beim Dreier klein und gewinnt 93:80, Phlandrous Fleming Jr. glänzt mit 22 Punkten, 6 Rebounds und 6 Assists.",
-    "game": 7
    }
   ],
   "players": [
+   {
+    "name": "Tommy Kuhse",
+    "team": "Rasta Vechta",
+    "gp": 5,
+    "min": 27.5,
+    "pts": 20.6,
+    "reb": 4.0,
+    "ast": 6.8,
+    "stl": 1.2,
+    "blk": 0.0,
+    "fg": 50.6,
+    "tp": 37.0
+   },
    {
     "name": "Spencer Reaves",
     "team": "Mitteldeutscher BC",
@@ -1542,32 +1428,6 @@
     "blk": 0.1,
     "fg": 45.7,
     "tp": 46.9
-   },
-   {
-    "name": "Tommy Kuhse",
-    "team": "Rasta Vechta",
-    "gp": 4,
-    "min": 26.9,
-    "pts": 19.0,
-    "reb": 4.5,
-    "ast": 6.8,
-    "stl": 1.3,
-    "blk": 0.0,
-    "fg": 50.0,
-    "tp": 31.8
-   },
-   {
-    "name": "Jahvon Henry-Blair",
-    "team": "Veolia Towers Hamburg",
-    "gp": 3,
-    "min": 32.6,
-    "pts": 18.0,
-    "reb": 4.0,
-    "ast": 4.7,
-    "stl": 1.3,
-    "blk": 0.3,
-    "fg": 36.2,
-    "tp": 37.0
    },
    {
     "name": "Trenton Gibson",
@@ -1583,19 +1443,6 @@
     "tp": 35.2
    },
    {
-    "name": "Judah Mintz",
-    "team": "Skyliners Frankfurt",
-    "gp": 8,
-    "min": 24.2,
-    "pts": 17.8,
-    "reb": 3.3,
-    "ast": 3.5,
-    "stl": 1.8,
-    "blk": 0.1,
-    "fg": 56.3,
-    "tp": 46.7
-   },
-   {
     "name": "Devin Askew",
     "team": "Löwen Braunschweig",
     "gp": 5,
@@ -1609,17 +1456,30 @@
     "tp": 55.6
    },
    {
+    "name": "Judah Mintz",
+    "team": "Skyliners Frankfurt",
+    "gp": 9,
+    "min": 24.1,
+    "pts": 17.4,
+    "reb": 3.3,
+    "ast": 3.7,
+    "stl": 1.7,
+    "blk": 0.1,
+    "fg": 54.1,
+    "tp": 38.9
+   },
+   {
     "name": "Ishmael Leggett",
     "team": "MHP Riesen Ludwigsburg",
-    "gp": 10,
-    "min": 27.6,
-    "pts": 17.2,
-    "reb": 4.6,
-    "ast": 1.9,
-    "stl": 0.9,
+    "gp": 11,
+    "min": 27.9,
+    "pts": 17.4,
+    "reb": 4.5,
+    "ast": 2.2,
+    "stl": 0.8,
     "blk": 0.2,
-    "fg": 46.6,
-    "tp": 41.5
+    "fg": 47.3,
+    "tp": 43.2
    },
    {
     "name": "Eli Brooks",
@@ -1633,6 +1493,32 @@
     "blk": 0.1,
     "fg": 55.8,
     "tp": 39.5
+   },
+   {
+    "name": "Phlandrous Fleming Jr.",
+    "team": "Chemnitz 99ers",
+    "gp": 10,
+    "min": 29.6,
+    "pts": 16.4,
+    "reb": 4.0,
+    "ast": 6.6,
+    "stl": 1.9,
+    "blk": 0.4,
+    "fg": 47.5,
+    "tp": 35.0
+   },
+   {
+    "name": "TJ Crockett Jr.",
+    "team": "Rostock Seawolves",
+    "gp": 11,
+    "min": 26.2,
+    "pts": 16.4,
+    "reb": 2.7,
+    "ast": 3.0,
+    "stl": 0.4,
+    "blk": 0.3,
+    "fg": 45.7,
+    "tp": 37.0
    },
    {
     "name": "London Perrantes",
@@ -1661,19 +1547,6 @@
     "tp": 36.8
    },
    {
-    "name": "Phlandrous Fleming Jr.",
-    "team": "Chemnitz 99ers",
-    "gp": 9,
-    "min": 29.2,
-    "pts": 15.8,
-    "reb": 3.9,
-    "ast": 7.0,
-    "stl": 2.1,
-    "blk": 0.3,
-    "fg": 46.3,
-    "tp": 32.7
-   },
-   {
     "name": "Michael Rataj",
     "team": "ratiopharm Ulm",
     "gp": 10,
@@ -1687,32 +1560,6 @@
     "tp": 46.4
    },
    {
-    "name": "Stefan Smith",
-    "team": "Chemnitz 99ers",
-    "gp": 10,
-    "min": 29.7,
-    "pts": 15.6,
-    "reb": 2.2,
-    "ast": 4.9,
-    "stl": 1.6,
-    "blk": 0.1,
-    "fg": 40.5,
-    "tp": 28.8
-   },
-   {
-    "name": "TJ Crockett Jr.",
-    "team": "Rostock Seawolves",
-    "gp": 10,
-    "min": 25.4,
-    "pts": 14.8,
-    "reb": 3.0,
-    "ast": 3.2,
-    "stl": 0.2,
-    "blk": 0.3,
-    "fg": 44.3,
-    "tp": 34.9
-   },
-   {
     "name": "Jordan Wright",
     "team": "Bamberg Baskets",
     "gp": 10,
@@ -1724,19 +1571,6 @@
     "blk": 0.2,
     "fg": 52.0,
     "tp": 39.0
-   },
-   {
-    "name": "Matt Lewis",
-    "team": "Rasta Vechta",
-    "gp": 10,
-    "min": 26.9,
-    "pts": 14.6,
-    "reb": 3.1,
-    "ast": 2.3,
-    "stl": 0.9,
-    "blk": 0.0,
-    "fg": 46.2,
-    "tp": 37.5
    },
    {
     "name": "Duane Washington Jr",
@@ -1776,22 +1610,9 @@
     "blk": 0.0,
     "fg": 47.1,
     "tp": 47.3
-   },
-   {
-    "name": "Sam Griffin",
-    "team": "Würzburg Baskets",
-    "gp": 9,
-    "min": 24.8,
-    "pts": 14.2,
-    "reb": 1.9,
-    "ast": 2.1,
-    "stl": 1.6,
-    "blk": 0.0,
-    "fg": 42.3,
-    "tp": 36.1
    }
   ],
-  "playersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
+  "playersAsOf": "Stand 6.12. (Top 10 nach dem 5.12.; Plätze ab 11 Stand 30.11., nur Teams ohne Spiel seither) · Quelle: easycredit-bbl.de",
   "rosters": {
    "Gladiators Trier": [
     {
@@ -4423,7 +4244,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-05T18:02:22+01:00"
+  "updated": "2026-12-06T06:22:21+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4641,7 +4462,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-05T18:02:22+01:00",
+  "updated": "2026-12-06T06:22:21+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6228,7 +6049,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 5.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 6.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
