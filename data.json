@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:22:21+01:00",
+ "updated": "2026-12-06T18:03:17+01:00",
  "resultsLabel": "Sa 5.12. / Nacht auf So",
  "results": [
   {
@@ -52,7 +52,7 @@
   },
   {
    "tag": "NBA Cup",
-   "text": "Atlanta und San Antonio hatten bereits am Freitag das Halbfinale erreicht – die Semifinals steigen am Dienstag, die Anwurfzeiten stehen noch nicht fest."
+   "text": "Die Cup-Halbfinals steigen in der Nacht auf Mittwoch: Boston spielt um 1 Uhr in Atlanta, San Antonio um 3:30 Uhr in Memphis – beide Partien zeigt Prime Video."
   },
   {
    "tag": "Comeback",
@@ -180,6 +180,24 @@
  ],
  "broadcasts": [
   {
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
+   "iso": "2026-12-09T00:00:00Z",
+   "tv": [
+    "prime"
+   ],
+   "tag": "NBA Cup Halbfinale"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-09T02:30:00Z",
+   "tv": [
+    "prime"
+   ],
+   "tag": "NBA Cup Halbfinale"
+  },
+  {
    "away": "New York Knicks",
    "home": "Charlotte Hornets",
    "iso": "2026-12-11T00:00:00Z",
@@ -218,6 +236,12 @@
   {
    "away": "Toronto Raptors",
    "home": "Milwaukee Bucks",
+   "iso": "2026-12-11T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Dallas Mavericks",
    "iso": "2026-12-11T01:00:00Z",
    "tv": []
   },
@@ -494,9 +518,133 @@
    "home": "Minnesota Timberwolves",
    "iso": "2026-12-17T02:30:00Z",
    "tv": []
+  },
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Indiana Pacers",
+   "iso": "2026-12-18T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Philadelphia 76ers",
+   "iso": "2026-12-18T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Denver Nuggets",
+   "iso": "2026-12-18T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Oklahoma City Thunder",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Miami Heat",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Washington Wizards",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Boston Celtics",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Brooklyn Nets",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Detroit Pistons",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Toronto Raptors",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Houston Rockets",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Phoenix Suns",
+   "home": "Milwaukee Bucks",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "New Orleans Pelicans",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-19T23:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Atlanta Hawks",
+   "iso": "2026-12-20T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "Dallas Mavericks",
+   "iso": "2026-12-20T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Denver Nuggets",
+   "iso": "2026-12-20T02:00:00Z",
+   "tv": []
   }
  ],
  "prime": [
+  {
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
+   "iso": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-09T02:30:00Z"
+  },
   {
    "away": "Toronto Raptors",
    "home": "Oklahoma City Thunder",
@@ -752,15 +900,15 @@
   {
    "name": "Jayson Tatum",
    "team": "Boston Celtics",
-   "gp": 20,
-   "min": 34.7,
+   "gp": 21,
+   "min": 34.8,
    "pts": 26.0,
-   "reb": 7.2,
+   "reb": 7.1,
    "ast": 6.9,
-   "stl": 1.0,
-   "blk": 0.6,
-   "fg": 42.0,
-   "tp": 31.1
+   "stl": 0.9,
+   "blk": 0.7,
+   "fg": 42.3,
+   "tp": 32.4
   },
   {
    "name": "Jalen Brunson",
@@ -895,15 +1043,15 @@
   {
    "name": "Deni Avdija",
    "team": "Portland Trail Blazers",
-   "gp": 20,
-   "min": 32.2,
+   "gp": 21,
+   "min": 32.5,
    "pts": 23.9,
-   "reb": 7.1,
-   "ast": 6.1,
+   "reb": 7.2,
+   "ast": 6.0,
    "stl": 1.0,
    "blk": 0.5,
-   "fg": 50.2,
-   "tp": 38.2
+   "fg": 49.8,
+   "tp": 39.3
   },
   {
    "name": "Austin Reaves",
@@ -919,10 +1067,31 @@
    "tp": 40.0
   }
  ],
- "playersAsOf": "Stand 6.12. (nach den Spielen vom 4.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 6.12. (nach den Spielen vom 5.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "Sa 5.12. / 11. Spieltag",
+  "resultsLabel": "So 6.12. / 11. Spieltag",
   "results": [
+   {
+    "away": "Science City Jena",
+    "home": "Phoenix Hagen",
+    "as": 74,
+    "hs": 76,
+    "note": "11. Spieltag · So 6.12."
+   },
+   {
+    "away": "Gladiators Trier",
+    "home": "EWE Baskets Oldenburg",
+    "as": 101,
+    "hs": 77,
+    "note": "11. Spieltag · So 6.12."
+   },
+   {
+    "away": "ALBA Berlin",
+    "home": "Mitteldeutscher BC",
+    "as": 79,
+    "hs": 71,
+    "note": "11. Spieltag · So 6.12."
+   },
    {
     "away": "Veolia Towers Hamburg",
     "home": "Rasta Vechta",
@@ -971,50 +1140,29 @@
     "as": 94,
     "hs": 97,
     "note": "10. Spieltag · So 22.11."
-   },
-   {
-    "away": "Mitteldeutscher BC",
-    "home": "MHP Riesen Ludwigsburg",
-    "as": 87,
-    "hs": 96,
-    "note": "10. Spieltag · So 22.11."
-   },
-   {
-    "away": "Skyliners Frankfurt",
-    "home": "EWE Baskets Oldenburg",
-    "as": 86,
-    "hs": 74,
-    "note": "10. Spieltag · Sa 21.11."
-   },
-   {
-    "away": "Chemnitz 99ers",
-    "home": "Gladiators Trier",
-    "as": 93,
-    "hs": 80,
-    "note": "10. Spieltag · Sa 21.11."
    }
   ],
   "featured": 0,
   "news": [
    {
     "tag": "Spieltag",
-    "text": "Am Samstag gewinnen Rostock in Chemnitz (88:87), Ludwigsburg gegen Würzburg (88:81) und Vechta gegen Hamburg (110:102)."
+    "text": "Am Sonntag gewinnt Trier deutlich mit 101:77 in Oldenburg, ALBA siegt 79:71 beim MBC und Hagen behauptet sich knapp 76:74 gegen Jena."
    },
    {
-    "tag": "Heute",
-    "text": "Am Sonntag spielen ab 15 Uhr MBC gegen ALBA, Oldenburg gegen Trier und Hagen gegen Jena, um 16:30 Uhr Braunschweig gegen Frankfurt."
+    "tag": "Tabelle",
+    "text": "Trier (8:2) zieht an Rostock vorbei auf Rang zwei hinter Bayern (9:1); ALBA verbessert sich auf 6:5 Siege."
+   },
+   {
+    "tag": "Abstiegskampf",
+    "text": "Hagen feiert den dritten Saisonsieg, Jena bleibt nach der neunten Niederlage Tabellenletzter."
    },
    {
     "tag": "Topspiel",
     "text": "Dyn-Topspiel des 11. Spieltags: Bayern gegen Bonn am Sonntag, 6.12., um 18 Uhr."
    },
    {
-    "tag": "Tabelle",
-    "text": "Bayern (9:1) führt vor Rostock (8:3), Trier (7:2) und Bonn (7:3); Ludwigsburg springt mit 7:4 auf Rang fünf."
-   },
-   {
-    "tag": "EuroLeague",
-    "text": "Bayern verliert auch gegen Paris zu Hause (77:87); Andreas Obst fordert danach mehr Ehrlichkeit von seinen Mitspielern."
+    "tag": "Samstag",
+    "text": "Am Samstag gewannen Rostock in Chemnitz (88:87), Ludwigsburg gegen Würzburg (88:81) und Vechta gegen Hamburg (110:102)."
    },
    {
     "tag": "Montagsspiel",
@@ -1040,7 +1188,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "status": "final",
+      "as": 79,
+      "hs": 71
      },
      {
       "away": "Gladiators Trier",
@@ -1049,7 +1200,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "status": "final",
+      "as": 101,
+      "hs": 77
      },
      {
       "away": "Science City Jena",
@@ -1058,7 +1212,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "status": "final",
+      "as": 74,
+      "hs": 76
      },
      {
       "away": "Skyliners Frankfurt",
@@ -1278,16 +1435,16 @@
     248
    ],
    [
+    "Gladiators Trier",
+    8,
+    2,
+    111
+   ],
+   [
     "Rostock Seawolves",
     8,
     3,
     90
-   ],
-   [
-    "Gladiators Trier",
-    7,
-    2,
-    87
    ],
    [
     "Telekom Baskets Bonn",
@@ -1310,20 +1467,20 @@
    [
     "Mitteldeutscher BC",
     6,
-    4,
-    13
+    5,
+    5
+   ],
+   [
+    "ALBA Berlin",
+    6,
+    5,
+    3
    ],
    [
     "Bamberg Baskets",
     5,
     5,
     2
-   ],
-   [
-    "ALBA Berlin",
-    5,
-    5,
-    -5
    ],
    [
     "Rasta Vechta",
@@ -1336,12 +1493,6 @@
     4,
     6,
     -27
-   ],
-   [
-    "EWE Baskets Oldenburg",
-    4,
-    6,
-    -91
    ],
    [
     "Chemnitz 99ers",
@@ -1362,6 +1513,12 @@
     -72
    ],
    [
+    "EWE Baskets Oldenburg",
+    4,
+    7,
+    -115
+   ],
+   [
     "Löwen Braunschweig",
     3,
     7,
@@ -1369,37 +1526,37 @@
    ],
    [
     "Phoenix Hagen",
-    2,
+    3,
     8,
-    -80
+    -78
    ],
    [
     "Science City Jena",
     2,
-    8,
-    -124
+    9,
+    -126
    ]
   ],
   "highlights": [
    {
-    "title": "Vechta gewinnt das Punktefestival",
-    "text": "Rasta Vechta schlägt die Veolia Towers Hamburg in einer offensiv geprägten Partie 110:102 und steht jetzt bei 5:6 Siegen.",
-    "game": 0
-   },
-   {
-    "title": "Ludwigsburg bleibt oben dran",
-    "text": "Die MHP Riesen besiegen Würzburg 88:81 und schieben sich mit 7:4 Siegen auf Rang fünf; für Würzburg ist es die zweite Niederlage binnen drei Tagen.",
+    "title": "Trier überrollt Oldenburg",
+    "text": "Die Gladiators gewinnen in der EWE Arena 101:77 und springen mit 8:2 Siegen auf Rang zwei; für Oldenburg setzt sich die Krise fort.",
     "game": 1
    },
    {
-    "title": "Rostock gewinnt den Ostkrimi",
-    "text": "Die Seawolves setzen sich zum Auftakt des 11. Spieltags mit 88:87 in Chemnitz durch und klettern mit 8:3 Siegen auf Rang zwei.",
+    "title": "ALBA gewinnt beim MBC",
+    "text": "Berlin setzt sich in Weißenfels mit 79:71 durch und zieht in der Tabelle mit dem MBC gleich (je 6:5).",
     "game": 2
    },
    {
-    "title": "Frankfurt gewinnt das Nachholspiel",
-    "text": "Die Skyliners setzen sich im Nachholspiel des 1. Spieltags 90:84 gegen Würzburg durch und springen mit 6:3 Siegen auf Rang fünf.",
-    "game": 3
+    "title": "Hagen hält Jena knapp in Schach",
+    "text": "Phoenix Hagen gewinnt das Kellerduell gegen Science City Jena mit 76:74 und baut den Abstand auf Schlusslicht Jena aus.",
+    "game": 0
+   },
+   {
+    "title": "Rostock gewinnt den Ostkrimi",
+    "text": "Die Seawolves setzen sich am Samstag mit 88:87 in Chemnitz durch und stehen bei 8:3 Siegen.",
+    "game": 5
    }
   ],
   "players": [
@@ -4244,7 +4401,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-06T06:22:21+01:00"
+  "updated": "2026-12-06T18:03:17+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4462,7 +4619,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-06T06:22:21+01:00",
+  "updated": "2026-12-06T18:03:17+01:00",
   "groups": [
    {
     "name": "Gruppe K",
