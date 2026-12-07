@@ -1,147 +1,126 @@
 {
- "updated": "2026-12-06T18:03:17+01:00",
- "resultsLabel": "Sa 5.12. / Nacht auf So",
+ "updated": "2026-12-07T06:05:14+01:00",
+ "resultsLabel": "So 6.12. / Nacht auf Mo",
  "results": [
   {
-   "away": "Boston Celtics",
-   "home": "Detroit Pistons",
-   "as": 117,
-   "hs": 103,
-   "prime": true,
-   "note": "NBA Cup Viertelfinale · Jayson Tatum 27 Pkt, 6 Reb, 6 Ast · Ausar Thompson 18 Pkt, 13 Reb, 10 Ast"
+   "away": "Phoenix Suns",
+   "home": "Houston Rockets",
+   "as": 110,
+   "hs": 121,
+   "note": "Alperen Şengün 35 Pkt, 12 Reb, 8 Ast · Dillon Brooks 32 Pkt"
   },
   {
-   "away": "Memphis Grizzlies",
-   "home": "Portland Trail Blazers",
+   "away": "Milwaukee Bucks",
+   "home": "Utah Jazz",
+   "as": 109,
+   "hs": 136,
+   "note": "Ace Bailey 23 Pkt · Jaime Jaquez Jr. 19 Pkt, 8 Reb"
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Cleveland Cavaliers",
+   "as": 118,
+   "hs": 105,
+   "note": "Franz Wagner 37 Pkt, 7 Reb, 7 Ast · Donovan Mitchell 31 Pkt, 8 Ast"
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "New York Knicks",
+   "as": 115,
+   "hs": 112,
+   "note": "Anthony Davis 37 Pkt, 16 Reb · Jalen Brunson 37 Pkt, 7 Ast"
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Minnesota Timberwolves",
+   "as": 104,
+   "hs": 105,
+   "note": "Brandon Ingram 35 Pkt · Bones Hyland 17 Pkt"
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Oklahoma City Thunder",
+   "as": 117,
+   "hs": 113,
+   "note": "Luka Dončić 27 Pkt, 10 Reb, 8 Ast · Shai Gilgeous-Alexander 23 Pkt, 13 Ast"
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "Denver Nuggets",
    "as": 102,
-   "hs": 88,
-   "prime": true,
-   "note": "NBA Cup Viertelfinale · Cam Spencer 24 Pkt, 7 Ast · Deni Avdija 23 Pkt, 9 Reb"
+   "hs": 115,
+   "note": "Nikola Jokić 30 Pkt, 13 Reb, 10 Ast · De'Andre Hunter 26 Pkt, 10 Reb"
   }
  ],
- "featured": 0,
+ "featured": 2,
  "highlights": [
   {
-   "title": "Celtics stürmen ins Halbfinale",
-   "text": "Boston gewinnt das Cup-Viertelfinale in Detroit 117:103 – der Schlüssel war ein 38:23 im dritten Viertel. Jayson Tatum führt die Celtics mit 27 Punkten an, im Halbfinale wartet Atlanta.",
-   "game": 0
+   "title": "Franz Wagner glänzt in Cleveland",
+   "text": "Mit 37 Punkten, 7 Rebounds und 7 Assists führt Franz Wagner die Magic zum 118:105 bei den Cavaliers – Orlando gewinnt das Schlussviertel 40:33 und feiert den vierten Sieg in Serie.",
+   "game": 2
   },
   {
-   "title": "Triple-Double von Ausar Thompson",
-   "text": "Ohne Cade Cunningham und Jalen Duren hält Ausar Thompson die Pistons mit 18 Punkten, 13 Rebounds und 10 Assists im Spiel – am Ende reicht es nicht.",
-   "game": 0
+   "title": "Davis schlägt Brunson im Duell der 37er",
+   "text": "Anthony Davis kommt auf 37 Punkte und 16 Rebounds, die Wizards gewinnen 115:112 im Madison Square Garden. Jalen Brunson trifft ebenfalls 37-mal, die Knicks verlieren zum fünften Mal in Folge.",
+   "game": 3
   },
   {
-   "title": "Memphis macht das Halbfinale komplett",
-   "text": "Die Grizzlies gewinnen in Portland 102:88 und treffen im Cup-Halbfinale auf San Antonio. Cam Spencer führt Memphis mit 24 Punkten und 7 Assists an, Deni Avdija kommt für die Blazers auf 23 Punkte.",
-   "game": 1
+   "title": "Lakers gewinnen in Oklahoma City",
+   "text": "Luka Dončić verpasst mit 27 Punkten, 10 Rebounds und 8 Assists knapp ein Triple-Double, die Lakers siegen 117:113 bei den Thunder und stehen bei 18:5.",
+   "game": 5
   }
  ],
  "news": [
   {
    "tag": "NBA Cup",
-   "text": "Boston gewinnt das Viertelfinale in Detroit 117:103 und trifft im Halbfinale auf Atlanta; Jayson Tatum erzielt 27 Punkte."
+   "text": "Die Halbfinals steigen in der Nacht auf Mittwoch: Boston spielt in Atlanta (1:00 Uhr), San Antonio in Memphis (3:30 Uhr) – beide Spiele live bei Prime Video."
   },
   {
    "tag": "NBA Cup",
-   "text": "Memphis gewinnt 102:88 in Portland und spielt im Halbfinale gegen San Antonio; Cam Spencer erzielt 24 Punkte für die Grizzlies."
+   "text": "Das Cup-Finale folgt in der Nacht auf Samstag (11./12.12.); die Paarung steht erst nach den Halbfinals fest."
   },
   {
-   "tag": "Pistons",
-   "text": "Ausar Thompson gelingt beim Aus im Cup ein Triple-Double (18 Punkte, 13 Rebounds, 10 Assists); Cade Cunningham fehlte wegen Kniebeschwerden das sechste Spiel in Folge."
+   "tag": "Magic",
+   "text": "Franz Wagner erzielt 37 Punkte beim 118:105 in Cleveland, Orlando gewinnt das vierte Spiel in Folge."
   },
   {
-   "tag": "NBA Cup",
-   "text": "Die Cup-Halbfinals steigen in der Nacht auf Mittwoch: Boston spielt um 1 Uhr in Atlanta, San Antonio um 3:30 Uhr in Memphis – beide Partien zeigt Prime Video."
+   "tag": "Wizards",
+   "text": "Anthony Davis führt Washington mit 37 Punkten und 16 Rebounds zum 115:112 bei den Knicks, die nun fünfmal in Serie verloren haben."
   },
   {
-   "tag": "Comeback",
-   "text": "Stephen Curry soll am Montag gegen New Orleans nach seiner Rumpfverletzung wieder für Golden State auflaufen."
+   "tag": "Lakers",
+   "text": "Die Lakers gewinnen 117:113 in Oklahoma City und ziehen im Westen mit Houston gleich (je 18:5)."
   },
   {
-   "tag": "Expansion",
-   "text": "Die sogenannte Laurie-Gruppe gilt als Favorit auf ein mögliches neues NBA-Team in Las Vegas."
+   "tag": "Rockets",
+   "text": "Alperen Şengün glänzt mit 35 Punkten, 12 Rebounds und 8 Assists beim 121:110 gegen Phoenix."
   },
   {
-   "tag": "Blazers",
-   "text": "Portlands Präsident Dewayne Hankins tritt von seinem Posten zurück."
+   "tag": "Warriors",
+   "text": "Stephen Curry soll in der Nacht auf Dienstag in New Orleans nach fast einem Monat Pause wegen einer Bauchmuskelverletzung zurückkehren."
+  },
+  {
+   "tag": "Trade",
+   "text": "Nach dem Tausch von Jalen Green zu den Pelicans und Dejounte Murray zu den Suns gilt Bennedict Mathurin in New Orleans als möglicher Trade-Kandidat."
+  },
+  {
+   "tag": "Kings",
+   "text": "Mike Woodson übernimmt die Kings nach der Entlassung von Doug Christie als Interimstrainer; Sacramento verliert auch in Denver und steht bei 2:20."
   },
   {
    "tag": "Verletzung",
-   "text": "Pacers-Guard Quenton Jackson hat einen Jones-Bruch im Fuß erlitten und fällt 10 bis 12 Wochen aus."
-  },
-  {
-   "tag": "Knicks",
-   "text": "Karl-Anthony Towns und Andre Drummond sind für das Heimspiel gegen Washington wieder einsatzbereit, OG Anunoby ist wegen Oberschenkelproblemen fraglich."
+   "text": "Bucks-Center Myles Turner fällt mit einer Innenbandverletzung im Knie wohl noch mindestens fünf Wochen aus."
   },
   {
    "tag": "Verletzung",
-   "text": "Jazz-Guard Josh Green fällt mit einer Knöchelverstauchung mindestens zehn Tage aus."
+   "text": "Die Pacers müssen 10 bis 12 Wochen auf Guard Quenton Jackson verzichten, der sich einen Bruch im Fuß zugezogen hat."
   },
   {
-   "tag": "Nuggets",
-   "text": "Denver steht laut Teamquellen trotz vier Niederlagen aus fünf Spielen zu Coach David Adelman; Spencer Jones lässt seinen verletzten Daumen von einem Spezialisten untersuchen."
-  },
-  {
-   "tag": "Kevin Love",
-   "text": "Kevin Love bezeichnet sich als „halb im Ruhestand“, ist für Angebote aus der NBA aber weiter offen."
+   "tag": "Liga",
+   "text": "Bei der geplanten Erweiterung um ein Team in Las Vegas gilt die Investorengruppe Laurie laut Berichten als Favorit."
   }
  ],
  "days": [
-  {
-   "label": "So 6.12. – Nacht auf Montag",
-   "games": [
-    {
-     "away": "Phoenix Suns",
-     "home": "Houston Rockets",
-     "time": "21:30",
-     "iso": "2026-12-06T20:30:00Z",
-     "tv": []
-    },
-    {
-     "away": "Milwaukee Bucks",
-     "home": "Utah Jazz",
-     "time": "23:00",
-     "iso": "2026-12-06T22:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Orlando Magic",
-     "home": "Cleveland Cavaliers",
-     "time": "00:00",
-     "iso": "2026-12-06T23:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Washington Wizards",
-     "home": "New York Knicks",
-     "time": "00:00",
-     "iso": "2026-12-06T23:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "LA Clippers",
-     "home": "Minnesota Timberwolves",
-     "time": "01:00",
-     "iso": "2026-12-07T00:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Los Angeles Lakers",
-     "home": "Oklahoma City Thunder",
-     "time": "01:00",
-     "iso": "2026-12-07T00:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Sacramento Kings",
-     "home": "Denver Nuggets",
-     "time": "03:00",
-     "iso": "2026-12-07T02:00:00Z",
-     "tv": []
-    }
-   ]
-  },
   {
    "label": "Mo 7.12. – Nacht auf Dienstag",
    "games": [
@@ -176,27 +155,34 @@
      "tv": []
     }
    ]
+  },
+  {
+   "label": "Di 8.12. – Nacht auf Mittwoch",
+   "games": [
+    {
+     "away": "Boston Celtics",
+     "home": "Atlanta Hawks",
+     "time": "01:00",
+     "iso": "2026-12-09T00:00:00Z",
+     "tv": [
+      "prime"
+     ],
+     "tag": "NBA Cup Halbfinale"
+    },
+    {
+     "away": "San Antonio Spurs",
+     "home": "Memphis Grizzlies",
+     "time": "03:30",
+     "iso": "2026-12-09T02:30:00Z",
+     "tv": [
+      "prime"
+     ],
+     "tag": "NBA Cup Halbfinale"
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Boston Celtics",
-   "home": "Atlanta Hawks",
-   "iso": "2026-12-09T00:00:00Z",
-   "tv": [
-    "prime"
-   ],
-   "tag": "NBA Cup Halbfinale"
-  },
-  {
-   "away": "San Antonio Spurs",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-09T02:30:00Z",
-   "tv": [
-    "prime"
-   ],
-   "tag": "NBA Cup Halbfinale"
-  },
   {
    "away": "New York Knicks",
    "home": "Charlotte Hornets",
@@ -210,14 +196,14 @@
    "tv": []
   },
   {
-   "away": "Indiana Pacers",
-   "home": "Washington Wizards",
+   "away": "Detroit Pistons",
+   "home": "Philadelphia 76ers",
    "iso": "2026-12-11T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Detroit Pistons",
-   "home": "Philadelphia 76ers",
+   "away": "Indiana Pacers",
+   "home": "Washington Wizards",
    "iso": "2026-12-11T00:00:00Z",
    "tv": []
   },
@@ -234,14 +220,14 @@
    "tv": []
   },
   {
-   "away": "Toronto Raptors",
-   "home": "Milwaukee Bucks",
+   "away": "Portland Trail Blazers",
+   "home": "Dallas Mavericks",
    "iso": "2026-12-11T01:00:00Z",
    "tv": []
   },
   {
-   "away": "Portland Trail Blazers",
-   "home": "Dallas Mavericks",
+   "away": "Toronto Raptors",
+   "home": "Milwaukee Bucks",
    "iso": "2026-12-11T01:00:00Z",
    "tv": []
   },
@@ -632,19 +618,69 @@
    "home": "Denver Nuggets",
    "iso": "2026-12-20T02:00:00Z",
    "tv": []
-  }
- ],
- "prime": [
+  },
   {
-   "away": "Boston Celtics",
+   "away": "Washington Wizards",
+   "home": "Brooklyn Nets",
+   "iso": "2026-12-20T20:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Houston Rockets",
+   "home": "Toronto Raptors",
+   "iso": "2026-12-20T20:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Phoenix Suns",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-20T21:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Cleveland Cavaliers",
+   "iso": "2026-12-20T23:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "Miami Heat",
+   "iso": "2026-12-20T23:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Oklahoma City Thunder",
    "home": "Atlanta Hawks",
-   "iso": "2026-12-09T00:00:00Z"
+   "iso": "2026-12-21T00:00:00Z",
+   "tv": []
   },
   {
    "away": "San Antonio Spurs",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-09T02:30:00Z"
+   "home": "New Orleans Pelicans",
+   "iso": "2026-12-21T00:00:00Z",
+   "tv": []
   },
+  {
+   "away": "Detroit Pistons",
+   "home": "Boston Celtics",
+   "iso": "2026-12-21T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Milwaukee Bucks",
+   "iso": "2026-12-21T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Indiana Pacers",
+   "home": "LA Clippers",
+   "iso": "2026-12-21T03:00:00Z",
+   "tv": []
+  }
+ ],
+ "prime": [
   {
    "away": "Toronto Raptors",
    "home": "Oklahoma City Thunder",
@@ -678,19 +714,19 @@
    8
   ],
   [
-   "New York Knicks",
-   12,
+   "Orlando Magic",
+   11,
    10
   ],
   [
-   "Orlando Magic",
-   10,
-   10
+   "New York Knicks",
+   12,
+   11
   ],
   [
    "Cleveland Cavaliers",
    10,
-   12
+   13
   ],
   [
    "Toronto Raptors",
@@ -709,7 +745,7 @@
   ],
   [
    "Washington Wizards",
-   7,
+   8,
    15
   ],
   [
@@ -725,7 +761,7 @@
   [
    "Milwaukee Bucks",
    5,
-   18
+   19
   ]
  ],
  "west": [
@@ -736,17 +772,17 @@
   ],
   [
    "Houston Rockets",
-   17,
+   18,
    5
   ],
   [
    "Los Angeles Lakers",
-   17,
+   18,
    5
   ],
   [
    "Minnesota Timberwolves",
-   17,
+   18,
    6
   ],
   [
@@ -761,7 +797,7 @@
   ],
   [
    "Denver Nuggets",
-   11,
+   12,
    9
   ],
   [
@@ -777,12 +813,12 @@
   [
    "Oklahoma City Thunder",
    11,
-   11
+   12
   ],
   [
    "Phoenix Suns",
    10,
-   11
+   12
   ],
   [
    "New Orleans Pelicans",
@@ -790,19 +826,19 @@
    16
   ],
   [
-   "LA Clippers",
-   5,
-   16
+   "Utah Jazz",
+   6,
+   18
   ],
   [
-   "Utah Jazz",
+   "LA Clippers",
    5,
-   18
+   17
   ],
   [
    "Sacramento Kings",
    2,
-   19
+   20
   ]
  ],
  "players": [
@@ -1067,10 +1103,24 @@
    "tp": 40.0
   }
  ],
- "playersAsOf": "Stand 6.12. (nach den Spielen vom 5.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 7.12. (nach den Spielen vom 5.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
   "resultsLabel": "So 6.12. / 11. Spieltag",
   "results": [
+   {
+    "away": "Telekom Baskets Bonn",
+    "home": "FC Bayern München",
+    "as": 72,
+    "hs": 78,
+    "note": "11. Spieltag · So 6.12."
+   },
+   {
+    "away": "Skyliners Frankfurt",
+    "home": "Löwen Braunschweig",
+    "as": 100,
+    "hs": 87,
+    "note": "11. Spieltag · So 6.12."
+   },
    {
     "away": "Science City Jena",
     "home": "Phoenix Hagen",
@@ -1126,43 +1176,29 @@
     "as": 72,
     "hs": 89,
     "note": "10. Spieltag · So 22.11."
-   },
-   {
-    "away": "FC Bayern München",
-    "home": "ALBA Berlin",
-    "as": 90,
-    "hs": 79,
-    "note": "10. Spieltag · So 22.11."
-   },
-   {
-    "away": "Phoenix Hagen",
-    "home": "Veolia Towers Hamburg",
-    "as": 94,
-    "hs": 97,
-    "note": "10. Spieltag · So 22.11."
    }
   ],
   "featured": 0,
   "news": [
    {
+    "tag": "Topspiel",
+    "text": "Bayern gewinnt das Topspiel gegen Bonn mit 78:72 und baut die Tabellenführung aus (10:1)."
+   },
+   {
     "tag": "Spieltag",
-    "text": "Am Sonntag gewinnt Trier deutlich mit 101:77 in Oldenburg, ALBA siegt 79:71 beim MBC und Hagen behauptet sich knapp 76:74 gegen Jena."
+    "text": "Die Skyliners siegen 100:87 in Braunschweig und schieben sich mit 7:3 Siegen auf Rang vier."
    },
    {
     "tag": "Tabelle",
-    "text": "Trier (8:2) zieht an Rostock vorbei auf Rang zwei hinter Bayern (9:1); ALBA verbessert sich auf 6:5 Siege."
+    "text": "Hinter Bayern folgen Trier (8:2) und Rostock (8:3); Bonn fällt nach der Niederlage auf Rang fünf (7:4)."
+   },
+   {
+    "tag": "Spieltag",
+    "text": "Am Sonntag gewannen außerdem Trier 101:77 in Oldenburg, ALBA 79:71 beim MBC und Hagen 76:74 gegen Jena."
    },
    {
     "tag": "Abstiegskampf",
-    "text": "Hagen feiert den dritten Saisonsieg, Jena bleibt nach der neunten Niederlage Tabellenletzter."
-   },
-   {
-    "tag": "Topspiel",
-    "text": "Dyn-Topspiel des 11. Spieltags: Bayern gegen Bonn am Sonntag, 6.12., um 18 Uhr."
-   },
-   {
-    "tag": "Samstag",
-    "text": "Am Samstag gewannen Rostock in Chemnitz (88:87), Ludwigsburg gegen Würzburg (88:81) und Vechta gegen Hamburg (110:102)."
+    "text": "Braunschweig (3:8) und Jena (2:9) stehen nach dem 11. Spieltag auf den letzten beiden Plätzen."
    },
    {
     "tag": "Montagsspiel",
@@ -1174,70 +1210,10 @@
    },
    {
     "tag": "Ausblick",
-    "text": "Nach dem Montagsspiel folgt eine Pause bis zum 12. Spieltag ab Freitag, 18.12. (Hamburg gegen Ludwigsburg)."
+    "text": "Der 12. Spieltag beginnt am Freitag, 18.12., mit Hamburg gegen Ludwigsburg."
    }
   ],
   "days": [
-   {
-    "label": "So 6.12. – 11. Spieltag",
-    "games": [
-     {
-      "away": "ALBA Berlin",
-      "home": "Mitteldeutscher BC",
-      "iso": "2026-12-06T14:00:00Z",
-      "time": "15:00",
-      "tv": [
-       "dyn"
-      ],
-      "status": "final",
-      "as": 79,
-      "hs": 71
-     },
-     {
-      "away": "Gladiators Trier",
-      "home": "EWE Baskets Oldenburg",
-      "iso": "2026-12-06T14:00:00Z",
-      "time": "15:00",
-      "tv": [
-       "dyn"
-      ],
-      "status": "final",
-      "as": 101,
-      "hs": 77
-     },
-     {
-      "away": "Science City Jena",
-      "home": "Phoenix Hagen",
-      "iso": "2026-12-06T14:00:00Z",
-      "time": "15:00",
-      "tv": [
-       "dyn"
-      ],
-      "status": "final",
-      "as": 74,
-      "hs": 76
-     },
-     {
-      "away": "Skyliners Frankfurt",
-      "home": "Löwen Braunschweig",
-      "iso": "2026-12-06T15:30:00Z",
-      "time": "16:30",
-      "tv": [
-       "dyn"
-      ]
-     },
-     {
-      "away": "Telekom Baskets Bonn",
-      "home": "FC Bayern München",
-      "iso": "2026-12-06T17:00:00Z",
-      "time": "18:00",
-      "tv": [
-       "dyn"
-      ],
-      "tag": "Dyn Topspiel"
-     }
-    ]
-   },
    {
     "label": "Mo 7.12. – 11. Spieltag",
     "games": [
@@ -1251,19 +1227,24 @@
       ]
      }
     ]
+   },
+   {
+    "label": "Mi 16.12. – Nachholspiel 3. Spieltag",
+    "games": [
+     {
+      "away": "ALBA Berlin",
+      "home": "Löwen Braunschweig",
+      "iso": "2026-12-16T19:00:00Z",
+      "time": "20:00",
+      "tv": [
+       "dyn"
+      ],
+      "tag": "Nachholspiel 3. Spieltag"
+     }
+    ]
    }
   ],
   "broadcasts": [
-   {
-    "away": "ALBA Berlin",
-    "home": "Löwen Braunschweig",
-    "iso": "2026-12-16T19:00:00Z",
-    "time": "20:00",
-    "tv": [
-     "dyn"
-    ],
-    "tag": "Nachholspiel 3. Spieltag"
-   },
    {
     "away": "MHP Riesen Ludwigsburg",
     "home": "Veolia Towers Hamburg",
@@ -1430,9 +1411,9 @@
   "table": [
    [
     "FC Bayern München",
-    9,
+    10,
     1,
-    248
+    254
    ],
    [
     "Gladiators Trier",
@@ -1447,22 +1428,22 @@
     90
    ],
    [
-    "Telekom Baskets Bonn",
+    "Skyliners Frankfurt",
     7,
     3,
-    75
+    41
+   ],
+   [
+    "Telekom Baskets Bonn",
+    7,
+    4,
+    69
    ],
    [
     "MHP Riesen Ludwigsburg",
     7,
     4,
     24
-   ],
-   [
-    "Skyliners Frankfurt",
-    6,
-    3,
-    28
    ],
    [
     "Mitteldeutscher BC",
@@ -1519,16 +1500,16 @@
     -115
    ],
    [
-    "Löwen Braunschweig",
-    3,
-    7,
-    -123
-   ],
-   [
     "Phoenix Hagen",
     3,
     8,
     -78
+   ],
+   [
+    "Löwen Braunschweig",
+    3,
+    8,
+    -136
    ],
    [
     "Science City Jena",
@@ -1539,24 +1520,24 @@
   ],
   "highlights": [
    {
-    "title": "Trier überrollt Oldenburg",
-    "text": "Die Gladiators gewinnen in der EWE Arena 101:77 und springen mit 8:2 Siegen auf Rang zwei; für Oldenburg setzt sich die Krise fort.",
-    "game": 1
-   },
-   {
-    "title": "ALBA gewinnt beim MBC",
-    "text": "Berlin setzt sich in Weißenfels mit 79:71 durch und zieht in der Tabelle mit dem MBC gleich (je 6:5).",
-    "game": 2
-   },
-   {
-    "title": "Hagen hält Jena knapp in Schach",
-    "text": "Phoenix Hagen gewinnt das Kellerduell gegen Science City Jena mit 76:74 und baut den Abstand auf Schlusslicht Jena aus.",
+    "title": "Bayern ringt Bonn nieder",
+    "text": "Der Spitzenreiter gewinnt das Dyn-Topspiel gegen die Telekom Baskets 78:72 und steht nach elf Spielen bei 10:1 Siegen.",
     "game": 0
    },
    {
-    "title": "Rostock gewinnt den Ostkrimi",
-    "text": "Die Seawolves setzen sich am Samstag mit 88:87 in Chemnitz durch und stehen bei 8:3 Siegen.",
-    "game": 5
+    "title": "Skyliners knacken die 100",
+    "text": "Frankfurt gewinnt 100:87 in Braunschweig und klettert mit 7:3 Siegen auf Rang vier; die Löwen bleiben bei drei Saisonsiegen.",
+    "game": 1
+   },
+   {
+    "title": "Trier überrollt Oldenburg",
+    "text": "Die Gladiators gewinnen in der EWE Arena 101:77 und bleiben mit 8:2 Siegen erster Verfolger der Bayern.",
+    "game": 3
+   },
+   {
+    "title": "Vechta gewinnt das Nordduell",
+    "text": "Angeführt von Tommy Kuhse besiegt Rasta Vechta die Towers aus Hamburg mit 110:102.",
+    "game": 7
    }
   ],
   "players": [
@@ -1576,28 +1557,28 @@
    {
     "name": "Spencer Reaves",
     "team": "Mitteldeutscher BC",
-    "gp": 7,
+    "gp": 8,
     "min": 31.4,
-    "pts": 19.7,
-    "reb": 2.7,
-    "ast": 4.1,
-    "stl": 0.6,
+    "pts": 19.9,
+    "reb": 2.5,
+    "ast": 3.9,
+    "stl": 0.5,
     "blk": 0.1,
-    "fg": 45.7,
-    "tp": 46.9
+    "fg": 45.8,
+    "tp": 45.6
    },
    {
     "name": "Trenton Gibson",
     "team": "Phoenix Hagen",
-    "gp": 10,
-    "min": 29.1,
-    "pts": 17.9,
-    "reb": 3.8,
+    "gp": 11,
+    "min": 30.1,
+    "pts": 18.2,
+    "reb": 3.7,
     "ast": 3.1,
-    "stl": 1.4,
+    "stl": 1.3,
     "blk": 0.0,
-    "fg": 45.9,
-    "tp": 35.2
+    "fg": 46.3,
+    "tp": 39.0
    },
    {
     "name": "Devin Askew",
@@ -1615,15 +1596,15 @@
    {
     "name": "Judah Mintz",
     "team": "Skyliners Frankfurt",
-    "gp": 9,
+    "gp": 10,
     "min": 24.1,
-    "pts": 17.4,
-    "reb": 3.3,
+    "pts": 17.8,
+    "reb": 3.4,
     "ast": 3.7,
-    "stl": 1.7,
+    "stl": 1.6,
     "blk": 0.1,
-    "fg": 54.1,
-    "tp": 38.9
+    "fg": 54.2,
+    "tp": 40.0
    },
    {
     "name": "Ishmael Leggett",
@@ -1637,19 +1618,6 @@
     "blk": 0.2,
     "fg": 47.3,
     "tp": 43.2
-   },
-   {
-    "name": "Eli Brooks",
-    "team": "Gladiators Trier",
-    "gp": 9,
-    "min": 27.8,
-    "pts": 16.8,
-    "reb": 3.3,
-    "ast": 6.7,
-    "stl": 0.8,
-    "blk": 0.1,
-    "fg": 55.8,
-    "tp": 39.5
    },
    {
     "name": "Phlandrous Fleming Jr.",
@@ -1678,30 +1646,30 @@
     "tp": 37.0
    },
    {
-    "name": "London Perrantes",
-    "team": "Science City Jena",
-    "gp": 5,
-    "min": 27.3,
-    "pts": 16.2,
-    "reb": 2.8,
-    "ast": 6.2,
-    "stl": 0.4,
-    "blk": 0.0,
-    "fg": 45.6,
-    "tp": 40.6
+    "name": "Eli Brooks",
+    "team": "Gladiators Trier",
+    "gp": 10,
+    "min": 26.8,
+    "pts": 16.1,
+    "reb": 3.3,
+    "ast": 6.7,
+    "stl": 0.8,
+    "blk": 0.1,
+    "fg": 55.9,
+    "tp": 40.4
    },
    {
-    "name": "Jordan Roland",
-    "team": "Gladiators Trier",
-    "gp": 9,
-    "min": 27.1,
-    "pts": 16.0,
-    "reb": 3.2,
-    "ast": 3.3,
-    "stl": 1.2,
+    "name": "Stefan Smith",
+    "team": "Chemnitz 99ers",
+    "gp": 11,
+    "min": 29.4,
+    "pts": 15.9,
+    "reb": 2.2,
+    "ast": 4.9,
+    "stl": 1.5,
     "blk": 0.1,
-    "fg": 41.2,
-    "tp": 36.8
+    "fg": 41.7,
+    "tp": 29.7
    },
    {
     "name": "Michael Rataj",
@@ -1728,48 +1696,9 @@
     "blk": 0.2,
     "fg": 52.0,
     "tp": 39.0
-   },
-   {
-    "name": "Duane Washington Jr",
-    "team": "FC Bayern München",
-    "gp": 8,
-    "min": 18.5,
-    "pts": 14.4,
-    "reb": 2.6,
-    "ast": 2.0,
-    "stl": 0.6,
-    "blk": 0.0,
-    "fg": 45.6,
-    "tp": 46.0
-   },
-   {
-    "name": "Nate Johnson",
-    "team": "EWE Baskets Oldenburg",
-    "gp": 5,
-    "min": 27.0,
-    "pts": 14.4,
-    "reb": 1.8,
-    "ast": 1.4,
-    "stl": 0.6,
-    "blk": 0.2,
-    "fg": 36.1,
-    "tp": 31.4
-   },
-   {
-    "name": "John-Michael Wright",
-    "team": "Telekom Baskets Bonn",
-    "gp": 10,
-    "min": 18.5,
-    "pts": 14.2,
-    "reb": 3.1,
-    "ast": 1.8,
-    "stl": 0.2,
-    "blk": 0.0,
-    "fg": 47.1,
-    "tp": 47.3
    }
   ],
-  "playersAsOf": "Stand 6.12. (Top 10 nach dem 5.12.; Plätze ab 11 Stand 30.11., nur Teams ohne Spiel seither) · Quelle: easycredit-bbl.de",
+  "playersAsOf": "Stand 7.12. (Top 10 nach dem 11. Spieltag; dazu Ulm/Bamberg Stand 30.11., Teams ohne Spiel seither) · Quelle: easycredit-bbl.de",
   "rosters": {
    "Gladiators Trier": [
     {
@@ -4401,7 +4330,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-06T18:03:17+01:00"
+  "updated": "2026-12-07T06:05:14+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4619,7 +4548,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-06T18:03:17+01:00",
+  "updated": "2026-12-07T06:05:14+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6206,57 +6135,93 @@
     ]
    }
   ],
-  "groupsNote": "Stand 6.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 7.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
    {
-    "n": "Jalen Johnson",
-    "gp": 15,
-    "min": 34.3,
-    "pts": 19.5,
-    "reb": 9.3,
-    "ast": 6.7,
-    "stl": 1.1,
-    "blk": 0.6,
-    "fg": 44.5,
-    "tp": 22.2
-   },
-   {
     "n": "Dyson Daniels",
-    "gp": 18,
-    "min": 31.9,
-    "pts": 9.1,
-    "reb": 7.9,
-    "ast": 5.8,
-    "stl": 3.1,
-    "blk": 0.3,
-    "fg": 47.1,
-    "tp": 14.8
+    "gp": 22,
+    "min": 32.4,
+    "pts": 9.7,
+    "reb": 8.0,
+    "ast": 5.7,
+    "stl": 2.8,
+    "blk": 0.4,
+    "fg": 50.5,
+    "tp": 23.7
    },
    {
     "n": "Nickeil Alexander-Walker",
-    "gp": 18,
-    "min": 31.7,
-    "pts": 21.2,
-    "reb": 3.6,
-    "ast": 2.9,
-    "stl": 1.3,
-    "blk": 0.3,
-    "fg": 40.8,
-    "tp": 34.8
+    "gp": 22,
+    "min": 31.5,
+    "pts": 20.4,
+    "reb": 3.3,
+    "ast": 2.8,
+    "stl": 1.1,
+    "blk": 0.4,
+    "fg": 40.5,
+    "tp": 33.8
    },
    {
     "n": "Onyeka Okongwu",
-    "gp": 18,
-    "min": 31.0,
-    "pts": 13.9,
-    "reb": 8.2,
+    "gp": 22,
+    "min": 30.9,
+    "pts": 13.5,
+    "reb": 7.9,
+    "ast": 2.4,
+    "stl": 0.9,
+    "blk": 0.9,
+    "fg": 48.1,
+    "tp": 29.7
+   },
+   {
+    "n": "Jalen Johnson",
+    "gp": 19,
+    "min": 34.1,
+    "pts": 20.8,
+    "reb": 9.4,
+    "ast": 6.5,
+    "stl": 0.8,
+    "blk": 0.5,
+    "fg": 48.2,
+    "tp": 23.7
+   },
+   {
+    "n": "Aaron Wiggins",
+    "gp": 22,
+    "min": 25.4,
+    "pts": 14.0,
+    "reb": 3.5,
     "ast": 2.3,
     "stl": 0.9,
-    "blk": 0.8,
-    "fg": 47.8,
-    "tp": 31.0
+    "blk": 0.3,
+    "fg": 45.9,
+    "tp": 40.5
+   },
+   {
+    "n": "Luguentz Dort",
+    "gp": 22,
+    "min": 24.5,
+    "pts": 9.8,
+    "reb": 3.0,
+    "ast": 1.3,
+    "stl": 1.2,
+    "blk": 0.2,
+    "fg": 39.6,
+    "tp": 35.0
+   },
+   {
+    "n": "Kingston Flemings",
+    "gp": 18,
+    "min": 23.2,
+    "pts": 7.0,
+    "reb": 3.1,
+    "ast": 4.4,
+    "stl": 0.7,
+    "blk": 0.3,
+    "fg": 43.1,
+    "tp": 33.3
    },
    {
     "n": "CJ McCollum",
@@ -6271,76 +6236,40 @@
     "tp": 35.2
    },
    {
-    "n": "Aaron Wiggins",
-    "gp": 18,
-    "min": 25.5,
-    "pts": 13.8,
-    "reb": 3.4,
-    "ast": 2.3,
-    "stl": 1.0,
-    "blk": 0.2,
-    "fg": 45.7,
-    "tp": 40.7
-   },
-   {
-    "n": "Luguentz Dort",
-    "gp": 18,
-    "min": 25.0,
-    "pts": 9.6,
-    "reb": 3.2,
+    "n": "Zuby Ejiofor",
+    "gp": 16,
+    "min": 13.8,
+    "pts": 4.9,
+    "reb": 3.3,
     "ast": 1.4,
-    "stl": 1.2,
-    "blk": 0.2,
-    "fg": 38.0,
-    "tp": 33.3
-   },
-   {
-    "n": "Kingston Flemings",
-    "gp": 14,
-    "min": 22.1,
-    "pts": 7.5,
-    "reb": 2.7,
-    "ast": 4.1,
-    "stl": 0.7,
+    "stl": 0.5,
     "blk": 0.3,
     "fg": 48.3,
-    "tp": 40.0
-   },
-   {
-    "n": "Jock Landale",
-    "gp": 9,
-    "min": 15.4,
-    "pts": 6.8,
-    "reb": 4.9,
-    "ast": 1.7,
-    "stl": 0.2,
-    "blk": 0.6,
-    "fg": 45.8,
-    "tp": 22.7
-   },
-   {
-    "n": "Zuby Ejiofor",
-    "gp": 12,
-    "min": 12.4,
-    "pts": 4.4,
-    "reb": 2.8,
-    "ast": 1.2,
-    "stl": 0.3,
-    "blk": 0.3,
-    "fg": 47.7,
-    "tp": 36.8
+    "tp": 34.8
    },
    {
     "n": "Corey Kispert",
-    "gp": 11,
-    "min": 12.4,
-    "pts": 8.8,
-    "reb": 1.4,
-    "ast": 1.0,
-    "stl": 0.3,
+    "gp": 15,
+    "min": 13.5,
+    "pts": 9.0,
+    "reb": 2.2,
+    "ast": 1.1,
+    "stl": 0.2,
     "blk": 0.2,
-    "fg": 54.7,
-    "tp": 45.5
+    "fg": 51.6,
+    "tp": 43.1
+   },
+   {
+    "n": "Jock Landale",
+    "gp": 10,
+    "min": 14.3,
+    "pts": 6.3,
+    "reb": 4.4,
+    "ast": 1.5,
+    "stl": 0.2,
+    "blk": 0.5,
+    "fg": 46.9,
+    "tp": 22.7
    },
    {
     "n": "Asa Newell",
@@ -6358,221 +6287,245 @@
   "Boston Celtics": [
    {
     "n": "Jayson Tatum",
-    "gp": 17,
-    "min": 34.7,
-    "pts": 26.9,
-    "reb": 6.9,
-    "ast": 6.7,
+    "gp": 21,
+    "min": 34.8,
+    "pts": 26.0,
+    "reb": 7.1,
+    "ast": 6.9,
     "stl": 0.9,
     "blk": 0.7,
-    "fg": 42.9,
-    "tp": 33.6
-   },
-   {
-    "n": "Paul George",
-    "gp": 16,
-    "min": 30.3,
-    "pts": 19.6,
-    "reb": 5.4,
-    "ast": 3.9,
-    "stl": 2.1,
-    "blk": 0.4,
-    "fg": 45.4,
-    "tp": 42.2
+    "fg": 42.3,
+    "tp": 32.4
    },
    {
     "n": "Derrick White",
-    "gp": 18,
-    "min": 30.1,
-    "pts": 12.4,
-    "reb": 3.2,
-    "ast": 4.7,
+    "gp": 22,
+    "min": 29.9,
+    "pts": 12.7,
+    "reb": 3.3,
+    "ast": 5.0,
     "stl": 1.2,
     "blk": 0.6,
-    "fg": 40.3,
-    "tp": 29.6
-   },
-   {
-    "n": "Payton Pritchard",
-    "gp": 19,
-    "min": 28.1,
-    "pts": 12.8,
-    "reb": 3.2,
-    "ast": 3.9,
-    "stl": 0.7,
-    "blk": 0.2,
-    "fg": 38.4,
+    "fg": 41.7,
     "tp": 33.6
    },
    {
+    "n": "Payton Pritchard",
+    "gp": 23,
+    "min": 28.1,
+    "pts": 13.4,
+    "reb": 2.9,
+    "ast": 4.2,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 41.6,
+    "tp": 35.3
+   },
+   {
+    "n": "Paul George",
+    "gp": 19,
+    "min": 30.3,
+    "pts": 19.1,
+    "reb": 5.3,
+    "ast": 3.9,
+    "stl": 1.9,
+    "blk": 0.3,
+    "fg": 44.5,
+    "tp": 39.7
+   },
+   {
     "n": "Neemias Queta",
-    "gp": 18,
-    "min": 23.9,
-    "pts": 10.4,
-    "reb": 7.8,
-    "ast": 2.1,
+    "gp": 22,
+    "min": 23.5,
+    "pts": 10.6,
+    "reb": 7.3,
+    "ast": 1.9,
     "stl": 0.4,
-    "blk": 1.3,
-    "fg": 59.5,
-    "tp": 62.5
+    "blk": 1.0,
+    "fg": 61.3,
+    "tp": 66.7
    },
    {
     "n": "Sam Hauser",
-    "gp": 19,
-    "min": 21.4,
-    "pts": 8.2,
-    "reb": 3.1,
-    "ast": 1.2,
+    "gp": 23,
+    "min": 20.9,
+    "pts": 7.8,
+    "reb": 3.0,
+    "ast": 1.1,
     "stl": 0.5,
     "blk": 0.2,
-    "fg": 44.6,
-    "tp": 42.7
+    "fg": 43.4,
+    "tp": 41.5
    },
    {
     "n": "Baylor Scheierman",
-    "gp": 19,
-    "min": 18.7,
-    "pts": 5.4,
-    "reb": 3.6,
-    "ast": 1.3,
+    "gp": 23,
+    "min": 18.6,
+    "pts": 6.0,
+    "reb": 3.7,
+    "ast": 1.4,
     "stl": 0.8,
-    "blk": 0.1,
-    "fg": 38.0,
-    "tp": 37.1
-   },
-   {
-    "n": "Mitchell Robinson",
-    "gp": 14,
-    "min": 17.6,
-    "pts": 5.1,
-    "reb": 5.4,
-    "ast": 0.9,
-    "stl": 0.7,
-    "blk": 0.8,
-    "fg": 65.3,
-    "tp": 0.0
-   },
-   {
-    "n": "Jordan Walsh",
-    "gp": 18,
-    "min": 14.3,
-    "pts": 4.1,
-    "reb": 2.8,
-    "ast": 0.5,
-    "stl": 0.7,
-    "blk": 0.1,
-    "fg": 38.9,
-    "tp": 26.7
+    "blk": 0.0,
+    "fg": 39.7,
+    "tp": 37.3
    },
    {
     "n": "Hugo González",
-    "gp": 19,
-    "min": 13.5,
-    "pts": 4.2,
-    "reb": 2.7,
-    "ast": 0.6,
+    "gp": 23,
+    "min": 14.0,
+    "pts": 3.8,
+    "reb": 2.6,
+    "ast": 0.8,
     "stl": 0.5,
-    "blk": 0.4,
-    "fg": 43.3,
-    "tp": 26.8
+    "blk": 0.3,
+    "fg": 42.1,
+    "tp": 27.7
+   },
+   {
+    "n": "Jordan Walsh",
+    "gp": 21,
+    "min": 14.9,
+    "pts": 5.2,
+    "reb": 3.0,
+    "ast": 0.4,
+    "stl": 0.7,
+    "blk": 0.1,
+    "fg": 47.3,
+    "tp": 33.3
+   },
+   {
+    "n": "Mitchell Robinson",
+    "gp": 17,
+    "min": 18.0,
+    "pts": 4.9,
+    "reb": 5.5,
+    "ast": 0.8,
+    "stl": 0.6,
+    "blk": 0.8,
+    "fg": 67.3,
+    "tp": 0.0
    },
    {
     "n": "Luka Garza",
-    "gp": 19,
-    "min": 13.2,
-    "pts": 5.7,
-    "reb": 3.1,
-    "ast": 1.4,
+    "gp": 23,
+    "min": 12.3,
+    "pts": 5.1,
+    "reb": 2.6,
+    "ast": 1.1,
     "stl": 0.3,
     "blk": 0.3,
-    "fg": 44.0,
-    "tp": 37.2
+    "fg": 44.1,
+    "tp": 36.7
    },
    {
     "n": "Ron Harper Jr.",
-    "gp": 11,
-    "min": 7.3,
+    "gp": 14,
+    "min": 7.4,
     "pts": 2.5,
     "reb": 0.5,
-    "ast": 0.4,
+    "ast": 0.3,
     "stl": 0.2,
     "blk": 0.1,
-    "fg": 39.3,
-    "tp": 30.0
+    "fg": 41.2,
+    "tp": 26.1
    }
   ],
   "Brooklyn Nets": [
    {
     "n": "Julius Randle",
-    "gp": 19,
-    "min": 33.5,
-    "pts": 22.2,
-    "reb": 6.0,
-    "ast": 4.5,
-    "stl": 0.9,
-    "blk": 0.2,
-    "fg": 49.3,
-    "tp": 34.4
+    "gp": 21,
+    "min": 33.7,
+    "pts": 21.9,
+    "reb": 5.9,
+    "ast": 4.6,
+    "stl": 1.0,
+    "blk": 0.1,
+    "fg": 48.6,
+    "tp": 33.7
    },
    {
     "n": "Michael Porter Jr.",
-    "gp": 18,
-    "min": 32.9,
-    "pts": 19.2,
+    "gp": 20,
+    "min": 33.6,
+    "pts": 20.3,
     "reb": 6.8,
-    "ast": 1.7,
-    "stl": 1.2,
+    "ast": 1.9,
+    "stl": 1.1,
     "blk": 0.3,
-    "fg": 45.2,
-    "tp": 38.0
+    "fg": 46.2,
+    "tp": 39.3
    },
    {
     "n": "Day'Ron Sharpe",
-    "gp": 19,
-    "min": 24.4,
-    "pts": 9.4,
-    "reb": 7.7,
-    "ast": 4.1,
+    "gp": 21,
+    "min": 24.7,
+    "pts": 9.6,
+    "reb": 7.4,
+    "ast": 4.0,
     "stl": 1.1,
     "blk": 1.2,
-    "fg": 56.1,
-    "tp": 35.0
+    "fg": 57.2,
+    "tp": 33.3
+   },
+   {
+    "n": "Noah Clowney",
+    "gp": 21,
+    "min": 22.0,
+    "pts": 8.0,
+    "reb": 4.0,
+    "ast": 1.3,
+    "stl": 0.4,
+    "blk": 0.6,
+    "fg": 44.7,
+    "tp": 34.6
    },
    {
     "n": "Mikel Brown Jr.",
-    "gp": 15,
-    "min": 23.7,
-    "pts": 12.3,
-    "reb": 1.9,
-    "ast": 3.6,
-    "stl": 0.7,
+    "gp": 17,
+    "min": 24.4,
+    "pts": 12.8,
+    "reb": 2.1,
+    "ast": 3.7,
+    "stl": 0.6,
     "blk": 0.1,
-    "fg": 37.7,
-    "tp": 35.2
+    "fg": 38.7,
+    "tp": 36.3
    },
    {
-    "n": "Egor Dëmin",
-    "gp": 13,
-    "min": 23.5,
-    "pts": 11.5,
-    "reb": 2.3,
-    "ast": 2.8,
+    "n": "Keon Ellis",
+    "gp": 20,
+    "min": 19.8,
+    "pts": 4.6,
+    "reb": 1.8,
+    "ast": 1.7,
     "stl": 0.9,
-    "blk": 0.2,
-    "fg": 35.7,
-    "tp": 30.5
+    "blk": 0.6,
+    "fg": 37.2,
+    "tp": 33.3
    },
    {
     "n": "Danny Wolf",
-    "gp": 14,
-    "min": 22.8,
-    "pts": 9.0,
-    "reb": 4.6,
-    "ast": 2.0,
-    "stl": 0.2,
+    "gp": 16,
+    "min": 23.2,
+    "pts": 8.8,
+    "reb": 5.1,
+    "ast": 1.9,
+    "stl": 0.3,
+    "blk": 0.4,
+    "fg": 43.3,
+    "tp": 47.6
+   },
+   {
+    "n": "Egor Dëmin",
+    "gp": 15,
+    "min": 22.9,
+    "pts": 10.7,
+    "reb": 2.2,
+    "ast": 3.0,
+    "stl": 0.9,
     "blk": 0.3,
-    "fg": 42.6,
-    "tp": 48.2
+    "fg": 35.0,
+    "tp": 29.3
    },
    {
     "n": "Nolan Traoré",
@@ -6585,30 +6538,6 @@
     "blk": 0.4,
     "fg": 51.1,
     "tp": 40.4
-   },
-   {
-    "n": "Noah Clowney",
-    "gp": 19,
-    "min": 21.7,
-    "pts": 7.4,
-    "reb": 4.1,
-    "ast": 1.2,
-    "stl": 0.4,
-    "blk": 0.6,
-    "fg": 44.1,
-    "tp": 32.8
-   },
-   {
-    "n": "Keon Ellis",
-    "gp": 18,
-    "min": 19.5,
-    "pts": 4.4,
-    "reb": 1.7,
-    "ast": 1.7,
-    "stl": 0.9,
-    "blk": 0.7,
-    "fg": 39.4,
-    "tp": 35.4
    },
    {
     "n": "Moritz Wagner",
@@ -6650,99 +6579,63 @@
   "Charlotte Hornets": [
    {
     "n": "Naz Reid",
-    "gp": 18,
-    "min": 32.1,
-    "pts": 18.2,
-    "reb": 8.1,
+    "gp": 20,
+    "min": 32.0,
+    "pts": 17.7,
+    "reb": 7.9,
     "ast": 2.4,
     "stl": 0.9,
     "blk": 0.6,
-    "fg": 38.7,
+    "fg": 38.0,
     "tp": 33.3
    },
    {
     "n": "Brandon Miller",
-    "gp": 16,
-    "min": 31.3,
-    "pts": 19.8,
-    "reb": 4.3,
-    "ast": 2.6,
-    "stl": 1.0,
+    "gp": 18,
+    "min": 31.6,
+    "pts": 19.6,
+    "reb": 4.2,
+    "ast": 2.8,
+    "stl": 0.9,
     "blk": 0.7,
-    "fg": 35.8,
-    "tp": 28.9
+    "fg": 35.6,
+    "tp": 27.9
    },
    {
     "n": "Moussa Diabaté",
-    "gp": 15,
+    "gp": 17,
     "min": 30.5,
-    "pts": 9.9,
-    "reb": 10.8,
-    "ast": 2.1,
+    "pts": 9.8,
+    "reb": 10.5,
+    "ast": 2.4,
     "stl": 1.2,
-    "blk": 1.0,
-    "fg": 63.2,
+    "blk": 0.9,
+    "fg": 64.4,
     "tp": 0.0
    },
    {
-    "n": "Dennis Schröder",
-    "gp": 9,
-    "min": 29.9,
-    "pts": 10.2,
-    "reb": 3.6,
-    "ast": 4.9,
-    "stl": 0.8,
-    "blk": 0.1,
-    "fg": 36.4,
-    "tp": 20.0
-   },
-   {
     "n": "Sion James",
-    "gp": 18,
-    "min": 27.0,
-    "pts": 5.5,
+    "gp": 20,
+    "min": 25.8,
+    "pts": 5.3,
     "reb": 3.8,
-    "ast": 3.1,
-    "stl": 0.8,
+    "ast": 2.8,
+    "stl": 0.7,
     "blk": 0.0,
-    "fg": 34.0,
-    "tp": 25.0
+    "fg": 34.5,
+    "tp": 24.0
    },
    {
     "n": "Grayson Allen",
-    "gp": 14,
+    "gp": 16,
     "min": 27.0,
-    "pts": 15.0,
-    "reb": 2.9,
+    "pts": 14.4,
+    "reb": 3.3,
     "ast": 3.2,
-    "stl": 0.8,
-    "blk": 0.3,
-    "fg": 46.2,
-    "tp": 46.0
-   },
-   {
-    "n": "Coby White",
-    "gp": 11,
-    "min": 22.4,
-    "pts": 15.4,
-    "reb": 2.6,
-    "ast": 4.0,
     "stl": 0.7,
-    "blk": 0.5,
-    "fg": 39.3,
-    "tp": 26.1
-   },
-   {
-    "n": "Grant Williams",
-    "gp": 5,
-    "min": 20.6,
-    "pts": 8.2,
-    "reb": 2.6,
-    "ast": 0.6,
-    "stl": 0.4,
-    "blk": 0.2,
-    "fg": 38.9,
-    "tp": 33.3
+    "blk": 0.3,
+    "fg": 44.7,
+    "tp": 44.3
    },
    {
     "n": "Royce O'Neale",
@@ -6758,53 +6651,149 @@
    },
    {
     "n": "Ryan Kalkbrenner",
-    "gp": 17,
-    "min": 18.1,
+    "gp": 19,
+    "min": 17.9,
     "pts": 4.7,
     "reb": 5.1,
-    "ast": 1.2,
-    "stl": 0.4,
+    "ast": 1.4,
+    "stl": 0.5,
     "blk": 1.1,
-    "fg": 68.2,
+    "fg": 68.6,
     "tp": 0.0
    },
    {
     "n": "Christian Anderson Jr.",
-    "gp": 17,
-    "min": 15.5,
-    "pts": 6.9,
-    "reb": 1.5,
-    "ast": 2.5,
+    "gp": 19,
+    "min": 16.3,
+    "pts": 6.7,
+    "reb": 1.8,
+    "ast": 2.7,
     "stl": 0.5,
     "blk": 0.3,
-    "fg": 42.9,
-    "tp": 35.4
+    "fg": 43.1,
+    "tp": 33.8
+   },
+   {
+    "n": "Coby White",
+    "gp": 13,
+    "min": 23.6,
+    "pts": 17.4,
+    "reb": 2.6,
+    "ast": 3.8,
+    "stl": 0.7,
+    "blk": 0.4,
+    "fg": 41.5,
+    "tp": 31.9
+   },
+   {
+    "n": "Dennis Schröder",
+    "gp": 9,
+    "min": 29.9,
+    "pts": 10.2,
+    "reb": 3.6,
+    "ast": 4.9,
+    "stl": 0.8,
+    "blk": 0.1,
+    "fg": 36.4,
+    "tp": 20.0
    },
    {
     "n": "Tidjane Salaün",
-    "gp": 16,
-    "min": 13.4,
-    "pts": 4.9,
+    "gp": 18,
+    "min": 13.2,
+    "pts": 4.8,
     "reb": 3.1,
     "ast": 0.2,
-    "stl": 0.5,
-    "blk": 0.2,
-    "fg": 42.2,
-    "tp": 34.1
+    "stl": 0.4,
+    "blk": 0.3,
+    "fg": 42.9,
+    "tp": 33.3
+   },
+   {
+    "n": "Grant Williams",
+    "gp": 7,
+    "min": 21.1,
+    "pts": 9.0,
+    "reb": 3.0,
+    "ast": 0.6,
+    "stl": 0.6,
+    "blk": 0.3,
+    "fg": 42.6,
+    "tp": 32.5
    }
   ],
   "Chicago Bulls": [
    {
-    "n": "Caleb Wilson",
-    "gp": 10,
-    "min": 30.8,
-    "pts": 18.9,
-    "reb": 6.2,
-    "ast": 1.9,
-    "stl": 1.8,
+    "n": "Matas Buzelis",
+    "gp": 21,
+    "min": 28.8,
+    "pts": 16.4,
+    "reb": 4.9,
+    "ast": 1.8,
+    "stl": 0.5,
+    "blk": 0.8,
+    "fg": 45.7,
+    "tp": 36.1
+   },
+   {
+    "n": "Josh Giddey",
+    "gp": 20,
+    "min": 28.6,
+    "pts": 10.3,
+    "reb": 6.3,
+    "ast": 9.2,
+    "stl": 0.4,
+    "blk": 0.7,
+    "fg": 41.8,
+    "tp": 28.0
+   },
+   {
+    "n": "Isaac Okoro",
+    "gp": 21,
+    "min": 24.7,
+    "pts": 7.3,
+    "reb": 2.6,
+    "ast": 1.8,
+    "stl": 0.7,
+    "blk": 0.4,
+    "fg": 40.7,
+    "tp": 29.4
+   },
+   {
+    "n": "Jalen Smith",
+    "gp": 18,
+    "min": 25.9,
+    "pts": 14.4,
+    "reb": 7.6,
+    "ast": 2.4,
+    "stl": 0.7,
     "blk": 0.9,
-    "fg": 42.0,
-    "tp": 32.4
+    "fg": 54.1,
+    "tp": 41.4
+   },
+   {
+    "n": "Tre Jones",
+    "gp": 21,
+    "min": 20.2,
+    "pts": 11.8,
+    "reb": 2.4,
+    "ast": 4.4,
+    "stl": 1.0,
+    "blk": 0.2,
+    "fg": 48.0,
+    "tp": 19.4
+   },
+   {
+    "n": "Buddy Hield",
+    "gp": 19,
+    "min": 20.2,
+    "pts": 10.8,
+    "reb": 3.2,
+    "ast": 2.2,
+    "stl": 0.7,
+    "blk": 0.2,
+    "fg": 50.7,
+    "tp": 46.2
    },
    {
     "n": "Norman Powell",
@@ -6819,150 +6808,138 @@
     "tp": 34.1
    },
    {
-    "n": "Matas Buzelis",
-    "gp": 19,
-    "min": 28.5,
-    "pts": 15.9,
-    "reb": 4.9,
-    "ast": 1.7,
-    "stl": 0.5,
-    "blk": 0.7,
-    "fg": 46.0,
-    "tp": 35.7
-   },
-   {
-    "n": "Josh Giddey",
-    "gp": 18,
-    "min": 28.5,
-    "pts": 10.4,
-    "reb": 6.4,
-    "ast": 9.2,
-    "stl": 0.4,
-    "blk": 0.6,
-    "fg": 42.3,
-    "tp": 28.4
-   },
-   {
-    "n": "Jalen Smith",
-    "gp": 16,
-    "min": 25.6,
-    "pts": 13.8,
-    "reb": 7.8,
-    "ast": 2.3,
-    "stl": 0.7,
-    "blk": 1.0,
-    "fg": 52.9,
-    "tp": 39.3
-   },
-   {
-    "n": "Isaac Okoro",
-    "gp": 19,
-    "min": 24.9,
-    "pts": 7.7,
-    "reb": 2.6,
-    "ast": 1.7,
-    "stl": 0.7,
-    "blk": 0.3,
-    "fg": 41.7,
-    "tp": 30.6
-   },
-   {
-    "n": "Nic Claxton",
-    "gp": 9,
-    "min": 21.3,
-    "pts": 8.8,
-    "reb": 4.3,
-    "ast": 1.2,
-    "stl": 0.6,
-    "blk": 1.3,
-    "fg": 62.0,
-    "tp": 0.0
+    "n": "Caleb Wilson",
+    "gp": 10,
+    "min": 30.8,
+    "pts": 18.9,
+    "reb": 6.2,
+    "ast": 1.9,
+    "stl": 1.8,
+    "blk": 0.9,
+    "fg": 42.0,
+    "tp": 32.4
    },
    {
     "n": "Patrick Williams",
-    "gp": 12,
-    "min": 20.5,
+    "gp": 14,
+    "min": 19.7,
     "pts": 6.7,
-    "reb": 2.9,
-    "ast": 1.5,
+    "reb": 3.0,
+    "ast": 1.3,
     "stl": 0.8,
-    "blk": 0.5,
-    "fg": 45.3,
-    "tp": 37.5
-   },
-   {
-    "n": "Tre Jones",
-    "gp": 19,
-    "min": 20.3,
-    "pts": 11.5,
-    "reb": 2.3,
-    "ast": 4.4,
-    "stl": 1.1,
-    "blk": 0.3,
-    "fg": 49.1,
-    "tp": 25.0
-   },
-   {
-    "n": "Buddy Hield",
-    "gp": 17,
-    "min": 19.8,
-    "pts": 10.8,
-    "reb": 3.1,
-    "ast": 2.4,
-    "stl": 0.8,
-    "blk": 0.2,
-    "fg": 49.6,
-    "tp": 43.3
-   },
-   {
-    "n": "Leonard Miller",
-    "gp": 12,
-    "min": 14.0,
-    "pts": 5.4,
-    "reb": 3.2,
-    "ast": 1.0,
-    "stl": 0.4,
-    "blk": 0.6,
-    "fg": 44.1,
-    "tp": 17.2
+    "blk": 0.4,
+    "fg": 42.5,
+    "tp": 38.1
    },
    {
     "n": "Noa Essengue",
-    "gp": 18,
-    "min": 12.3,
-    "pts": 5.3,
-    "reb": 2.9,
+    "gp": 20,
+    "min": 13.2,
+    "pts": 5.8,
+    "reb": 3.1,
     "ast": 0.6,
     "stl": 0.6,
     "blk": 0.2,
-    "fg": 43.2,
-    "tp": 29.4
+    "fg": 44.9,
+    "tp": 31.7
+   },
+   {
+    "n": "Nic Claxton",
+    "gp": 11,
+    "min": 20.5,
+    "pts": 7.9,
+    "reb": 4.3,
+    "ast": 1.3,
+    "stl": 0.5,
+    "blk": 1.1,
+    "fg": 56.1,
+    "tp": 0.0
+   },
+   {
+    "n": "Jordan Hawkins",
+    "gp": 13,
+    "min": 14.4,
+    "pts": 6.7,
+    "reb": 1.5,
+    "ast": 1.1,
+    "stl": 0.3,
+    "blk": 0.2,
+    "fg": 39.7,
+    "tp": 30.4
    }
   ],
   "Cleveland Cavaliers": [
    {
-    "n": "James Harden",
-    "gp": 18,
-    "min": 34.6,
-    "pts": 19.1,
-    "reb": 4.7,
-    "ast": 6.1,
-    "stl": 0.8,
+    "n": "Donovan Mitchell",
+    "gp": 21,
+    "min": 33.7,
+    "pts": 25.0,
+    "reb": 4.4,
+    "ast": 5.1,
+    "stl": 1.6,
     "blk": 0.5,
-    "fg": 40.3,
-    "tp": 38.2
+    "fg": 48.5,
+    "tp": 33.8
    },
    {
-    "n": "Donovan Mitchell",
+    "n": "James Harden",
+    "gp": 20,
+    "min": 33.8,
+    "pts": 19.1,
+    "reb": 4.7,
+    "ast": 6.4,
+    "stl": 0.8,
+    "blk": 0.5,
+    "fg": 40.7,
+    "tp": 38.9
+   },
+   {
+    "n": "Jarrett Allen",
+    "gp": 19,
+    "min": 28.1,
+    "pts": 13.4,
+    "reb": 8.7,
+    "ast": 1.7,
+    "stl": 0.8,
+    "blk": 1.2,
+    "fg": 64.5,
+    "tp": 60.0
+   },
+   {
+    "n": "Peyton Watson",
     "gp": 18,
-    "min": 34.1,
-    "pts": 25.0,
-    "reb": 4.6,
-    "ast": 5.1,
-    "stl": 1.4,
-    "blk": 0.6,
-    "fg": 49.5,
-    "tp": 34.4
+    "min": 27.8,
+    "pts": 11.4,
+    "reb": 4.5,
+    "ast": 2.4,
+    "stl": 0.7,
+    "blk": 1.7,
+    "fg": 41.8,
+    "tp": 28.9
+   },
+   {
+    "n": "Meleek Thomas",
+    "gp": 19,
+    "min": 22.8,
+    "pts": 12.3,
+    "reb": 2.6,
+    "ast": 1.8,
+    "stl": 1.3,
+    "blk": 0.2,
+    "fg": 47.6,
+    "tp": 44.0
+   },
+   {
+    "n": "Tyrese Proctor",
+    "gp": 21,
+    "min": 20.0,
+    "pts": 8.1,
+    "reb": 2.8,
+    "ast": 2.4,
+    "stl": 0.4,
+    "blk": 0.1,
+    "fg": 46.4,
+    "tp": 41.4
    },
    {
     "n": "Evan Mobley",
@@ -6977,110 +6954,62 @@
     "tp": 47.9
    },
    {
-    "n": "Peyton Watson",
-    "gp": 15,
-    "min": 28.6,
-    "pts": 10.6,
-    "reb": 4.9,
-    "ast": 2.5,
-    "stl": 0.8,
-    "blk": 1.8,
-    "fg": 39.9,
-    "tp": 29.0
-   },
-   {
-    "n": "Jarrett Allen",
-    "gp": 16,
-    "min": 28.1,
-    "pts": 12.6,
-    "reb": 8.2,
+    "n": "Mario Hezonja",
+    "gp": 21,
+    "min": 18.2,
+    "pts": 8.0,
+    "reb": 5.3,
     "ast": 1.7,
-    "stl": 0.7,
-    "blk": 1.2,
-    "fg": 63.0,
-    "tp": 60.0
+    "stl": 0.5,
+    "blk": 0.1,
+    "fg": 47.9,
+    "tp": 32.9
    },
    {
     "n": "Sam Merrill",
-    "gp": 13,
-    "min": 24.4,
-    "pts": 7.6,
+    "gp": 16,
+    "min": 23.6,
+    "pts": 8.5,
     "reb": 2.9,
-    "ast": 1.8,
-    "stl": 1.0,
+    "ast": 1.9,
+    "stl": 1.1,
     "blk": 0.2,
-    "fg": 36.9,
-    "tp": 30.8
+    "fg": 41.1,
+    "tp": 36.3
    },
    {
     "n": "Jaylon Tyson",
-    "gp": 10,
-    "min": 23.2,
-    "pts": 8.2,
-    "reb": 3.3,
-    "ast": 2.4,
-    "stl": 0.4,
-    "blk": 0.3,
-    "fg": 38.0,
-    "tp": 30.0
-   },
-   {
-    "n": "Meleek Thomas",
-    "gp": 16,
-    "min": 23.0,
-    "pts": 12.4,
-    "reb": 2.8,
-    "ast": 1.8,
-    "stl": 1.3,
-    "blk": 0.2,
-    "fg": 47.3,
-    "tp": 41.6
-   },
-   {
-    "n": "Tyrese Proctor",
-    "gp": 18,
-    "min": 20.2,
-    "pts": 8.7,
-    "reb": 3.1,
+    "gp": 13,
+    "min": 24.3,
+    "pts": 7.7,
+    "reb": 3.7,
     "ast": 2.5,
-    "stl": 0.4,
-    "blk": 0.1,
-    "fg": 48.3,
-    "tp": 42.4
-   },
-   {
-    "n": "Mario Hezonja",
-    "gp": 19,
-    "min": 18.7,
-    "pts": 8.4,
-    "reb": 5.5,
-    "ast": 1.7,
-    "stl": 0.5,
-    "blk": 0.2,
-    "fg": 47.8,
-    "tp": 32.8
+    "stl": 0.6,
+    "blk": 0.3,
+    "fg": 36.3,
+    "tp": 27.4
    },
    {
     "n": "Thomas Bryant",
-    "gp": 13,
+    "gp": 16,
     "min": 14.5,
-    "pts": 8.3,
-    "reb": 3.8,
-    "ast": 0.8,
+    "pts": 7.6,
+    "reb": 4.2,
+    "ast": 0.6,
     "stl": 0.3,
     "blk": 0.3,
-    "fg": 52.3,
-    "tp": 42.4
+    "fg": 46.3,
+    "tp": 32.6
    },
    {
     "n": "Craig Porter Jr.",
-    "gp": 13,
-    "min": 11.8,
-    "pts": 2.1,
-    "reb": 2.3,
-    "ast": 1.8,
-    "stl": 0.5,
-    "blk": 0.5,
+    "gp": 15,
+    "min": 10.9,
+    "pts": 1.8,
+    "reb": 2.2,
+    "ast": 1.7,
+    "stl": 0.4,
+    "blk": 0.4,
     "fg": 43.5,
     "tp": 16.7
    }
@@ -7088,75 +7017,111 @@
   "Dallas Mavericks": [
    {
     "n": "Cooper Flagg",
-    "gp": 18,
-    "min": 33.8,
-    "pts": 24.8,
-    "reb": 6.3,
-    "ast": 6.8,
-    "stl": 1.9,
-    "blk": 0.8,
-    "fg": 47.8,
-    "tp": 31.8
-   },
-   {
-    "n": "Kyrie Irving",
-    "gp": 15,
-    "min": 30.9,
-    "pts": 21.3,
-    "reb": 3.7,
-    "ast": 4.7,
-    "stl": 1.2,
-    "blk": 0.4,
-    "fg": 44.4,
-    "tp": 36.6
+    "gp": 21,
+    "min": 34.3,
+    "pts": 25.2,
+    "reb": 6.5,
+    "ast": 6.9,
+    "stl": 2.1,
+    "blk": 1.0,
+    "fg": 47.4,
+    "tp": 31.4
    },
    {
     "n": "P.J. Washington",
-    "gp": 17,
-    "min": 30.1,
-    "pts": 13.6,
-    "reb": 6.6,
-    "ast": 1.2,
-    "stl": 0.6,
-    "blk": 1.0,
-    "fg": 42.2,
-    "tp": 35.0
+    "gp": 20,
+    "min": 30.8,
+    "pts": 14.0,
+    "reb": 6.8,
+    "ast": 1.3,
+    "stl": 0.7,
+    "blk": 0.9,
+    "fg": 43.2,
+    "tp": 35.2
    },
    {
-    "n": "Naji Marshall",
-    "gp": 16,
-    "min": 24.6,
-    "pts": 11.1,
-    "reb": 2.6,
-    "ast": 3.8,
-    "stl": 1.6,
-    "blk": 0.1,
-    "fg": 44.1,
-    "tp": 29.3
+    "n": "Kyrie Irving",
+    "gp": 18,
+    "min": 31.2,
+    "pts": 20.3,
+    "reb": 3.7,
+    "ast": 4.9,
+    "stl": 1.1,
+    "blk": 0.4,
+    "fg": 42.8,
+    "tp": 33.8
    },
    {
     "n": "Zaccharie Risacher",
-    "gp": 19,
-    "min": 24.1,
-    "pts": 9.2,
-    "reb": 5.1,
+    "gp": 22,
+    "min": 24.0,
+    "pts": 8.6,
+    "reb": 4.8,
     "ast": 1.2,
-    "stl": 1.1,
+    "stl": 1.0,
     "blk": 0.9,
-    "fg": 46.4,
-    "tp": 29.2
+    "fg": 45.0,
+    "tp": 26.7
    },
    {
     "n": "Daniel Gafford",
-    "gp": 19,
-    "min": 22.3,
-    "pts": 8.9,
-    "reb": 5.5,
+    "gp": 22,
+    "min": 23.1,
+    "pts": 9.5,
+    "reb": 5.7,
     "ast": 2.1,
-    "stl": 0.7,
-    "blk": 1.6,
-    "fg": 69.0,
+    "stl": 0.9,
+    "blk": 1.5,
+    "fg": 67.2,
     "tp": 100.0
+   },
+   {
+    "n": "Naji Marshall",
+    "gp": 19,
+    "min": 23.0,
+    "pts": 10.0,
+    "reb": 2.5,
+    "ast": 3.3,
+    "stl": 1.6,
+    "blk": 0.1,
+    "fg": 43.1,
+    "tp": 27.9
+   },
+   {
+    "n": "Morez Johnson Jr.",
+    "gp": 21,
+    "min": 17.8,
+    "pts": 6.5,
+    "reb": 4.7,
+    "ast": 1.5,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 44.5,
+    "tp": 20.8
+   },
+   {
+    "n": "Walter Clayton",
+    "gp": 21,
+    "min": 17.2,
+    "pts": 6.8,
+    "reb": 2.5,
+    "ast": 3.0,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 42.7,
+    "tp": 36.4
+   },
+   {
+    "n": "Max Christie",
+    "gp": 19,
+    "min": 17.4,
+    "pts": 6.5,
+    "reb": 2.6,
+    "ast": 0.9,
+    "stl": 0.5,
+    "blk": 0.4,
+    "fg": 41.3,
+    "tp": 34.2
    },
    {
     "n": "Caleb Martin",
@@ -7171,213 +7136,237 @@
     "tp": 48.8
    },
    {
-    "n": "Walter Clayton",
-    "gp": 18,
-    "min": 18.2,
-    "pts": 7.7,
-    "reb": 2.7,
-    "ast": 3.3,
-    "stl": 0.7,
+    "n": "Santi Aldama",
+    "gp": 13,
+    "min": 14.0,
+    "pts": 6.2,
+    "reb": 3.2,
+    "ast": 0.8,
+    "stl": 0.4,
     "blk": 0.1,
-    "fg": 44.0,
-    "tp": 38.7
-   },
-   {
-    "n": "Morez Johnson Jr.",
-    "gp": 18,
-    "min": 17.8,
-    "pts": 6.3,
-    "reb": 4.9,
-    "ast": 1.5,
-    "stl": 0.7,
-    "blk": 0.1,
-    "fg": 42.7,
-    "tp": 22.7
-   },
-   {
-    "n": "Max Christie",
-    "gp": 16,
-    "min": 17.2,
-    "pts": 6.1,
-    "reb": 2.7,
-    "ast": 1.1,
-    "stl": 0.6,
-    "blk": 0.3,
-    "fg": 40.0,
-    "tp": 32.2
+    "fg": 46.7,
+    "tp": 31.3
    },
    {
     "n": "Marcus Sasser",
-    "gp": 12,
-    "min": 14.8,
-    "pts": 5.1,
-    "reb": 1.2,
-    "ast": 1.7,
+    "gp": 13,
+    "min": 13.8,
+    "pts": 4.7,
+    "reb": 1.1,
+    "ast": 1.5,
     "stl": 0.1,
     "blk": 0.1,
-    "fg": 42.6,
-    "tp": 30.3
-   },
-   {
-    "n": "Santi Aldama",
-    "gp": 10,
-    "min": 12.6,
-    "pts": 5.8,
-    "reb": 2.7,
-    "ast": 0.7,
-    "stl": 0.3,
-    "blk": 0.1,
-    "fg": 43.8,
-    "tp": 29.6
+    "fg": 41.8,
+    "tp": 29.4
    }
   ],
   "Denver Nuggets": [
    {
-    "n": "Jamal Murray",
-    "gp": 17,
-    "min": 36.9,
-    "pts": 26.4,
-    "reb": 4.8,
-    "ast": 5.4,
-    "stl": 1.2,
-    "blk": 1.0,
-    "fg": 50.7,
-    "tp": 45.8
+    "n": "Nikola Jokić",
+    "gp": 20,
+    "min": 37.0,
+    "pts": 24.1,
+    "reb": 11.2,
+    "ast": 8.9,
+    "stl": 1.6,
+    "blk": 0.9,
+    "fg": 53.0,
+    "tp": 32.9
    },
    {
-    "n": "Nikola Jokić",
-    "gp": 17,
-    "min": 36.8,
-    "pts": 24.2,
-    "reb": 10.8,
-    "ast": 9.3,
-    "stl": 1.5,
+    "n": "Jamal Murray",
+    "gp": 19,
+    "min": 36.6,
+    "pts": 26.6,
+    "reb": 4.6,
+    "ast": 5.2,
+    "stl": 1.3,
     "blk": 0.9,
-    "fg": 52.0,
-    "tp": 31.4
+    "fg": 50.6,
+    "tp": 46.3
    },
    {
     "n": "Christian Braun",
-    "gp": 17,
-    "min": 33.5,
-    "pts": 14.2,
-    "reb": 4.6,
+    "gp": 19,
+    "min": 33.4,
+    "pts": 13.6,
+    "reb": 4.7,
     "ast": 2.6,
-    "stl": 2.1,
+    "stl": 1.8,
     "blk": 0.4,
-    "fg": 50.8,
-    "tp": 36.9
-   },
-   {
-    "n": "Aaron Gordon",
-    "gp": 17,
-    "min": 29.1,
-    "pts": 11.2,
-    "reb": 4.9,
-    "ast": 2.3,
-    "stl": 0.8,
-    "blk": 0.5,
-    "fg": 42.7,
-    "tp": 25.8
-   },
-   {
-    "n": "Cameron Johnson",
-    "gp": 14,
-    "min": 29.1,
-    "pts": 12.9,
-    "reb": 3.5,
-    "ast": 2.4,
-    "stl": 1.2,
-    "blk": 0.0,
-    "fg": 45.5,
-    "tp": 36.7
-   },
-   {
-    "n": "DeMar DeRozan",
-    "gp": 16,
-    "min": 22.1,
-    "pts": 9.8,
-    "reb": 2.1,
-    "ast": 2.3,
-    "stl": 0.6,
-    "blk": 0.1,
-    "fg": 40.0,
-    "tp": 15.8
-   },
-   {
-    "n": "Spencer Jones",
-    "gp": 10,
-    "min": 18.3,
-    "pts": 3.8,
-    "reb": 2.4,
-    "ast": 0.7,
-    "stl": 0.2,
-    "blk": 0.6,
-    "fg": 46.7,
+    "fg": 51.0,
     "tp": 36.8
    },
    {
-    "n": "Trevon Brazile",
-    "gp": 17,
-    "min": 16.9,
-    "pts": 5.7,
-    "reb": 4.5,
-    "ast": 0.3,
-    "stl": 0.4,
-    "blk": 0.5,
-    "fg": 57.4,
-    "tp": 36.7
+    "n": "Aaron Gordon",
+    "gp": 19,
+    "min": 28.8,
+    "pts": 10.8,
+    "reb": 4.8,
+    "ast": 2.2,
+    "stl": 0.8,
+    "blk": 0.4,
+    "fg": 42.5,
+    "tp": 26.5
    },
    {
-    "n": "Bryce Hopkins",
-    "gp": 8,
-    "min": 12.9,
-    "pts": 4.8,
+    "n": "Cameron Johnson",
+    "gp": 17,
+    "min": 29.5,
+    "pts": 12.9,
+    "reb": 3.4,
+    "ast": 2.4,
+    "stl": 1.3,
+    "blk": 0.1,
+    "fg": 43.9,
+    "tp": 34.3
+   },
+   {
+    "n": "DeMar DeRozan",
+    "gp": 18,
+    "min": 21.4,
+    "pts": 9.4,
     "reb": 1.9,
-    "ast": 0.4,
-    "stl": 0.3,
-    "blk": 0.0,
-    "fg": 58.3,
-    "tp": 40.0
+    "ast": 2.1,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 39.7,
+    "tp": 14.3
+   },
+   {
+    "n": "Trevon Brazile",
+    "gp": 20,
+    "min": 17.0,
+    "pts": 5.6,
+    "reb": 4.7,
+    "ast": 0.3,
+    "stl": 0.4,
+    "blk": 0.6,
+    "fg": 56.3,
+    "tp": 38.2
    },
    {
     "n": "Marvin Bagley III",
-    "gp": 17,
-    "min": 11.8,
-    "pts": 5.9,
-    "reb": 3.6,
-    "ast": 0.4,
+    "gp": 20,
+    "min": 12.3,
+    "pts": 5.7,
+    "reb": 3.7,
+    "ast": 0.5,
     "stl": 0.2,
     "blk": 0.5,
-    "fg": 50.7,
-    "tp": 30.0
+    "fg": 51.8,
+    "tp": 33.3
+   },
+   {
+    "n": "Spencer Jones",
+    "gp": 11,
+    "min": 17.7,
+    "pts": 3.5,
+    "reb": 2.3,
+    "ast": 0.6,
+    "stl": 0.2,
+    "blk": 0.5,
+    "fg": 45.2,
+    "tp": 35.0
    },
    {
     "n": "Tyus Jones",
-    "gp": 16,
+    "gp": 17,
     "min": 10.5,
     "pts": 2.1,
-    "reb": 0.8,
-    "ast": 1.9,
+    "reb": 0.7,
+    "ast": 2.0,
     "stl": 0.4,
     "blk": 0.2,
-    "fg": 31.6,
+    "fg": 32.5,
     "tp": 22.2
    },
    {
-    "n": "Alpha Diallo",
-    "gp": 5,
-    "min": 7.0,
-    "pts": 1.2,
-    "reb": 0.8,
-    "ast": 0.6,
+    "n": "Bryce Hopkins",
+    "gp": 9,
+    "min": 13.3,
+    "pts": 4.4,
+    "reb": 2.0,
+    "ast": 0.3,
     "stl": 0.2,
     "blk": 0.0,
-    "fg": 42.9,
-    "tp": 0.0
+    "fg": 51.7,
+    "tp": 33.3
+   },
+   {
+    "n": "Ryan Nembhard",
+    "gp": 7,
+    "min": 11.6,
+    "pts": 3.7,
+    "reb": 0.9,
+    "ast": 2.4,
+    "stl": 0.1,
+    "blk": 0.1,
+    "fg": 36.7,
+    "tp": 12.5
    }
   ],
   "Detroit Pistons": [
+   {
+    "n": "Daniss Jenkins",
+    "gp": 22,
+    "min": 31.4,
+    "pts": 14.2,
+    "reb": 3.6,
+    "ast": 4.4,
+    "stl": 1.0,
+    "blk": 0.1,
+    "fg": 43.1,
+    "tp": 38.5
+   },
+   {
+    "n": "Ausar Thompson",
+    "gp": 21,
+    "min": 30.0,
+    "pts": 11.1,
+    "reb": 8.2,
+    "ast": 5.7,
+    "stl": 1.5,
+    "blk": 1.1,
+    "fg": 54.4,
+    "tp": 0.0
+   },
+   {
+    "n": "Kevin Huerter",
+    "gp": 21,
+    "min": 27.2,
+    "pts": 9.9,
+    "reb": 3.1,
+    "ast": 3.0,
+    "stl": 0.8,
+    "blk": 0.8,
+    "fg": 42.9,
+    "tp": 30.1
+   },
+   {
+    "n": "John Collins",
+    "gp": 22,
+    "min": 25.7,
+    "pts": 11.9,
+    "reb": 5.3,
+    "ast": 0.7,
+    "stl": 0.6,
+    "blk": 0.8,
+    "fg": 49.2,
+    "tp": 42.5
+   },
+   {
+    "n": "Paul Reed",
+    "gp": 21,
+    "min": 25.2,
+    "pts": 11.3,
+    "reb": 6.9,
+    "ast": 2.1,
+    "stl": 1.3,
+    "blk": 0.9,
+    "fg": 56.4,
+    "tp": 53.3
+   },
    {
     "n": "Cade Cunningham",
     "gp": 15,
@@ -7391,162 +7380,198 @@
     "tp": 31.5
    },
    {
-    "n": "Daniss Jenkins",
-    "gp": 18,
-    "min": 30.7,
-    "pts": 14.1,
-    "reb": 3.7,
-    "ast": 4.6,
-    "stl": 1.1,
-    "blk": 0.1,
-    "fg": 43.1,
-    "tp": 39.6
-   },
-   {
     "n": "Duncan Robinson",
-    "gp": 12,
-    "min": 30.5,
-    "pts": 17.4,
-    "reb": 1.8,
+    "gp": 15,
+    "min": 29.7,
+    "pts": 15.8,
+    "reb": 1.7,
     "ast": 2.1,
     "stl": 1.3,
     "blk": 0.2,
-    "fg": 45.0,
-    "tp": 43.1
-   },
-   {
-    "n": "Ausar Thompson",
-    "gp": 17,
-    "min": 29.2,
-    "pts": 10.8,
-    "reb": 8.5,
-    "ast": 5.4,
-    "stl": 1.5,
-    "blk": 1.0,
-    "fg": 54.8,
-    "tp": 0.0
-   },
-   {
-    "n": "Kevin Huerter",
-    "gp": 18,
-    "min": 27.1,
-    "pts": 10.0,
-    "reb": 2.9,
-    "ast": 2.9,
-    "stl": 0.8,
-    "blk": 0.9,
-    "fg": 42.9,
-    "tp": 30.9
-   },
-   {
-    "n": "Paul Reed",
-    "gp": 18,
-    "min": 25.8,
-    "pts": 11.7,
-    "reb": 7.3,
-    "ast": 2.1,
-    "stl": 1.3,
-    "blk": 0.8,
-    "fg": 57.4,
-    "tp": 58.3
-   },
-   {
-    "n": "John Collins",
-    "gp": 18,
-    "min": 25.7,
-    "pts": 11.2,
-    "reb": 5.8,
-    "ast": 0.7,
-    "stl": 0.6,
-    "blk": 0.9,
-    "fg": 49.3,
-    "tp": 45.6
-   },
-   {
-    "n": "Isaiah Joe",
-    "gp": 8,
-    "min": 19.9,
-    "pts": 13.0,
-    "reb": 1.9,
-    "ast": 1.4,
-    "stl": 0.9,
-    "blk": 0.1,
-    "fg": 44.2,
-    "tp": 35.7
+    "fg": 43.4,
+    "tp": 39.8
    },
    {
     "n": "Javonte Green",
-    "gp": 18,
-    "min": 19.7,
-    "pts": 7.2,
-    "reb": 3.1,
+    "gp": 22,
+    "min": 18.4,
+    "pts": 7.0,
+    "reb": 2.9,
     "ast": 0.4,
     "stl": 1.0,
-    "blk": 0.3,
-    "fg": 43.2,
-    "tp": 33.8
+    "blk": 0.2,
+    "fg": 42.0,
+    "tp": 31.7
    },
    {
     "n": "Ron Holland",
-    "gp": 15,
-    "min": 15.8,
-    "pts": 5.4,
-    "reb": 4.0,
-    "ast": 1.6,
+    "gp": 19,
+    "min": 16.1,
+    "pts": 5.9,
+    "reb": 3.7,
+    "ast": 1.7,
     "stl": 0.5,
-    "blk": 0.7,
-    "fg": 33.3,
-    "tp": 30.6
+    "blk": 0.6,
+    "fg": 38.0,
+    "tp": 30.2
+   },
+   {
+    "n": "Isaiah Joe",
+    "gp": 12,
+    "min": 24.3,
+    "pts": 15.1,
+    "reb": 2.2,
+    "ast": 2.2,
+    "stl": 1.5,
+    "blk": 0.3,
+    "fg": 45.7,
+    "tp": 40.2
    },
    {
     "n": "Elijah Harkless",
-    "gp": 6,
-    "min": 10.5,
-    "pts": 4.8,
-    "reb": 1.3,
-    "ast": 2.5,
-    "stl": 0.5,
-    "blk": 0.0,
-    "fg": 33.3,
-    "tp": 50.0
+    "gp": 10,
+    "min": 11.7,
+    "pts": 3.8,
+    "reb": 1.5,
+    "ast": 3.0,
+    "stl": 0.8,
+    "blk": 0.1,
+    "fg": 28.6,
+    "tp": 46.2
    },
    {
     "n": "Chaz Lanier",
-    "gp": 9,
-    "min": 8.8,
-    "pts": 3.3,
-    "reb": 0.8,
-    "ast": 0.2,
-    "stl": 0.0,
+    "gp": 11,
+    "min": 9.2,
+    "pts": 3.7,
+    "reb": 0.6,
+    "ast": 0.3,
+    "stl": 0.1,
     "blk": 0.0,
-    "fg": 50.0,
-    "tp": 44.4
+    "fg": 48.4,
+    "tp": 44.0
    }
   ],
   "Golden State Warriors": [
    {
+    "n": "Yaxel Lendeborg",
+    "gp": 21,
+    "min": 32.1,
+    "pts": 19.4,
+    "reb": 7.4,
+    "ast": 3.6,
+    "stl": 1.1,
+    "blk": 0.8,
+    "fg": 45.8,
+    "tp": 36.3
+   },
+   {
     "n": "Brandin Podziemski",
-    "gp": 17,
-    "min": 32.4,
-    "pts": 15.8,
-    "reb": 4.6,
+    "gp": 19,
+    "min": 32.7,
+    "pts": 16.5,
+    "reb": 4.4,
     "ast": 3.7,
     "stl": 1.0,
     "blk": 0.5,
-    "fg": 44.7,
-    "tp": 37.3
+    "fg": 46.0,
+    "tp": 38.2
    },
    {
-    "n": "Yaxel Lendeborg",
-    "gp": 19,
-    "min": 31.7,
-    "pts": 18.9,
-    "reb": 7.4,
-    "ast": 3.5,
-    "stl": 1.1,
+    "n": "De'Anthony Melton",
+    "gp": 21,
+    "min": 23.2,
+    "pts": 9.8,
+    "reb": 3.9,
+    "ast": 3.2,
+    "stl": 1.5,
+    "blk": 0.5,
+    "fg": 37.4,
+    "tp": 39.5
+   },
+   {
+    "n": "Draymond Green",
+    "gp": 18,
+    "min": 25.6,
+    "pts": 4.0,
+    "reb": 4.5,
+    "ast": 5.8,
+    "stl": 0.9,
     "blk": 0.8,
-    "fg": 45.1,
-    "tp": 35.1
+    "fg": 37.1,
+    "tp": 32.4
+   },
+   {
+    "n": "Georges Niang",
+    "gp": 21,
+    "min": 18.0,
+    "pts": 6.8,
+    "reb": 2.6,
+    "ast": 1.3,
+    "stl": 0.5,
+    "blk": 0.1,
+    "fg": 39.1,
+    "tp": 30.7
+   },
+   {
+    "n": "Will Richard",
+    "gp": 20,
+    "min": 18.8,
+    "pts": 6.2,
+    "reb": 2.3,
+    "ast": 1.2,
+    "stl": 0.7,
+    "blk": 0.2,
+    "fg": 46.0,
+    "tp": 35.2
+   },
+   {
+    "n": "Gui Santos",
+    "gp": 18,
+    "min": 19.1,
+    "pts": 7.5,
+    "reb": 3.9,
+    "ast": 1.7,
+    "stl": 0.7,
+    "blk": 0.3,
+    "fg": 46.0,
+    "tp": 33.3
+   },
+   {
+    "n": "Charles Bassey",
+    "gp": 19,
+    "min": 17.1,
+    "pts": 9.3,
+    "reb": 6.4,
+    "ast": 0.9,
+    "stl": 0.5,
+    "blk": 0.9,
+    "fg": 66.7,
+    "tp": 0.0
+   },
+   {
+    "n": "Al Horford",
+    "gp": 18,
+    "min": 16.8,
+    "pts": 4.0,
+    "reb": 4.1,
+    "ast": 2.0,
+    "stl": 0.3,
+    "blk": 1.0,
+    "fg": 31.8,
+    "tp": 25.9
+   },
+   {
+    "n": "Gary Payton II",
+    "gp": 19,
+    "min": 14.1,
+    "pts": 5.1,
+    "reb": 1.9,
+    "ast": 0.6,
+    "stl": 0.8,
+    "blk": 0.1,
+    "fg": 49.4,
+    "tp": 24.2
    },
    {
     "n": "Stephen Curry",
@@ -7561,246 +7586,150 @@
     "tp": 45.7
    },
    {
-    "n": "Draymond Green",
-    "gp": 16,
-    "min": 25.8,
-    "pts": 3.7,
-    "reb": 4.8,
-    "ast": 6.3,
-    "stl": 0.8,
-    "blk": 0.8,
-    "fg": 38.3,
-    "tp": 31.0
-   },
-   {
-    "n": "De'Anthony Melton",
-    "gp": 19,
-    "min": 22.8,
-    "pts": 9.9,
-    "reb": 3.9,
-    "ast": 2.9,
-    "stl": 1.4,
-    "blk": 0.5,
-    "fg": 38.5,
-    "tp": 41.3
-   },
-   {
-    "n": "Will Richard",
-    "gp": 18,
-    "min": 19.6,
-    "pts": 6.7,
-    "reb": 2.2,
-    "ast": 1.1,
-    "stl": 0.7,
-    "blk": 0.2,
-    "fg": 46.9,
-    "tp": 35.3
-   },
-   {
-    "n": "Gui Santos",
-    "gp": 16,
-    "min": 18.8,
-    "pts": 7.6,
-    "reb": 4.1,
-    "ast": 1.6,
-    "stl": 0.6,
-    "blk": 0.3,
-    "fg": 45.1,
-    "tp": 34.3
-   },
-   {
-    "n": "Georges Niang",
-    "gp": 19,
-    "min": 18.1,
-    "pts": 6.7,
-    "reb": 2.7,
-    "ast": 1.3,
-    "stl": 0.4,
-    "blk": 0.1,
-    "fg": 40.2,
-    "tp": 31.5
-   },
-   {
-    "n": "Al Horford",
-    "gp": 16,
-    "min": 16.9,
-    "pts": 4.1,
-    "reb": 3.8,
-    "ast": 2.0,
-    "stl": 0.4,
-    "blk": 1.0,
-    "fg": 32.9,
-    "tp": 29.2
-   },
-   {
-    "n": "Charles Bassey",
-    "gp": 17,
-    "min": 16.4,
-    "pts": 8.9,
-    "reb": 6.1,
-    "ast": 0.8,
-    "stl": 0.4,
-    "blk": 0.9,
-    "fg": 67.0,
-    "tp": 0.0
-   },
-   {
     "n": "Brandon Williams",
-    "gp": 12,
+    "gp": 14,
     "min": 15.6,
-    "pts": 10.3,
-    "reb": 2.1,
-    "ast": 2.3,
-    "stl": 0.8,
+    "pts": 10.6,
+    "reb": 2.3,
+    "ast": 2.5,
+    "stl": 0.6,
     "blk": 0.4,
-    "fg": 40.6,
-    "tp": 29.6
-   },
-   {
-    "n": "Gary Payton II",
-    "gp": 17,
-    "min": 14.1,
-    "pts": 5.2,
-    "reb": 2.0,
-    "ast": 0.6,
-    "stl": 0.9,
-    "blk": 0.1,
-    "fg": 50.7,
+    "fg": 40.8,
     "tp": 28.6
    }
   ],
   "Houston Rockets": [
    {
     "n": "Kevin Durant",
-    "gp": 20,
-    "min": 33.0,
-    "pts": 21.3,
-    "reb": 5.5,
-    "ast": 3.7,
+    "gp": 22,
+    "min": 33.2,
+    "pts": 21.0,
+    "reb": 5.4,
+    "ast": 3.8,
     "stl": 0.5,
-    "blk": 0.9,
-    "fg": 50.9,
-    "tp": 40.5
+    "blk": 0.8,
+    "fg": 52.3,
+    "tp": 42.5
    },
    {
     "n": "Jabari Smith Jr.",
-    "gp": 20,
-    "min": 32.7,
+    "gp": 22,
+    "min": 32.4,
     "pts": 15.5,
-    "reb": 6.1,
-    "ast": 2.0,
+    "reb": 6.2,
+    "ast": 1.9,
     "stl": 0.6,
     "blk": 0.9,
-    "fg": 48.0,
-    "tp": 41.0
-   },
-   {
-    "n": "Alperen Şengün",
-    "gp": 18,
-    "min": 32.7,
-    "pts": 21.9,
-    "reb": 9.2,
-    "ast": 7.1,
-    "stl": 0.9,
-    "blk": 0.8,
-    "fg": 55.2,
-    "tp": 48.7
+    "fg": 48.8,
+    "tp": 41.3
    },
    {
     "n": "Amen Thompson",
-    "gp": 19,
-    "min": 32.4,
-    "pts": 16.6,
-    "reb": 6.9,
-    "ast": 3.4,
-    "stl": 0.9,
+    "gp": 21,
+    "min": 32.8,
+    "pts": 17.0,
+    "reb": 6.7,
+    "ast": 3.2,
+    "stl": 1.0,
     "blk": 0.7,
-    "fg": 57.1,
-    "tp": 33.3
+    "fg": 58.1,
+    "tp": 42.9
+   },
+   {
+    "n": "Alperen Şengün",
+    "gp": 20,
+    "min": 33.2,
+    "pts": 22.1,
+    "reb": 8.9,
+    "ast": 7.2,
+    "stl": 0.9,
+    "blk": 0.9,
+    "fg": 55.6,
+    "tp": 45.5
    },
    {
     "n": "Fred VanVleet",
-    "gp": 17,
-    "min": 29.8,
-    "pts": 13.8,
-    "reb": 2.8,
-    "ast": 5.5,
+    "gp": 18,
+    "min": 29.9,
+    "pts": 13.5,
+    "reb": 2.7,
+    "ast": 5.7,
     "stl": 1.1,
     "blk": 0.4,
-    "fg": 43.7,
-    "tp": 39.3
+    "fg": 43.4,
+    "tp": 39.1
    },
    {
     "n": "Tari Eason",
-    "gp": 20,
-    "min": 24.2,
-    "pts": 10.4,
-    "reb": 5.7,
+    "gp": 22,
+    "min": 23.8,
+    "pts": 10.1,
+    "reb": 5.9,
     "ast": 1.7,
-    "stl": 1.0,
-    "blk": 0.9,
-    "fg": 45.5,
-    "tp": 32.9
-   },
-   {
-    "n": "Marcus Smart",
-    "gp": 14,
-    "min": 21.2,
-    "pts": 6.9,
-    "reb": 2.6,
-    "ast": 2.6,
     "stl": 0.9,
-    "blk": 0.3,
-    "fg": 40.2,
-    "tp": 35.1
+    "blk": 0.9,
+    "fg": 46.3,
+    "tp": 31.9
    },
    {
     "n": "Reed Sheppard",
-    "gp": 17,
-    "min": 19.6,
-    "pts": 8.7,
-    "reb": 1.8,
-    "ast": 2.8,
+    "gp": 19,
+    "min": 19.5,
+    "pts": 9.1,
+    "reb": 1.7,
+    "ast": 2.6,
     "stl": 1.1,
-    "blk": 0.2,
-    "fg": 38.6,
-    "tp": 34.3
-   },
-   {
-    "n": "Steven Adams",
-    "gp": 6,
-    "min": 13.5,
-    "pts": 4.3,
-    "reb": 4.8,
-    "ast": 1.2,
-    "stl": 0.3,
     "blk": 0.3,
-    "fg": 52.4,
-    "tp": 0.0
+    "fg": 39.9,
+    "tp": 36.4
    },
    {
-    "n": "Clint Capela",
-    "gp": 7,
-    "min": 13.4,
-    "pts": 3.0,
-    "reb": 4.9,
-    "ast": 1.7,
-    "stl": 0.7,
-    "blk": 0.7,
-    "fg": 66.7,
-    "tp": 0.0
+    "n": "Marcus Smart",
+    "gp": 16,
+    "min": 21.9,
+    "pts": 6.8,
+    "reb": 2.4,
+    "ast": 2.8,
+    "stl": 0.8,
+    "blk": 0.4,
+    "fg": 37.8,
+    "tp": 30.8
    },
    {
     "n": "Bogdan Bogdanović",
-    "gp": 20,
+    "gp": 21,
     "min": 12.1,
-    "pts": 4.9,
+    "pts": 5.0,
     "reb": 1.3,
-    "ast": 1.2,
+    "ast": 1.1,
     "stl": 0.3,
     "blk": 0.1,
-    "fg": 45.2,
-    "tp": 38.5
+    "fg": 45.6,
+    "tp": 39.3
+   },
+   {
+    "n": "Clint Capela",
+    "gp": 8,
+    "min": 13.3,
+    "pts": 2.9,
+    "reb": 4.8,
+    "ast": 1.6,
+    "stl": 0.6,
+    "blk": 0.6,
+    "fg": 68.8,
+    "tp": 0.0
+   },
+   {
+    "n": "Steven Adams",
+    "gp": 7,
+    "min": 13.7,
+    "pts": 3.9,
+    "reb": 4.6,
+    "ast": 1.1,
+    "stl": 0.3,
+    "blk": 0.3,
+    "fg": 50.0,
+    "tp": 0.0
    },
    {
     "n": "Oscar Tshiebwe",
@@ -7817,88 +7746,88 @@
   ],
   "Indiana Pacers": [
    {
-    "n": "Andrew Nembhard",
-    "gp": 16,
-    "min": 32.9,
-    "pts": 15.6,
-    "reb": 2.3,
-    "ast": 7.4,
-    "stl": 0.7,
-    "blk": 0.1,
-    "fg": 41.6,
-    "tp": 39.5
-   },
-   {
     "n": "Pascal Siakam",
-    "gp": 19,
-    "min": 31.8,
-    "pts": 21.8,
+    "gp": 21,
+    "min": 32.0,
+    "pts": 22.7,
     "reb": 5.9,
     "ast": 3.6,
     "stl": 0.9,
     "blk": 0.1,
-    "fg": 49.0,
-    "tp": 34.4
+    "fg": 51.0,
+    "tp": 36.3
+   },
+   {
+    "n": "Andrew Nembhard",
+    "gp": 18,
+    "min": 32.7,
+    "pts": 14.7,
+    "reb": 2.3,
+    "ast": 7.5,
+    "stl": 0.7,
+    "blk": 0.2,
+    "fg": 40.6,
+    "tp": 37.4
    },
    {
     "n": "Aaron Nesmith",
-    "gp": 17,
-    "min": 27.6,
+    "gp": 19,
+    "min": 28.2,
     "pts": 10.9,
-    "reb": 3.4,
+    "reb": 3.5,
     "ast": 2.2,
     "stl": 0.8,
     "blk": 0.4,
-    "fg": 35.7,
-    "tp": 26.1
-   },
-   {
-    "n": "Ivica Zubac",
-    "gp": 15,
-    "min": 25.0,
-    "pts": 10.8,
-    "reb": 10.0,
-    "ast": 1.9,
-    "stl": 0.0,
-    "blk": 0.7,
-    "fg": 53.2,
-    "tp": 0.0
+    "fg": 36.4,
+    "tp": 26.5
    },
    {
     "n": "Kelly Oubre Jr.",
-    "gp": 18,
-    "min": 24.9,
-    "pts": 12.4,
-    "reb": 3.4,
-    "ast": 1.0,
-    "stl": 0.8,
+    "gp": 20,
+    "min": 25.2,
+    "pts": 12.8,
+    "reb": 3.5,
+    "ast": 1.1,
+    "stl": 0.9,
     "blk": 0.9,
-    "fg": 48.8,
-    "tp": 30.1
+    "fg": 50.3,
+    "tp": 31.7
    },
    {
     "n": "Quenton Jackson",
-    "gp": 19,
-    "min": 21.6,
-    "pts": 8.9,
-    "reb": 3.4,
-    "ast": 2.7,
+    "gp": 21,
+    "min": 21.0,
+    "pts": 9.1,
+    "reb": 3.2,
+    "ast": 2.6,
     "stl": 1.5,
     "blk": 0.2,
-    "fg": 46.6,
-    "tp": 32.3
+    "fg": 47.9,
+    "tp": 30.9
+   },
+   {
+    "n": "Ivica Zubac",
+    "gp": 17,
+    "min": 24.9,
+    "pts": 10.5,
+    "reb": 9.7,
+    "ast": 1.9,
+    "stl": 0.1,
+    "blk": 0.6,
+    "fg": 54.1,
+    "tp": 0.0
    },
    {
     "n": "Obi Toppin",
-    "gp": 17,
-    "min": 20.5,
-    "pts": 11.5,
-    "reb": 4.0,
+    "gp": 19,
+    "min": 20.1,
+    "pts": 11.1,
+    "reb": 3.8,
     "ast": 1.5,
-    "stl": 0.1,
-    "blk": 0.1,
-    "fg": 49.3,
-    "tp": 32.0
+    "stl": 0.2,
+    "blk": 0.2,
+    "fg": 49.4,
+    "tp": 31.3
    },
    {
     "n": "Jarace Walker",
@@ -7913,330 +7842,330 @@
     "tp": 26.3
    },
    {
-    "n": "Braden Smith",
-    "gp": 13,
-    "min": 15.2,
-    "pts": 4.4,
-    "reb": 1.3,
-    "ast": 2.9,
-    "stl": 0.8,
-    "blk": 0.2,
-    "fg": 41.8,
-    "tp": 35.3
-   },
-   {
-    "n": "Jay Huff",
-    "gp": 16,
-    "min": 15.1,
-    "pts": 7.1,
-    "reb": 2.7,
-    "ast": 0.7,
-    "stl": 0.1,
-    "blk": 0.6,
-    "fg": 53.0,
-    "tp": 31.9
-   },
-   {
     "n": "Jalen Slawson",
-    "gp": 18,
-    "min": 14.7,
+    "gp": 19,
+    "min": 14.6,
     "pts": 4.6,
-    "reb": 3.7,
-    "ast": 1.3,
+    "reb": 3.6,
+    "ast": 1.4,
     "stl": 0.8,
-    "blk": 0.9,
-    "fg": 50.0,
+    "blk": 0.8,
+    "fg": 50.8,
     "tp": 31.8
    },
    {
-    "n": "Larry Nance Jr.",
-    "gp": 19,
-    "min": 12.4,
-    "pts": 4.1,
-    "reb": 2.4,
+    "n": "Jay Huff",
+    "gp": 17,
+    "min": 15.4,
+    "pts": 7.4,
+    "reb": 2.8,
     "ast": 0.6,
-    "stl": 0.7,
+    "stl": 0.1,
+    "blk": 0.6,
+    "fg": 53.8,
+    "tp": 32.0
+   },
+   {
+    "n": "Larry Nance Jr.",
+    "gp": 21,
+    "min": 12.3,
+    "pts": 4.5,
+    "reb": 2.6,
+    "ast": 0.5,
+    "stl": 0.6,
     "blk": 0.2,
-    "fg": 47.5,
-    "tp": 37.5
+    "fg": 49.3,
+    "tp": 37.8
+   },
+   {
+    "n": "Braden Smith",
+    "gp": 14,
+    "min": 16.0,
+    "pts": 4.6,
+    "reb": 1.5,
+    "ast": 3.5,
+    "stl": 0.9,
+    "blk": 0.2,
+    "fg": 41.3,
+    "tp": 38.1
    }
   ],
   "LA Clippers": [
    {
     "n": "Darius Garland",
-    "gp": 18,
-    "min": 32.9,
-    "pts": 20.6,
-    "reb": 2.2,
-    "ast": 6.6,
+    "gp": 21,
+    "min": 32.3,
+    "pts": 19.9,
+    "reb": 2.1,
+    "ast": 6.7,
     "stl": 0.6,
-    "blk": 0.3,
-    "fg": 46.6,
-    "tp": 36.2
-   },
-   {
-    "n": "Rui Hachimura",
-    "gp": 16,
-    "min": 30.2,
-    "pts": 14.3,
-    "reb": 6.4,
-    "ast": 2.0,
-    "stl": 0.8,
-    "blk": 0.3,
-    "fg": 43.2,
-    "tp": 40.9
-   },
-   {
-    "n": "Brandon Ingram",
-    "gp": 3,
-    "min": 28.7,
-    "pts": 16.3,
-    "reb": 5.7,
-    "ast": 3.7,
-    "stl": 1.0,
-    "blk": 0.0,
-    "fg": 34.6,
-    "tp": 12.5
+    "blk": 0.2,
+    "fg": 46.1,
+    "tp": 37.6
    },
    {
     "n": "Derrick Jones Jr.",
-    "gp": 17,
-    "min": 27.8,
-    "pts": 9.8,
-    "reb": 4.2,
+    "gp": 20,
+    "min": 28.0,
+    "pts": 11.1,
+    "reb": 4.5,
     "ast": 1.2,
-    "stl": 0.9,
+    "stl": 1.0,
     "blk": 0.9,
-    "fg": 49.2,
-    "tp": 42.9
+    "fg": 53.0,
+    "tp": 43.2
+   },
+   {
+    "n": "Rui Hachimura",
+    "gp": 18,
+    "min": 30.4,
+    "pts": 14.7,
+    "reb": 6.2,
+    "ast": 1.9,
+    "stl": 0.8,
+    "blk": 0.3,
+    "fg": 44.7,
+    "tp": 42.0
    },
    {
     "n": "Kris Dunn",
-    "gp": 18,
-    "min": 25.3,
-    "pts": 7.1,
-    "reb": 4.1,
-    "ast": 4.1,
+    "gp": 21,
+    "min": 25.1,
+    "pts": 6.9,
+    "reb": 4.0,
+    "ast": 3.9,
     "stl": 1.8,
     "blk": 0.5,
-    "fg": 47.1,
-    "tp": 29.3
+    "fg": 47.4,
+    "tp": 29.5
    },
    {
     "n": "Brook Lopez",
-    "gp": 18,
+    "gp": 21,
     "min": 24.2,
-    "pts": 14.6,
-    "reb": 5.1,
-    "ast": 1.7,
-    "stl": 0.4,
+    "pts": 14.7,
+    "reb": 5.4,
+    "ast": 1.8,
+    "stl": 0.5,
     "blk": 0.8,
-    "fg": 53.8,
-    "tp": 42.5
-   },
-   {
-    "n": "Max Strus",
-    "gp": 12,
-    "min": 23.9,
-    "pts": 8.3,
-    "reb": 3.8,
-    "ast": 3.0,
-    "stl": 0.9,
-    "blk": 0.0,
-    "fg": 35.2,
-    "tp": 34.8
+    "fg": 52.8,
+    "tp": 43.2
    },
    {
     "n": "Keaton Wagler",
-    "gp": 18,
+    "gp": 21,
     "min": 21.3,
-    "pts": 10.9,
-    "reb": 3.4,
-    "ast": 2.6,
-    "stl": 0.7,
+    "pts": 11.3,
+    "reb": 3.3,
+    "ast": 2.7,
+    "stl": 0.6,
     "blk": 0.1,
-    "fg": 32.7,
-    "tp": 30.8
+    "fg": 34.1,
+    "tp": 32.6
    },
    {
     "n": "Kobe Sanders",
-    "gp": 18,
-    "min": 19.3,
-    "pts": 6.9,
-    "reb": 2.2,
-    "ast": 2.1,
-    "stl": 0.7,
-    "blk": 0.1,
-    "fg": 38.9,
-    "tp": 34.8
+    "gp": 20,
+    "min": 19.2,
+    "pts": 6.6,
+    "reb": 2.4,
+    "ast": 2.0,
+    "stl": 0.8,
+    "blk": 0.2,
+    "fg": 37.6,
+    "tp": 33.8
+   },
+   {
+    "n": "Max Strus",
+    "gp": 15,
+    "min": 24.6,
+    "pts": 7.8,
+    "reb": 3.9,
+    "ast": 3.1,
+    "stl": 0.9,
+    "blk": 0.0,
+    "fg": 33.6,
+    "tp": 36.6
    },
    {
     "n": "Isaiah Jackson",
-    "gp": 17,
+    "gp": 20,
     "min": 16.6,
-    "pts": 7.3,
-    "reb": 4.6,
+    "pts": 7.8,
+    "reb": 4.7,
     "ast": 1.6,
     "stl": 1.0,
     "blk": 0.9,
-    "fg": 59.3,
-    "tp": 33.3
+    "fg": 61.8,
+    "tp": 42.9
    },
    {
     "n": "Gradey Dick",
-    "gp": 16,
-    "min": 15.1,
-    "pts": 6.8,
-    "reb": 2.8,
+    "gp": 17,
+    "min": 14.8,
+    "pts": 6.5,
+    "reb": 2.7,
     "ast": 0.7,
     "stl": 0.5,
     "blk": 0.1,
-    "fg": 51.2,
+    "fg": 50.6,
     "tp": 48.0
    },
    {
+    "n": "Brandon Ingram",
+    "gp": 5,
+    "min": 30.0,
+    "pts": 15.0,
+    "reb": 6.0,
+    "ast": 4.8,
+    "stl": 1.6,
+    "blk": 0.6,
+    "fg": 34.6,
+    "tp": 22.2
+   },
+   {
     "n": "Baba Miller",
-    "gp": 15,
-    "min": 7.5,
-    "pts": 3.7,
-    "reb": 1.7,
-    "ast": 0.7,
-    "stl": 0.3,
-    "blk": 0.5,
-    "fg": 57.1,
-    "tp": 37.5
+    "gp": 17,
+    "min": 8.4,
+    "pts": 3.5,
+    "reb": 1.9,
+    "ast": 0.8,
+    "stl": 0.4,
+    "blk": 0.6,
+    "fg": 51.5,
+    "tp": 44.4
    }
   ],
   "Los Angeles Lakers": [
    {
     "n": "Luka Dončić",
-    "gp": 17,
-    "min": 36.4,
+    "gp": 20,
+    "min": 36.5,
     "pts": 36.3,
     "reb": 6.6,
-    "ast": 7.7,
-    "stl": 1.9,
-    "blk": 0.5,
-    "fg": 45.9,
-    "tp": 34.8
-   },
-   {
-    "n": "Austin Reaves",
-    "gp": 13,
-    "min": 35.3,
-    "pts": 24.4,
-    "reb": 3.7,
-    "ast": 4.4,
-    "stl": 1.1,
-    "blk": 0.3,
-    "fg": 51.5,
-    "tp": 42.7
+    "ast": 7.9,
+    "stl": 2.0,
+    "blk": 0.6,
+    "fg": 45.8,
+    "tp": 35.4
    },
    {
     "n": "Walker Kessler",
-    "gp": 18,
-    "min": 31.3,
-    "pts": 13.8,
-    "reb": 10.9,
-    "ast": 1.8,
-    "stl": 1.1,
-    "blk": 2.1,
-    "fg": 66.7,
-    "tp": 100.0
+    "gp": 21,
+    "min": 31.6,
+    "pts": 13.3,
+    "reb": 11.1,
+    "ast": 1.7,
+    "stl": 1.0,
+    "blk": 2.0,
+    "fg": 65.4,
+    "tp": 50.0
+   },
+   {
+    "n": "Austin Reaves",
+    "gp": 16,
+    "min": 35.9,
+    "pts": 23.8,
+    "reb": 3.8,
+    "ast": 4.4,
+    "stl": 0.9,
+    "blk": 0.3,
+    "fg": 48.2,
+    "tp": 40.0
    },
    {
     "n": "Quentin Grimes",
-    "gp": 17,
-    "min": 28.9,
-    "pts": 12.2,
-    "reb": 3.2,
-    "ast": 3.1,
-    "stl": 0.8,
-    "blk": 0.2,
-    "fg": 46.4,
-    "tp": 40.8
+    "gp": 20,
+    "min": 28.5,
+    "pts": 11.8,
+    "reb": 3.0,
+    "ast": 3.0,
+    "stl": 0.7,
+    "blk": 0.3,
+    "fg": 45.1,
+    "tp": 39.3
    },
    {
     "n": "Jake LaRavia",
-    "gp": 18,
-    "min": 26.3,
-    "pts": 6.6,
-    "reb": 4.3,
+    "gp": 21,
+    "min": 25.9,
+    "pts": 6.2,
+    "reb": 4.5,
     "ast": 1.9,
-    "stl": 1.2,
-    "blk": 0.7,
-    "fg": 48.3,
-    "tp": 43.9
+    "stl": 1.1,
+    "blk": 0.6,
+    "fg": 44.9,
+    "tp": 41.7
    },
    {
     "n": "Matisse Thybulle",
-    "gp": 19,
-    "min": 24.8,
-    "pts": 7.4,
+    "gp": 22,
+    "min": 24.0,
+    "pts": 7.3,
     "reb": 2.4,
-    "ast": 1.1,
-    "stl": 2.4,
+    "ast": 0.9,
+    "stl": 2.2,
     "blk": 1.0,
-    "fg": 44.1,
-    "tp": 38.6
-   },
-   {
-    "n": "Ziaire Williams",
-    "gp": 16,
-    "min": 22.8,
-    "pts": 8.6,
-    "reb": 2.3,
-    "ast": 1.8,
-    "stl": 1.1,
-    "blk": 0.1,
-    "fg": 52.1,
-    "tp": 40.7
+    "fg": 45.2,
+    "tp": 38.5
    },
    {
     "n": "Sandro Mamukelashvili",
-    "gp": 19,
-    "min": 22.1,
+    "gp": 22,
+    "min": 21.8,
     "pts": 8.8,
-    "reb": 4.4,
+    "reb": 4.2,
     "ast": 1.6,
     "stl": 0.8,
     "blk": 0.5,
-    "fg": 41.8,
-    "tp": 31.4
+    "fg": 43.2,
+    "tp": 34.1
+   },
+   {
+    "n": "Ziaire Williams",
+    "gp": 19,
+    "min": 22.5,
+    "pts": 8.9,
+    "reb": 2.6,
+    "ast": 1.5,
+    "stl": 1.1,
+    "blk": 0.1,
+    "fg": 51.8,
+    "tp": 43.1
    },
    {
     "n": "Collin Sexton",
-    "gp": 18,
-    "min": 18.8,
-    "pts": 10.8,
-    "reb": 1.8,
-    "ast": 2.6,
+    "gp": 21,
+    "min": 17.8,
+    "pts": 10.1,
+    "reb": 1.9,
+    "ast": 2.3,
     "stl": 0.6,
     "blk": 0.3,
-    "fg": 43.3,
-    "tp": 28.1
+    "fg": 43.9,
+    "tp": 26.5
    },
    {
     "n": "Jarred Vanderbilt",
-    "gp": 14,
-    "min": 11.6,
-    "pts": 1.9,
-    "reb": 3.8,
-    "ast": 1.1,
-    "stl": 0.3,
+    "gp": 17,
+    "min": 11.1,
+    "pts": 1.6,
+    "reb": 3.5,
+    "ast": 0.9,
+    "stl": 0.5,
     "blk": 0.4,
     "fg": 76.5,
     "tp": 0.0
    },
    {
     "n": "Adou Thiero",
-    "gp": 6,
-    "min": 8.2,
-    "pts": 1.7,
-    "reb": 1.8,
-    "ast": 1.0,
-    "stl": 0.7,
-    "blk": 0.2,
+    "gp": 7,
+    "min": 8.0,
+    "pts": 1.4,
+    "reb": 1.6,
+    "ast": 0.9,
+    "stl": 0.6,
+    "blk": 0.4,
     "fg": 28.6,
     "tp": 0.0
    },
@@ -8255,6 +8184,54 @@
   ],
   "Memphis Grizzlies": [
    {
+    "n": "Cedric Coward",
+    "gp": 23,
+    "min": 28.9,
+    "pts": 15.6,
+    "reb": 8.0,
+    "ast": 3.2,
+    "stl": 1.3,
+    "blk": 0.5,
+    "fg": 46.4,
+    "tp": 40.3
+   },
+   {
+    "n": "Jaylen Wells",
+    "gp": 24,
+    "min": 26.2,
+    "pts": 11.0,
+    "reb": 3.4,
+    "ast": 1.2,
+    "stl": 0.7,
+    "blk": 0.2,
+    "fg": 50.5,
+    "tp": 43.2
+   },
+   {
+    "n": "Cam Spencer",
+    "gp": 24,
+    "min": 24.0,
+    "pts": 12.8,
+    "reb": 3.2,
+    "ast": 5.7,
+    "stl": 0.8,
+    "blk": 0.2,
+    "fg": 53.0,
+    "tp": 49.0
+   },
+   {
+    "n": "Ty Jerome",
+    "gp": 19,
+    "min": 29.2,
+    "pts": 21.9,
+    "reb": 3.4,
+    "ast": 4.8,
+    "stl": 1.1,
+    "blk": 0.2,
+    "fg": 45.5,
+    "tp": 33.1
+   },
+   {
     "n": "Cameron Boozer",
     "gp": 16,
     "min": 30.9,
@@ -8267,52 +8244,40 @@
     "tp": 32.2
    },
    {
-    "n": "Ty Jerome",
-    "gp": 15,
-    "min": 29.6,
-    "pts": 24.1,
-    "reb": 3.4,
-    "ast": 5.1,
+    "n": "Zach Edey",
+    "gp": 18,
+    "min": 20.0,
+    "pts": 8.6,
+    "reb": 6.9,
+    "ast": 0.8,
+    "stl": 0.3,
+    "blk": 1.1,
+    "fg": 58.8,
+    "tp": 100.0
+   },
+   {
+    "n": "Kris Murray",
+    "gp": 20,
+    "min": 17.4,
+    "pts": 4.1,
+    "reb": 2.6,
+    "ast": 1.2,
     "stl": 1.1,
-    "blk": 0.2,
-    "fg": 47.1,
-    "tp": 36.3
+    "blk": 0.6,
+    "fg": 43.6,
+    "tp": 17.8
    },
    {
-    "n": "Cedric Coward",
-    "gp": 19,
-    "min": 28.7,
-    "pts": 15.6,
-    "reb": 7.9,
-    "ast": 3.2,
-    "stl": 1.6,
-    "blk": 0.5,
-    "fg": 47.8,
-    "tp": 41.9
-   },
-   {
-    "n": "Jaylen Wells",
-    "gp": 20,
-    "min": 26.3,
-    "pts": 11.4,
-    "reb": 3.2,
-    "ast": 1.3,
-    "stl": 0.8,
-    "blk": 0.1,
-    "fg": 50.0,
-    "tp": 43.0
-   },
-   {
-    "n": "Cam Spencer",
-    "gp": 20,
-    "min": 23.2,
-    "pts": 12.3,
-    "reb": 3.0,
-    "ast": 5.6,
-    "stl": 0.9,
-    "blk": 0.2,
-    "fg": 56.3,
-    "tp": 53.3
+    "n": "Isaiah Stewart",
+    "gp": 18,
+    "min": 18.7,
+    "pts": 10.6,
+    "reb": 4.0,
+    "ast": 0.8,
+    "stl": 0.1,
+    "blk": 1.0,
+    "fg": 54.0,
+    "tp": 32.6
    },
    {
     "n": "Jerami Grant",
@@ -8327,210 +8292,174 @@
     "tp": 45.6
    },
    {
-    "n": "Javon Small",
-    "gp": 12,
-    "min": 21.0,
-    "pts": 9.7,
-    "reb": 2.8,
-    "ast": 4.8,
-    "stl": 0.4,
-    "blk": 0.1,
-    "fg": 40.6,
-    "tp": 39.5
-   },
-   {
-    "n": "Zach Edey",
-    "gp": 16,
-    "min": 19.8,
-    "pts": 8.6,
-    "reb": 7.0,
-    "ast": 0.9,
-    "stl": 0.3,
-    "blk": 1.1,
-    "fg": 61.4,
-    "tp": 100.0
-   },
-   {
-    "n": "Isaiah Stewart",
-    "gp": 14,
-    "min": 18.2,
-    "pts": 10.6,
-    "reb": 3.3,
-    "ast": 0.9,
-    "stl": 0.1,
-    "blk": 1.0,
-    "fg": 59.4,
-    "tp": 36.4
-   },
-   {
     "n": "Taylor Hendricks",
-    "gp": 15,
-    "min": 16.5,
-    "pts": 7.7,
-    "reb": 3.4,
-    "ast": 0.9,
-    "stl": 0.5,
+    "gp": 19,
+    "min": 17.6,
+    "pts": 8.6,
+    "reb": 3.6,
+    "ast": 0.8,
+    "stl": 0.6,
     "blk": 0.3,
-    "fg": 54.5,
-    "tp": 36.7
+    "fg": 53.3,
+    "tp": 41.7
    },
    {
-    "n": "Kris Murray",
+    "n": "Javon Small",
     "gp": 16,
-    "min": 14.2,
-    "pts": 2.9,
-    "reb": 1.9,
-    "ast": 0.9,
-    "stl": 0.9,
-    "blk": 0.5,
-    "fg": 40.8,
-    "tp": 16.7
+    "min": 19.1,
+    "pts": 8.3,
+    "reb": 2.9,
+    "ast": 4.1,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 40.4,
+    "tp": 36.0
    },
    {
     "n": "Olivier-Maxence Prosper",
-    "gp": 14,
-    "min": 13.0,
-    "pts": 6.4,
-    "reb": 2.5,
+    "gp": 17,
+    "min": 12.2,
+    "pts": 5.2,
+    "reb": 2.4,
     "ast": 0.5,
-    "stl": 0.1,
+    "stl": 0.2,
     "blk": 0.1,
-    "fg": 49.2,
-    "tp": 27.3
+    "fg": 44.9,
+    "tp": 22.2
    }
   ],
   "Miami Heat": [
    {
     "n": "Davion Mitchell",
-    "gp": 18,
-    "min": 35.8,
-    "pts": 16.9,
-    "reb": 2.5,
-    "ast": 8.7,
+    "gp": 21,
+    "min": 35.9,
+    "pts": 16.7,
+    "reb": 2.4,
+    "ast": 8.9,
     "stl": 1.3,
     "blk": 0.6,
-    "fg": 50.5,
-    "tp": 43.0
+    "fg": 52.2,
+    "tp": 45.0
    },
    {
     "n": "Bam Adebayo",
-    "gp": 18,
-    "min": 33.0,
-    "pts": 19.4,
-    "reb": 8.3,
-    "ast": 3.4,
-    "stl": 1.9,
-    "blk": 0.8,
-    "fg": 53.1,
-    "tp": 25.0
+    "gp": 21,
+    "min": 33.5,
+    "pts": 19.0,
+    "reb": 8.6,
+    "ast": 3.8,
+    "stl": 1.8,
+    "blk": 0.7,
+    "fg": 51.7,
+    "tp": 26.9
    },
    {
     "n": "Giannis Antetokounmpo",
-    "gp": 17,
+    "gp": 20,
     "min": 32.4,
-    "pts": 28.1,
-    "reb": 13.3,
-    "ast": 5.2,
+    "pts": 28.5,
+    "reb": 12.9,
+    "ast": 5.1,
     "stl": 0.9,
     "blk": 1.2,
-    "fg": 59.8,
-    "tp": 21.1
-   },
-   {
-    "n": "Pelle Larsson",
-    "gp": 15,
-    "min": 28.5,
-    "pts": 11.3,
-    "reb": 3.2,
-    "ast": 3.3,
-    "stl": 1.3,
-    "blk": 0.1,
-    "fg": 49.1,
-    "tp": 43.8
+    "fg": 60.4,
+    "tp": 26.8
    },
    {
     "n": "Andrew Wiggins",
-    "gp": 18,
-    "min": 25.9,
-    "pts": 9.0,
+    "gp": 21,
+    "min": 25.2,
+    "pts": 8.8,
     "reb": 2.8,
-    "ast": 1.6,
+    "ast": 1.5,
     "stl": 0.6,
     "blk": 0.8,
-    "fg": 43.7,
-    "tp": 31.9
+    "fg": 42.5,
+    "tp": 31.6
+   },
+   {
+    "n": "Pelle Larsson",
+    "gp": 18,
+    "min": 28.0,
+    "pts": 10.8,
+    "reb": 3.0,
+    "ast": 3.3,
+    "stl": 1.1,
+    "blk": 0.1,
+    "fg": 48.8,
+    "tp": 42.1
    },
    {
     "n": "Klay Thompson",
-    "gp": 17,
-    "min": 24.4,
-    "pts": 13.9,
-    "reb": 1.6,
-    "ast": 2.4,
+    "gp": 20,
+    "min": 25.0,
+    "pts": 14.9,
+    "reb": 1.9,
+    "ast": 2.2,
     "stl": 0.4,
-    "blk": 0.8,
-    "fg": 42.0,
-    "tp": 41.2
+    "blk": 0.7,
+    "fg": 41.9,
+    "tp": 40.6
    },
    {
     "n": "Bobby Portis",
-    "gp": 18,
-    "min": 19.4,
-    "pts": 7.6,
-    "reb": 5.3,
-    "ast": 1.4,
-    "stl": 0.6,
-    "blk": 0.4,
-    "fg": 38.8,
-    "tp": 30.1
+    "gp": 21,
+    "min": 19.0,
+    "pts": 7.3,
+    "reb": 5.6,
+    "ast": 1.3,
+    "stl": 0.8,
+    "blk": 0.3,
+    "fg": 37.9,
+    "tp": 31.0
    },
    {
     "n": "Ryan Conwell",
-    "gp": 16,
-    "min": 18.7,
-    "pts": 7.4,
-    "reb": 1.8,
-    "ast": 1.3,
+    "gp": 19,
+    "min": 19.3,
+    "pts": 7.5,
+    "reb": 2.0,
+    "ast": 1.5,
     "stl": 0.8,
-    "blk": 0.1,
-    "fg": 37.8,
-    "tp": 34.3
+    "blk": 0.2,
+    "fg": 37.4,
+    "tp": 34.9
    },
    {
     "n": "Tim Hardaway Jr.",
-    "gp": 12,
-    "min": 14.7,
-    "pts": 4.4,
-    "reb": 1.3,
-    "ast": 0.8,
-    "stl": 0.3,
+    "gp": 13,
+    "min": 13.8,
+    "pts": 4.1,
+    "reb": 1.2,
+    "ast": 0.7,
+    "stl": 0.2,
     "blk": 0.3,
-    "fg": 25.8,
-    "tp": 23.3
-   },
-   {
-    "n": "Nikola Jović",
-    "gp": 10,
-    "min": 12.9,
-    "pts": 3.8,
-    "reb": 2.8,
-    "ast": 1.6,
-    "stl": 0.4,
-    "blk": 0.6,
-    "fg": 32.4,
-    "tp": 25.0
+    "fg": 25.0,
+    "tp": 22.2
    },
    {
     "n": "Myron Gardner",
-    "gp": 12,
-    "min": 9.8,
-    "pts": 3.0,
-    "reb": 2.1,
-    "ast": 0.8,
-    "stl": 0.0,
+    "gp": 15,
+    "min": 10.1,
+    "pts": 3.4,
+    "reb": 1.9,
+    "ast": 0.7,
+    "stl": 0.1,
     "blk": 0.3,
-    "fg": 45.8,
-    "tp": 33.3
+    "fg": 50.0,
+    "tp": 36.0
+   },
+   {
+    "n": "Nikola Jović",
+    "gp": 12,
+    "min": 12.3,
+    "pts": 3.3,
+    "reb": 2.6,
+    "ast": 1.6,
+    "stl": 0.4,
+    "blk": 0.6,
+    "fg": 30.6,
+    "tp": 23.8
    },
    {
     "n": "Simone Fontecchio",
@@ -8548,39 +8477,63 @@
   "Milwaukee Bucks": [
    {
     "n": "Tyler Herro",
-    "gp": 19,
-    "min": 31.5,
-    "pts": 22.2,
+    "gp": 21,
+    "min": 31.7,
+    "pts": 21.9,
     "reb": 4.3,
-    "ast": 4.5,
+    "ast": 4.7,
     "stl": 1.0,
     "blk": 0.2,
-    "fg": 46.3,
-    "tp": 39.6
+    "fg": 46.2,
+    "tp": 39.5
    },
    {
     "n": "Kyle Kuzma",
-    "gp": 19,
+    "gp": 21,
     "min": 28.0,
-    "pts": 12.5,
-    "reb": 5.0,
+    "pts": 13.3,
+    "reb": 5.3,
     "ast": 2.4,
     "stl": 0.8,
-    "blk": 0.3,
-    "fg": 44.0,
-    "tp": 33.7
+    "blk": 0.4,
+    "fg": 45.5,
+    "tp": 34.2
    },
    {
     "n": "Jaime Jaquez Jr.",
-    "gp": 20,
-    "min": 27.8,
-    "pts": 14.5,
-    "reb": 5.1,
+    "gp": 21,
+    "min": 27.4,
+    "pts": 14.0,
+    "reb": 5.0,
     "ast": 2.9,
     "stl": 0.7,
     "blk": 0.1,
-    "fg": 46.7,
-    "tp": 39.1
+    "fg": 45.8,
+    "tp": 36.6
+   },
+   {
+    "n": "Brayden Burries",
+    "gp": 23,
+    "min": 23.3,
+    "pts": 11.7,
+    "reb": 5.8,
+    "ast": 2.5,
+    "stl": 0.9,
+    "blk": 0.2,
+    "fg": 46.1,
+    "tp": 30.9
+   },
+   {
+    "n": "Ryan Rollins",
+    "gp": 21,
+    "min": 25.4,
+    "pts": 11.5,
+    "reb": 4.4,
+    "ast": 4.3,
+    "stl": 1.1,
+    "blk": 0.3,
+    "fg": 39.3,
+    "tp": 35.5
    },
    {
     "n": "Myles Turner",
@@ -8595,52 +8548,40 @@
     "tp": 32.1
    },
    {
-    "n": "Ryan Rollins",
-    "gp": 19,
-    "min": 24.6,
-    "pts": 10.9,
-    "reb": 4.5,
-    "ast": 4.0,
-    "stl": 1.2,
-    "blk": 0.3,
-    "fg": 39.3,
-    "tp": 33.7
-   },
-   {
-    "n": "Brayden Burries",
-    "gp": 21,
-    "min": 23.9,
-    "pts": 12.0,
-    "reb": 5.7,
-    "ast": 2.6,
-    "stl": 0.9,
-    "blk": 0.2,
-    "fg": 44.8,
-    "tp": 30.0
-   },
-   {
     "n": "Kel'el Ware",
-    "gp": 21,
-    "min": 19.8,
-    "pts": 9.9,
-    "reb": 7.0,
-    "ast": 1.0,
-    "stl": 0.6,
-    "blk": 1.2,
-    "fg": 47.6,
-    "tp": 30.4
+    "gp": 23,
+    "min": 20.6,
+    "pts": 10.7,
+    "reb": 7.5,
+    "ast": 1.2,
+    "stl": 0.7,
+    "blk": 1.3,
+    "fg": 49.5,
+    "tp": 31.7
    },
    {
     "n": "Nate Ament",
-    "gp": 19,
-    "min": 18.7,
-    "pts": 6.9,
-    "reb": 3.3,
+    "gp": 21,
+    "min": 18.2,
+    "pts": 6.3,
+    "reb": 3.1,
     "ast": 0.6,
     "stl": 0.4,
-    "blk": 0.3,
-    "fg": 41.4,
-    "tp": 32.1
+    "blk": 0.2,
+    "fg": 39.7,
+    "tp": 29.3
+   },
+   {
+    "n": "A.J. Green",
+    "gp": 22,
+    "min": 15.2,
+    "pts": 6.0,
+    "reb": 1.4,
+    "ast": 1.2,
+    "stl": 0.1,
+    "blk": 0.1,
+    "fg": 44.0,
+    "tp": 43.3
    },
    {
     "n": "Kasparas Jakučionis",
@@ -8655,28 +8596,16 @@
     "tp": 28.3
    },
    {
-    "n": "A.J. Green",
-    "gp": 20,
-    "min": 14.6,
-    "pts": 5.2,
-    "reb": 1.2,
-    "ast": 1.1,
-    "stl": 0.1,
-    "blk": 0.1,
-    "fg": 41.0,
-    "tp": 40.0
-   },
-   {
     "n": "Ousmane Dieng",
-    "gp": 11,
-    "min": 13.6,
-    "pts": 4.7,
-    "reb": 1.9,
-    "ast": 1.7,
+    "gp": 13,
+    "min": 15.7,
+    "pts": 5.8,
+    "reb": 2.4,
+    "ast": 2.3,
     "stl": 0.3,
     "blk": 0.2,
-    "fg": 46.3,
-    "tp": 40.0
+    "fg": 49.1,
+    "tp": 41.2
    },
    {
     "n": "Gary Trent Jr.",
@@ -8694,62 +8623,50 @@
   "Minnesota Timberwolves": [
    {
     "n": "Jaden McDaniels",
-    "gp": 20,
-    "min": 33.9,
-    "pts": 18.9,
-    "reb": 6.5,
+    "gp": 23,
+    "min": 33.6,
+    "pts": 17.9,
+    "reb": 6.6,
     "ast": 3.7,
     "stl": 1.3,
-    "blk": 1.0,
-    "fg": 55.9,
-    "tp": 40.0
-   },
-   {
-    "n": "Anthony Edwards",
-    "gp": 4,
-    "min": 33.8,
-    "pts": 33.3,
-    "reb": 4.8,
-    "ast": 3.5,
-    "stl": 2.0,
-    "blk": 0.8,
-    "fg": 48.1,
-    "tp": 40.0
+    "blk": 0.9,
+    "fg": 53.5,
+    "tp": 38.0
    },
    {
     "n": "Ayo Dosunmu",
-    "gp": 20,
-    "min": 32.1,
-    "pts": 18.5,
-    "reb": 4.3,
-    "ast": 3.8,
+    "gp": 23,
+    "min": 32.3,
+    "pts": 18.3,
+    "reb": 4.2,
+    "ast": 3.6,
     "stl": 1.4,
-    "blk": 0.4,
-    "fg": 52.2,
-    "tp": 47.0
+    "blk": 0.3,
+    "fg": 51.1,
+    "tp": 43.6
    },
    {
     "n": "Jonathan Kuminga",
-    "gp": 19,
-    "min": 31.4,
-    "pts": 13.3,
-    "reb": 5.4,
-    "ast": 2.6,
-    "stl": 0.9,
+    "gp": 22,
+    "min": 31.7,
+    "pts": 13.8,
+    "reb": 5.6,
+    "ast": 2.8,
+    "stl": 1.0,
     "blk": 0.7,
-    "fg": 45.7,
-    "tp": 37.3
+    "fg": 44.7,
+    "tp": 38.2
    },
    {
     "n": "Rudy Gobert",
-    "gp": 19,
-    "min": 29.7,
-    "pts": 7.9,
-    "reb": 10.1,
-    "ast": 1.8,
-    "stl": 0.7,
-    "blk": 0.9,
-    "fg": 50.9,
+    "gp": 21,
+    "min": 29.5,
+    "pts": 8.5,
+    "reb": 10.2,
+    "ast": 1.9,
+    "stl": 0.6,
+    "blk": 1.0,
+    "fg": 50.8,
     "tp": 0.0
    },
    {
@@ -8766,51 +8683,51 @@
    },
    {
     "n": "Terrence Shannon Jr.",
-    "gp": 17,
-    "min": 23.3,
-    "pts": 12.9,
-    "reb": 3.4,
-    "ast": 3.1,
-    "stl": 0.4,
+    "gp": 20,
+    "min": 24.3,
+    "pts": 13.5,
+    "reb": 3.3,
+    "ast": 3.0,
+    "stl": 0.5,
     "blk": 0.1,
-    "fg": 47.1,
-    "tp": 36.7
+    "fg": 48.9,
+    "tp": 41.4
    },
    {
     "n": "Trey Lyles",
-    "gp": 20,
-    "min": 19.3,
-    "pts": 6.4,
-    "reb": 4.1,
-    "ast": 1.2,
-    "stl": 0.5,
+    "gp": 23,
+    "min": 19.6,
+    "pts": 6.7,
+    "reb": 4.3,
+    "ast": 1.3,
+    "stl": 0.4,
     "blk": 0.3,
-    "fg": 47.7,
-    "tp": 35.5
+    "fg": 45.9,
+    "tp": 36.0
    },
    {
     "n": "Joan Beringer",
-    "gp": 20,
-    "min": 16.7,
-    "pts": 4.6,
-    "reb": 6.0,
-    "ast": 0.4,
-    "stl": 0.5,
-    "blk": 1.4,
-    "fg": 58.9,
+    "gp": 23,
+    "min": 18.0,
+    "pts": 5.4,
+    "reb": 6.3,
+    "ast": 0.6,
+    "stl": 0.6,
+    "blk": 1.5,
+    "fg": 62.5,
     "tp": 0.0
    },
    {
     "n": "Bones Hyland",
-    "gp": 20,
-    "min": 15.0,
-    "pts": 10.0,
-    "reb": 1.5,
-    "ast": 3.0,
+    "gp": 23,
+    "min": 16.1,
+    "pts": 11.4,
+    "reb": 1.7,
+    "ast": 3.3,
     "stl": 0.8,
-    "blk": 0.4,
-    "fg": 45.7,
-    "tp": 40.0
+    "blk": 0.3,
+    "fg": 46.6,
+    "tp": 43.3
    },
    {
     "n": "Jaylen Clark",
@@ -8825,42 +8742,126 @@
     "tp": 36.0
    },
    {
-    "n": "Cody Williams",
-    "gp": 10,
-    "min": 4.8,
-    "pts": 0.0,
-    "reb": 0.4,
-    "ast": 0.0,
-    "stl": 0.2,
+    "n": "Anthony Edwards",
+    "gp": 4,
+    "min": 33.8,
+    "pts": 33.3,
+    "reb": 4.8,
+    "ast": 3.5,
+    "stl": 2.0,
+    "blk": 0.8,
+    "fg": 48.1,
+    "tp": 40.0
+   },
+   {
+    "n": "Zyon Pullin",
+    "gp": 8,
+    "min": 8.1,
+    "pts": 3.5,
+    "reb": 1.4,
+    "ast": 1.1,
+    "stl": 0.0,
     "blk": 0.0,
-    "fg": 0.0,
-    "tp": 0.0
+    "fg": 55.6,
+    "tp": 25.0
    }
   ],
   "New Orleans Pelicans": [
    {
-    "n": "Trey Murphy III",
-    "gp": 12,
-    "min": 32.8,
-    "pts": 15.9,
-    "reb": 4.8,
-    "ast": 2.9,
-    "stl": 1.6,
+    "n": "Jeremiah Fears",
+    "gp": 23,
+    "min": 31.4,
+    "pts": 16.1,
+    "reb": 4.7,
+    "ast": 5.7,
+    "stl": 1.4,
+    "blk": 0.4,
+    "fg": 41.2,
+    "tp": 25.0
+   },
+   {
+    "n": "Saddiq Bey",
+    "gp": 23,
+    "min": 30.3,
+    "pts": 15.4,
+    "reb": 4.6,
+    "ast": 2.6,
+    "stl": 0.8,
     "blk": 0.3,
-    "fg": 46.1,
-    "tp": 35.5
+    "fg": 40.5,
+    "tp": 33.1
    },
    {
     "n": "Zion Williamson",
-    "gp": 18,
-    "min": 32.7,
-    "pts": 22.1,
-    "reb": 5.4,
-    "ast": 2.8,
+    "gp": 20,
+    "min": 33.1,
+    "pts": 22.5,
+    "reb": 5.8,
+    "ast": 3.0,
     "stl": 1.7,
-    "blk": 0.6,
-    "fg": 59.2,
-    "tp": 40.0
+    "blk": 0.8,
+    "fg": 60.5,
+    "tp": 44.4
+   },
+   {
+    "n": "Herbert Jones",
+    "gp": 21,
+    "min": 25.5,
+    "pts": 6.4,
+    "reb": 3.0,
+    "ast": 1.8,
+    "stl": 1.2,
+    "blk": 0.3,
+    "fg": 34.5,
+    "tp": 30.9
+   },
+   {
+    "n": "Derik Queen",
+    "gp": 23,
+    "min": 22.0,
+    "pts": 12.2,
+    "reb": 7.3,
+    "ast": 2.0,
+    "stl": 0.9,
+    "blk": 1.0,
+    "fg": 50.0,
+    "tp": 40.6
+   },
+   {
+    "n": "Trey Murphy III",
+    "gp": 14,
+    "min": 33.0,
+    "pts": 17.3,
+    "reb": 4.9,
+    "ast": 2.9,
+    "stl": 1.5,
+    "blk": 0.2,
+    "fg": 46.0,
+    "tp": 36.2
+   },
+   {
+    "n": "Jordan Poole",
+    "gp": 17,
+    "min": 22.3,
+    "pts": 12.9,
+    "reb": 1.7,
+    "ast": 2.8,
+    "stl": 0.7,
+    "blk": 0.2,
+    "fg": 41.5,
+    "tp": 40.5
+   },
+   {
+    "n": "Karlo Matković",
+    "gp": 20,
+    "min": 16.0,
+    "pts": 5.6,
+    "reb": 3.5,
+    "ast": 0.8,
+    "stl": 0.5,
+    "blk": 0.5,
+    "fg": 48.3,
+    "tp": 35.2
    },
    {
     "n": "Dejounte Murray",
@@ -8875,198 +8876,126 @@
     "tp": 29.6
    },
    {
-    "n": "Jeremiah Fears",
-    "gp": 20,
-    "min": 30.7,
-    "pts": 15.9,
-    "reb": 4.9,
-    "ast": 5.6,
-    "stl": 1.3,
-    "blk": 0.4,
-    "fg": 42.8,
-    "tp": 27.4
-   },
-   {
-    "n": "Saddiq Bey",
-    "gp": 20,
-    "min": 30.4,
-    "pts": 15.8,
-    "reb": 4.6,
-    "ast": 2.6,
-    "stl": 0.8,
-    "blk": 0.3,
-    "fg": 42.2,
-    "tp": 34.1
-   },
-   {
-    "n": "Herbert Jones",
-    "gp": 20,
-    "min": 25.2,
-    "pts": 6.7,
-    "reb": 2.9,
-    "ast": 1.8,
-    "stl": 1.2,
-    "blk": 0.4,
-    "fg": 35.5,
-    "tp": 31.8
-   },
-   {
     "n": "Yves Missi",
-    "gp": 9,
-    "min": 23.6,
-    "pts": 5.7,
-    "reb": 9.3,
-    "ast": 1.6,
-    "stl": 0.8,
-    "blk": 1.4,
-    "fg": 48.8,
+    "gp": 11,
+    "min": 21.9,
+    "pts": 5.0,
+    "reb": 8.9,
+    "ast": 1.4,
+    "stl": 0.6,
+    "blk": 1.3,
+    "fg": 39.7,
     "tp": 0.0
    },
    {
-    "n": "Jordan Poole",
-    "gp": 14,
-    "min": 22.6,
-    "pts": 12.9,
-    "reb": 1.9,
-    "ast": 3.1,
-    "stl": 0.7,
-    "blk": 0.3,
-    "fg": 42.6,
-    "tp": 41.3
-   },
-   {
-    "n": "Derik Queen",
-    "gp": 20,
-    "min": 21.9,
-    "pts": 12.0,
-    "reb": 7.1,
-    "ast": 2.1,
-    "stl": 0.9,
-    "blk": 0.8,
-    "fg": 49.4,
-    "tp": 37.0
-   },
-   {
     "n": "Trendon Watford",
-    "gp": 7,
-    "min": 17.7,
-    "pts": 6.1,
-    "reb": 3.9,
-    "ast": 1.3,
-    "stl": 0.7,
-    "blk": 0.4,
-    "fg": 50.0,
-    "tp": 33.3
-   },
-   {
-    "n": "Karlo Matković",
-    "gp": 18,
-    "min": 16.9,
+    "gp": 10,
+    "min": 18.9,
     "pts": 6.2,
-    "reb": 3.7,
-    "ast": 0.8,
-    "stl": 0.6,
+    "reb": 4.0,
+    "ast": 1.3,
+    "stl": 0.8,
     "blk": 0.5,
-    "fg": 49.4,
-    "tp": 35.8
+    "fg": 50.0,
+    "tp": 30.0
    },
    {
     "n": "Bennedict Mathurin",
-    "gp": 12,
-    "min": 15.3,
-    "pts": 5.5,
-    "reb": 1.8,
-    "ast": 1.2,
+    "gp": 13,
+    "min": 14.5,
+    "pts": 5.1,
+    "reb": 1.6,
+    "ast": 1.1,
     "stl": 0.3,
     "blk": 0.0,
-    "fg": 35.9,
-    "tp": 19.2
+    "fg": 35.4,
+    "tp": 18.5
    }
   ],
   "New York Knicks": [
    {
     "n": "Jalen Brunson",
-    "gp": 19,
+    "gp": 22,
     "min": 34.8,
-    "pts": 26.2,
+    "pts": 25.3,
     "reb": 3.1,
     "ast": 6.0,
     "stl": 0.8,
     "blk": 0.3,
-    "fg": 42.7,
-    "tp": 38.5
-   },
-   {
-    "n": "OG Anunoby",
-    "gp": 15,
-    "min": 33.9,
-    "pts": 16.3,
-    "reb": 5.4,
-    "ast": 2.0,
-    "stl": 1.1,
-    "blk": 0.9,
-    "fg": 40.1,
-    "tp": 32.3
+    "fg": 42.5,
+    "tp": 37.2
    },
    {
     "n": "Karl-Anthony Towns",
-    "gp": 18,
+    "gp": 20,
     "min": 32.7,
-    "pts": 21.1,
-    "reb": 13.4,
-    "ast": 4.2,
+    "pts": 21.5,
+    "reb": 13.3,
+    "ast": 4.3,
     "stl": 0.9,
-    "blk": 0.8,
-    "fg": 54.4,
-    "tp": 40.9
-   },
-   {
-    "n": "Josh Hart",
-    "gp": 16,
-    "min": 31.2,
-    "pts": 7.1,
-    "reb": 6.9,
-    "ast": 4.7,
-    "stl": 1.5,
-    "blk": 0.3,
-    "fg": 34.4,
-    "tp": 26.4
-   },
-   {
-    "n": "Landry Shamet",
-    "gp": 19,
-    "min": 27.7,
-    "pts": 11.4,
-    "reb": 1.9,
-    "ast": 1.9,
-    "stl": 0.5,
-    "blk": 0.2,
-    "fg": 50.0,
-    "tp": 45.5
+    "blk": 0.9,
+    "fg": 54.0,
+    "tp": 38.8
    },
    {
     "n": "Mikal Bridges",
-    "gp": 19,
-    "min": 27.4,
-    "pts": 8.8,
-    "reb": 3.8,
-    "ast": 2.2,
-    "stl": 0.9,
-    "blk": 0.5,
+    "gp": 22,
+    "min": 28.2,
+    "pts": 9.6,
+    "reb": 3.7,
+    "ast": 2.5,
+    "stl": 1.0,
+    "blk": 0.6,
     "fg": 43.8,
-    "tp": 32.4
+    "tp": 30.8
+   },
+   {
+    "n": "OG Anunoby",
+    "gp": 18,
+    "min": 34.1,
+    "pts": 16.2,
+    "reb": 5.5,
+    "ast": 2.2,
+    "stl": 1.4,
+    "blk": 1.0,
+    "fg": 40.1,
+    "tp": 31.8
+   },
+   {
+    "n": "Landry Shamet",
+    "gp": 22,
+    "min": 27.7,
+    "pts": 11.1,
+    "reb": 2.0,
+    "ast": 2.0,
+    "stl": 0.5,
+    "blk": 0.1,
+    "fg": 49.7,
+    "tp": 46.0
+   },
+   {
+    "n": "Josh Hart",
+    "gp": 17,
+    "min": 31.4,
+    "pts": 7.6,
+    "reb": 6.8,
+    "ast": 4.6,
+    "stl": 1.5,
+    "blk": 0.3,
+    "fg": 36.0,
+    "tp": 30.4
    },
    {
     "n": "Miles McBride",
-    "gp": 16,
-    "min": 17.2,
-    "pts": 6.8,
-    "reb": 1.2,
+    "gp": 19,
+    "min": 17.3,
+    "pts": 6.9,
+    "reb": 1.5,
     "ast": 1.0,
     "stl": 0.6,
     "blk": 0.3,
-    "fg": 43.0,
-    "tp": 42.0
+    "fg": 42.1,
+    "tp": 40.7
    },
    {
     "n": "Andre Drummond",
@@ -9082,185 +9011,173 @@
    },
    {
     "n": "Tyler Kolek",
-    "gp": 17,
-    "min": 12.6,
-    "pts": 3.7,
-    "reb": 1.9,
-    "ast": 3.7,
+    "gp": 19,
+    "min": 12.3,
+    "pts": 3.5,
+    "reb": 1.8,
+    "ast": 3.6,
     "stl": 0.4,
     "blk": 0.1,
-    "fg": 37.7,
+    "fg": 39.1,
     "tp": 24.2
    },
    {
     "n": "Jose Alvarado",
-    "gp": 12,
+    "gp": 15,
     "min": 12.1,
-    "pts": 5.1,
-    "reb": 1.2,
+    "pts": 4.7,
+    "reb": 1.3,
     "ast": 2.0,
     "stl": 0.4,
-    "blk": 0.3,
-    "fg": 45.8,
-    "tp": 43.3
-   },
-   {
-    "n": "Jordan Clarkson",
-    "gp": 12,
-    "min": 9.8,
-    "pts": 4.9,
-    "reb": 1.6,
-    "ast": 0.4,
-    "stl": 0.2,
     "blk": 0.2,
-    "fg": 50.0,
-    "tp": 50.0
+    "fg": 46.4,
+    "tp": 42.9
    },
    {
     "n": "Mohamed Diawara",
-    "gp": 9,
-    "min": 9.6,
-    "pts": 2.2,
+    "gp": 12,
+    "min": 10.6,
+    "pts": 3.3,
     "reb": 1.9,
     "ast": 1.3,
-    "stl": 0.0,
+    "stl": 0.1,
+    "blk": 0.3,
+    "fg": 41.2,
+    "tp": 32.0
+   },
+   {
+    "n": "Jordan Clarkson",
+    "gp": 13,
+    "min": 9.6,
+    "pts": 4.9,
+    "reb": 1.5,
+    "ast": 0.4,
+    "stl": 0.2,
     "blk": 0.2,
-    "fg": 29.2,
-    "tp": 17.6
+    "fg": 49.1,
+    "tp": 42.9
    }
   ],
   "Oklahoma City Thunder": [
    {
     "n": "Shai Gilgeous-Alexander",
-    "gp": 19,
-    "min": 33.9,
+    "gp": 21,
+    "min": 34.1,
     "pts": 32.0,
-    "reb": 3.8,
-    "ast": 4.8,
-    "stl": 0.7,
+    "reb": 4.1,
+    "ast": 5.0,
+    "stl": 0.9,
     "blk": 0.9,
-    "fg": 48.0,
-    "tp": 37.3
-   },
-   {
-    "n": "Ajay Mitchell",
-    "gp": 18,
-    "min": 28.5,
-    "pts": 17.6,
-    "reb": 3.6,
-    "ast": 3.7,
-    "stl": 1.1,
-    "blk": 0.3,
-    "fg": 48.8,
-    "tp": 32.8
+    "fg": 47.4,
+    "tp": 37.0
    },
    {
     "n": "Jared McCain",
-    "gp": 20,
-    "min": 28.0,
-    "pts": 13.7,
-    "reb": 3.4,
-    "ast": 1.6,
+    "gp": 22,
+    "min": 27.9,
+    "pts": 13.9,
+    "reb": 3.2,
+    "ast": 1.5,
     "stl": 0.8,
     "blk": 0.3,
-    "fg": 39.7,
-    "tp": 30.5
+    "fg": 41.1,
+    "tp": 30.7
+   },
+   {
+    "n": "Ajay Mitchell",
+    "gp": 20,
+    "min": 29.0,
+    "pts": 17.3,
+    "reb": 3.7,
+    "ast": 3.9,
+    "stl": 1.0,
+    "blk": 0.4,
+    "fg": 48.8,
+    "tp": 31.8
    },
    {
     "n": "Isaiah Hartenstein",
-    "gp": 20,
-    "min": 26.0,
-    "pts": 8.1,
-    "reb": 10.9,
-    "ast": 4.0,
+    "gp": 22,
+    "min": 26.3,
+    "pts": 7.7,
+    "reb": 11.0,
+    "ast": 3.8,
     "stl": 1.0,
     "blk": 0.4,
-    "fg": 51.9,
+    "fg": 51.8,
     "tp": 0.0
    },
    {
-    "n": "Aday Mara",
-    "gp": 16,
-    "min": 22.4,
-    "pts": 10.0,
-    "reb": 7.1,
-    "ast": 1.9,
-    "stl": 0.1,
-    "blk": 1.7,
-    "fg": 64.9,
-    "tp": 100.0
-   },
-   {
     "n": "Kenrich Williams",
-    "gp": 20,
+    "gp": 22,
     "min": 21.6,
     "pts": 8.5,
     "reb": 4.0,
-    "ast": 1.6,
+    "ast": 1.5,
     "stl": 0.8,
-    "blk": 0.3,
-    "fg": 47.7,
-    "tp": 43.7
-   },
-   {
-    "n": "Alex Caruso",
-    "gp": 14,
-    "min": 20.1,
-    "pts": 8.1,
-    "reb": 3.5,
-    "ast": 2.9,
-    "stl": 1.3,
-    "blk": 0.7,
-    "fg": 45.6,
-    "tp": 45.1
+    "blk": 0.4,
+    "fg": 47.0,
+    "tp": 43.2
    },
    {
     "n": "Bennett Stirtz",
-    "gp": 20,
-    "min": 19.4,
-    "pts": 8.1,
+    "gp": 22,
+    "min": 19.7,
+    "pts": 8.0,
     "reb": 1.6,
     "ast": 1.5,
     "stl": 0.8,
     "blk": 0.2,
-    "fg": 47.1,
-    "tp": 45.0
+    "fg": 45.2,
+    "tp": 42.9
+   },
+   {
+    "n": "Aday Mara",
+    "gp": 17,
+    "min": 22.2,
+    "pts": 10.1,
+    "reb": 7.1,
+    "ast": 1.9,
+    "stl": 0.1,
+    "blk": 1.7,
+    "fg": 64.4,
+    "tp": 100.0
+   },
+   {
+    "n": "Alex Caruso",
+    "gp": 16,
+    "min": 20.9,
+    "pts": 9.3,
+    "reb": 3.5,
+    "ast": 2.8,
+    "stl": 1.3,
+    "blk": 0.7,
+    "fg": 50.0,
+    "tp": 47.5
    },
    {
     "n": "Micah Peavy",
-    "gp": 14,
-    "min": 18.7,
-    "pts": 4.1,
-    "reb": 4.1,
-    "ast": 0.4,
+    "gp": 16,
+    "min": 18.4,
+    "pts": 3.6,
+    "reb": 3.9,
+    "ast": 0.5,
     "stl": 0.6,
     "blk": 0.2,
-    "fg": 33.9,
-    "tp": 32.1
-   },
-   {
-    "n": "Jaylin Williams",
-    "gp": 9,
-    "min": 17.1,
-    "pts": 2.9,
-    "reb": 3.3,
-    "ast": 1.4,
-    "stl": 0.3,
-    "blk": 0.1,
-    "fg": 21.6,
-    "tp": 23.3
+    "fg": 32.3,
+    "tp": 30.0
    },
    {
     "n": "Nique Clifford",
-    "gp": 10,
-    "min": 15.9,
-    "pts": 4.9,
-    "reb": 2.2,
+    "gp": 12,
+    "min": 15.6,
+    "pts": 4.4,
+    "reb": 2.8,
     "ast": 0.4,
     "stl": 0.4,
-    "blk": 0.0,
-    "fg": 44.4,
-    "tp": 28.6
+    "blk": 0.1,
+    "fg": 42.3,
+    "tp": 25.0
    },
    {
     "n": "Josh Dix",
@@ -9273,80 +9190,104 @@
     "blk": 0.1,
     "fg": 31.7,
     "tp": 23.1
+   },
+   {
+    "n": "Jaylin Williams",
+    "gp": 9,
+    "min": 17.1,
+    "pts": 2.9,
+    "reb": 3.3,
+    "ast": 1.4,
+    "stl": 0.3,
+    "blk": 0.1,
+    "fg": 21.6,
+    "tp": 23.3
    }
   ],
   "Orlando Magic": [
    {
     "n": "Franz Wagner",
-    "gp": 18,
-    "min": 36.2,
-    "pts": 24.2,
-    "reb": 6.8,
-    "ast": 8.0,
+    "gp": 20,
+    "min": 36.3,
+    "pts": 24.6,
+    "reb": 7.1,
+    "ast": 7.9,
     "stl": 1.1,
-    "blk": 0.3,
-    "fg": 47.2,
-    "tp": 23.9
+    "blk": 0.4,
+    "fg": 46.6,
+    "tp": 24.7
    },
    {
     "n": "Desmond Bane",
-    "gp": 17,
+    "gp": 19,
     "min": 34.4,
-    "pts": 18.0,
+    "pts": 18.7,
     "reb": 3.7,
-    "ast": 3.1,
+    "ast": 3.0,
     "stl": 1.1,
     "blk": 0.4,
-    "fg": 43.2,
-    "tp": 42.0
-   },
-   {
-    "n": "Anthony Black",
-    "gp": 14,
-    "min": 32.7,
-    "pts": 15.3,
-    "reb": 5.0,
-    "ast": 5.1,
-    "stl": 1.8,
-    "blk": 0.9,
-    "fg": 43.1,
-    "tp": 39.1
+    "fg": 43.3,
+    "tp": 42.5
    },
    {
     "n": "Wendell Carter Jr.",
-    "gp": 18,
-    "min": 32.1,
-    "pts": 12.8,
-    "reb": 8.7,
+    "gp": 20,
+    "min": 32.6,
+    "pts": 12.4,
+    "reb": 8.8,
     "ast": 1.6,
-    "stl": 0.9,
+    "stl": 1.1,
     "blk": 0.8,
-    "fg": 56.2,
-    "tp": 40.4
+    "fg": 56.3,
+    "tp": 37.3
    },
    {
     "n": "Tristan Da Silva",
-    "gp": 16,
-    "min": 29.8,
-    "pts": 14.7,
-    "reb": 3.6,
+    "gp": 18,
+    "min": 29.7,
+    "pts": 14.8,
+    "reb": 3.9,
     "ast": 1.6,
     "stl": 0.4,
     "blk": 0.3,
-    "fg": 48.0,
-    "tp": 41.7
+    "fg": 49.2,
+    "tp": 44.5
+   },
+   {
+    "n": "Anthony Black",
+    "gp": 16,
+    "min": 31.8,
+    "pts": 14.5,
+    "reb": 5.0,
+    "ast": 5.3,
+    "stl": 1.6,
+    "blk": 0.8,
+    "fg": 42.6,
+    "tp": 37.5
    },
    {
     "n": "Jalen Suggs",
-    "gp": 10,
-    "min": 29.0,
-    "pts": 8.9,
-    "reb": 5.2,
+    "gp": 12,
+    "min": 28.8,
+    "pts": 8.7,
+    "reb": 5.3,
     "ast": 4.8,
-    "stl": 1.2,
-    "blk": 0.4,
-    "fg": 34.4,
-    "tp": 30.2
+    "stl": 1.4,
+    "blk": 0.3,
+    "fg": 33.9,
+    "tp": 29.8
+   },
+   {
+    "n": "Goga Bitadze",
+    "gp": 18,
+    "min": 15.2,
+    "pts": 4.6,
+    "reb": 4.6,
+    "ast": 0.8,
+    "stl": 0.3,
+    "blk": 0.9,
+    "fg": 67.3,
+    "tp": 0.0
    },
    {
     "n": "Jase Richardson",
@@ -9361,18 +9302,6 @@
     "tp": 22.2
    },
    {
-    "n": "Jevon Carter",
-    "gp": 14,
-    "min": 15.6,
-    "pts": 5.5,
-    "reb": 1.4,
-    "ast": 1.6,
-    "stl": 0.6,
-    "blk": 0.1,
-    "fg": 39.7,
-    "tp": 39.7
-   },
-   {
     "n": "Jamal Cain",
     "gp": 16,
     "min": 14.7,
@@ -9385,28 +9314,28 @@
     "tp": 27.5
    },
    {
-    "n": "Goga Bitadze",
-    "gp": 16,
-    "min": 14.4,
-    "pts": 4.6,
-    "reb": 4.6,
-    "ast": 0.8,
-    "stl": 0.3,
-    "blk": 0.8,
-    "fg": 65.9,
-    "tp": 0.0
+    "n": "Jevon Carter",
+    "gp": 15,
+    "min": 14.9,
+    "pts": 5.5,
+    "reb": 1.3,
+    "ast": 1.7,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 40.8,
+    "tp": 40.7
    },
    {
     "n": "Nikola Vučević",
-    "gp": 15,
-    "min": 12.3,
+    "gp": 17,
+    "min": 12.9,
     "pts": 4.5,
-    "reb": 3.6,
-    "ast": 1.3,
+    "reb": 3.5,
+    "ast": 1.2,
     "stl": 0.2,
     "blk": 0.3,
-    "fg": 43.9,
-    "tp": 30.0
+    "fg": 42.0,
+    "tp": 27.8
    },
    {
     "n": "Alex Morales",
@@ -9424,27 +9353,63 @@
   "Philadelphia 76ers": [
    {
     "n": "Tyrese Maxey",
-    "gp": 20,
-    "min": 35.2,
-    "pts": 24.9,
-    "reb": 3.1,
-    "ast": 5.8,
-    "stl": 1.0,
-    "blk": 0.5,
-    "fg": 48.2,
-    "tp": 36.1
+    "gp": 23,
+    "min": 35.4,
+    "pts": 24.7,
+    "reb": 3.4,
+    "ast": 5.7,
+    "stl": 1.3,
+    "blk": 0.4,
+    "fg": 46.4,
+    "tp": 33.1
    },
    {
     "n": "VJ Edgecombe",
-    "gp": 20,
-    "min": 34.2,
-    "pts": 13.7,
-    "reb": 6.2,
-    "ast": 4.5,
+    "gp": 23,
+    "min": 34.1,
+    "pts": 14.1,
+    "reb": 6.0,
+    "ast": 4.6,
     "stl": 1.6,
     "blk": 0.4,
-    "fg": 46.5,
-    "tp": 33.7
+    "fg": 45.8,
+    "tp": 34.8
+   },
+   {
+    "n": "LeBron James",
+    "gp": 18,
+    "min": 32.8,
+    "pts": 18.1,
+    "reb": 6.8,
+    "ast": 6.7,
+    "stl": 1.1,
+    "blk": 0.6,
+    "fg": 51.5,
+    "tp": 38.4
+   },
+   {
+    "n": "Kentavious Caldwell-Pope",
+    "gp": 24,
+    "min": 24.0,
+    "pts": 6.2,
+    "reb": 2.6,
+    "ast": 1.5,
+    "stl": 0.8,
+    "blk": 0.3,
+    "fg": 44.8,
+    "tp": 43.6
+   },
+   {
+    "n": "Joel Embiid",
+    "gp": 17,
+    "min": 32.2,
+    "pts": 19.9,
+    "reb": 9.1,
+    "ast": 4.6,
+    "stl": 1.0,
+    "blk": 1.1,
+    "fg": 39.8,
+    "tp": 17.6
    },
    {
     "n": "Jaylen Brown",
@@ -9459,28 +9424,16 @@
     "tp": 37.8
    },
    {
-    "n": "LeBron James",
-    "gp": 16,
-    "min": 32.3,
-    "pts": 17.4,
-    "reb": 6.9,
-    "ast": 6.8,
-    "stl": 1.1,
-    "blk": 0.6,
-    "fg": 49.3,
-    "tp": 33.3
-   },
-   {
-    "n": "Joel Embiid",
-    "gp": 15,
-    "min": 31.8,
-    "pts": 20.0,
-    "reb": 9.1,
-    "ast": 4.1,
-    "stl": 0.9,
-    "blk": 0.9,
-    "fg": 39.7,
-    "tp": 15.6
+    "n": "Anfernee Simons",
+    "gp": 24,
+    "min": 22.0,
+    "pts": 10.0,
+    "reb": 1.5,
+    "ast": 1.2,
+    "stl": 0.5,
+    "blk": 0.1,
+    "fg": 42.3,
+    "tp": 39.4
    },
    {
     "n": "Dean Wade",
@@ -9495,248 +9448,272 @@
     "tp": 35.0
    },
    {
-    "n": "Kentavious Caldwell-Pope",
-    "gp": 21,
-    "min": 23.7,
-    "pts": 6.2,
-    "reb": 2.6,
-    "ast": 1.8,
-    "stl": 0.8,
-    "blk": 0.3,
-    "fg": 48.9,
-    "tp": 45.5
-   },
-   {
-    "n": "Anfernee Simons",
-    "gp": 21,
-    "min": 22.1,
-    "pts": 10.8,
-    "reb": 1.7,
-    "ast": 1.2,
-    "stl": 0.4,
-    "blk": 0.1,
-    "fg": 44.4,
-    "tp": 40.8
-   },
-   {
     "n": "Jabari Walker",
-    "gp": 17,
+    "gp": 20,
     "min": 15.5,
-    "pts": 6.6,
+    "pts": 6.4,
     "reb": 4.6,
-    "ast": 1.0,
+    "ast": 0.9,
     "stl": 0.4,
     "blk": 0.1,
-    "fg": 53.7,
-    "tp": 31.3
-   },
-   {
-    "n": "Dominick Barlow",
-    "gp": 4,
-    "min": 15.3,
-    "pts": 9.8,
-    "reb": 5.5,
-    "ast": 0.5,
-    "stl": 0.8,
-    "blk": 1.3,
-    "fg": 66.7,
-    "tp": 50.0
+    "fg": 49.5,
+    "tp": 26.3
    },
    {
     "n": "Adem Bona",
-    "gp": 13,
-    "min": 14.4,
-    "pts": 2.4,
-    "reb": 4.1,
-    "ast": 0.7,
+    "gp": 16,
+    "min": 14.8,
+    "pts": 2.8,
+    "reb": 4.6,
+    "ast": 0.8,
     "stl": 0.4,
-    "blk": 1.0,
-    "fg": 41.2,
+    "blk": 1.1,
+    "fg": 46.7,
     "tp": 0.0
    },
    {
     "n": "Labaron Philon Jr.",
-    "gp": 15,
-    "min": 7.3,
+    "gp": 17,
+    "min": 7.6,
     "pts": 3.0,
-    "reb": 0.8,
-    "ast": 0.8,
+    "reb": 0.9,
+    "ast": 0.9,
     "stl": 0.1,
-    "blk": 0.0,
-    "fg": 40.9,
-    "tp": 31.6
+    "blk": 0.1,
+    "fg": 41.2,
+    "tp": 30.0
+   },
+   {
+    "n": "Dominick Barlow",
+    "gp": 6,
+    "min": 19.5,
+    "pts": 10.5,
+    "reb": 6.0,
+    "ast": 0.5,
+    "stl": 1.0,
+    "blk": 1.3,
+    "fg": 66.7,
+    "tp": 50.0
    }
   ],
   "Phoenix Suns": [
    {
     "n": "Devin Booker",
-    "gp": 18,
-    "min": 34.8,
-    "pts": 24.9,
-    "reb": 2.8,
-    "ast": 5.4,
+    "gp": 21,
+    "min": 34.9,
+    "pts": 24.5,
+    "reb": 2.9,
+    "ast": 5.2,
     "stl": 1.1,
     "blk": 0.3,
-    "fg": 46.6,
-    "tp": 34.3
-   },
-   {
-    "n": "Dillon Brooks",
-    "gp": 18,
-    "min": 29.2,
-    "pts": 14.8,
-    "reb": 3.8,
-    "ast": 2.7,
-    "stl": 0.6,
-    "blk": 0.1,
-    "fg": 44.9,
-    "tp": 40.5
+    "fg": 46.2,
+    "tp": 34.4
    },
    {
     "n": "Miles Bridges",
-    "gp": 18,
-    "min": 29.1,
-    "pts": 13.9,
-    "reb": 7.2,
-    "ast": 3.2,
+    "gp": 21,
+    "min": 29.2,
+    "pts": 14.1,
+    "reb": 7.0,
+    "ast": 3.1,
     "stl": 1.0,
     "blk": 0.6,
-    "fg": 46.8,
-    "tp": 29.5
+    "fg": 47.9,
+    "tp": 31.4
+   },
+   {
+    "n": "Dillon Brooks",
+    "gp": 21,
+    "min": 29.1,
+    "pts": 15.5,
+    "reb": 3.7,
+    "ast": 2.5,
+    "stl": 0.6,
+    "blk": 0.1,
+    "fg": 47.2,
+    "tp": 42.3
    },
    {
     "n": "Jalen Green",
-    "gp": 18,
+    "gp": 20,
     "min": 27.3,
-    "pts": 12.9,
-    "reb": 3.5,
-    "ast": 2.9,
+    "pts": 13.1,
+    "reb": 3.6,
+    "ast": 3.0,
     "stl": 0.9,
     "blk": 0.4,
-    "fg": 42.5,
-    "tp": 30.6
+    "fg": 41.8,
+    "tp": 30.0
    },
    {
     "n": "Collin Gillespie",
-    "gp": 18,
-    "min": 24.9,
+    "gp": 21,
+    "min": 25.0,
     "pts": 10.2,
-    "reb": 3.0,
-    "ast": 3.7,
-    "stl": 1.6,
+    "reb": 3.3,
+    "ast": 3.6,
+    "stl": 1.4,
     "blk": 0.1,
-    "fg": 42.3,
-    "tp": 35.8
+    "fg": 41.6,
+    "tp": 34.6
    },
    {
     "n": "Oso Ighodaro",
-    "gp": 16,
+    "gp": 19,
     "min": 23.8,
-    "pts": 6.3,
+    "pts": 6.4,
     "reb": 5.1,
     "ast": 3.3,
     "stl": 0.6,
-    "blk": 0.8,
-    "fg": 60.6,
+    "blk": 0.7,
+    "fg": 60.0,
     "tp": 0.0
    },
    {
-    "n": "Jordan Goodwin",
-    "gp": 14,
-    "min": 20.5,
-    "pts": 8.6,
-    "reb": 4.5,
-    "ast": 2.7,
-    "stl": 1.2,
-    "blk": 0.1,
-    "fg": 41.6,
-    "tp": 38.2
+    "n": "Khaman Maluach",
+    "gp": 21,
+    "min": 18.7,
+    "pts": 7.8,
+    "reb": 6.0,
+    "ast": 0.8,
+    "stl": 0.3,
+    "blk": 1.0,
+    "fg": 62.1,
+    "tp": 25.0
    },
    {
-    "n": "Khaman Maluach",
-    "gp": 18,
-    "min": 18.5,
-    "pts": 7.8,
-    "reb": 5.6,
-    "ast": 0.9,
-    "stl": 0.4,
-    "blk": 0.8,
-    "fg": 63.6,
-    "tp": 28.6
+    "n": "Jordan Goodwin",
+    "gp": 17,
+    "min": 20.8,
+    "pts": 8.1,
+    "reb": 4.5,
+    "ast": 2.9,
+    "stl": 1.2,
+    "blk": 0.1,
+    "fg": 40.2,
+    "tp": 37.0
    },
    {
     "n": "Luke Kennard",
-    "gp": 17,
-    "min": 16.9,
-    "pts": 8.2,
-    "reb": 1.6,
+    "gp": 20,
+    "min": 17.4,
+    "pts": 7.7,
+    "reb": 1.8,
     "ast": 1.6,
-    "stl": 0.2,
+    "stl": 0.3,
     "blk": 0.0,
-    "fg": 49.5,
-    "tp": 41.3
+    "fg": 49.1,
+    "tp": 40.2
    },
    {
     "n": "Ryan Dunn",
-    "gp": 18,
-    "min": 15.3,
-    "pts": 4.7,
+    "gp": 21,
+    "min": 14.9,
+    "pts": 4.5,
     "reb": 3.9,
     "ast": 1.1,
     "stl": 0.4,
-    "blk": 0.4,
-    "fg": 46.2,
-    "tp": 43.8
-   },
-   {
-    "n": "Rasheer Fleming",
-    "gp": 5,
-    "min": 7.8,
-    "pts": 1.4,
-    "reb": 1.4,
-    "ast": 0.2,
-    "stl": 0.4,
-    "blk": 0.2,
-    "fg": 20.0,
-    "tp": 16.7
+    "blk": 0.5,
+    "fg": 46.6,
+    "tp": 45.7
    },
    {
     "n": "Koa Peat",
-    "gp": 10,
-    "min": 4.2,
-    "pts": 2.7,
+    "gp": 11,
+    "min": 4.1,
+    "pts": 2.5,
     "reb": 0.7,
     "ast": 0.1,
     "stl": 0.0,
     "blk": 0.1,
     "fg": 66.7,
     "tp": 0.0
+   },
+   {
+    "n": "Rasheer Fleming",
+    "gp": 6,
+    "min": 6.8,
+    "pts": 1.2,
+    "reb": 1.3,
+    "ast": 0.2,
+    "stl": 0.5,
+    "blk": 0.2,
+    "fg": 16.7,
+    "tp": 12.5
    }
   ],
   "Portland Trail Blazers": [
    {
-    "n": "Deni Avdija",
-    "gp": 17,
-    "min": 32.9,
-    "pts": 24.9,
-    "reb": 6.6,
-    "ast": 6.2,
-    "stl": 1.1,
-    "blk": 0.4,
-    "fg": 51.3,
-    "tp": 40.6
+    "n": "Toumani Camara",
+    "gp": 23,
+    "min": 31.0,
+    "pts": 12.3,
+    "reb": 4.3,
+    "ast": 1.5,
+    "stl": 1.0,
+    "blk": 0.6,
+    "fg": 43.9,
+    "tp": 37.2
    },
    {
-    "n": "Toumani Camara",
-    "gp": 19,
-    "min": 30.1,
-    "pts": 12.0,
-    "reb": 4.0,
-    "ast": 1.5,
-    "stl": 0.9,
+    "n": "Deni Avdija",
+    "gp": 21,
+    "min": 32.5,
+    "pts": 23.9,
+    "reb": 7.2,
+    "ast": 6.0,
+    "stl": 1.0,
     "blk": 0.5,
-    "fg": 43.6,
+    "fg": 49.8,
+    "tp": 39.3
+   },
+   {
+    "n": "Donovan Clingan",
+    "gp": 23,
+    "min": 27.3,
+    "pts": 11.6,
+    "reb": 11.2,
+    "ast": 2.1,
+    "stl": 0.6,
+    "blk": 2.2,
+    "fg": 56.5,
     "tp": 37.3
+   },
+   {
+    "n": "Jrue Holiday",
+    "gp": 22,
+    "min": 28.0,
+    "pts": 13.8,
+    "reb": 3.8,
+    "ast": 4.5,
+    "stl": 1.2,
+    "blk": 0.2,
+    "fg": 44.3,
+    "tp": 40.3
+   },
+   {
+    "n": "Sidy Cissoko",
+    "gp": 23,
+    "min": 25.5,
+    "pts": 7.8,
+    "reb": 3.8,
+    "ast": 1.8,
+    "stl": 0.7,
+    "blk": 0.4,
+    "fg": 41.1,
+    "tp": 31.3
+   },
+   {
+    "n": "Scoot Henderson",
+    "gp": 23,
+    "min": 25.1,
+    "pts": 11.7,
+    "reb": 2.7,
+    "ast": 2.0,
+    "stl": 0.6,
+    "blk": 0.3,
+    "fg": 38.2,
+    "tp": 27.8
    },
    {
     "n": "Damian Lillard",
@@ -9751,150 +9728,102 @@
     "tp": 34.1
    },
    {
-    "n": "Jrue Holiday",
-    "gp": 19,
-    "min": 27.7,
-    "pts": 13.8,
-    "reb": 3.8,
-    "ast": 4.7,
-    "stl": 1.2,
-    "blk": 0.2,
-    "fg": 46.2,
-    "tp": 43.1
-   },
-   {
-    "n": "Donovan Clingan",
-    "gp": 19,
-    "min": 26.2,
-    "pts": 11.2,
-    "reb": 11.2,
-    "ast": 2.1,
-    "stl": 0.5,
-    "blk": 2.1,
-    "fg": 57.2,
-    "tp": 39.1
-   },
-   {
-    "n": "Ja Morant",
-    "gp": 4,
-    "min": 25.8,
-    "pts": 15.8,
-    "reb": 2.5,
-    "ast": 5.5,
-    "stl": 1.0,
-    "blk": 0.0,
-    "fg": 54.2,
-    "tp": 42.9
-   },
-   {
-    "n": "Sidy Cissoko",
-    "gp": 19,
-    "min": 25.2,
-    "pts": 8.1,
-    "reb": 3.7,
-    "ast": 1.8,
-    "stl": 0.7,
-    "blk": 0.3,
-    "fg": 44.2,
-    "tp": 35.9
-   },
-   {
-    "n": "Scoot Henderson",
-    "gp": 19,
-    "min": 23.6,
-    "pts": 10.4,
-    "reb": 2.5,
-    "ast": 1.8,
-    "stl": 0.5,
-    "blk": 0.2,
-    "fg": 35.2,
-    "tp": 25.6
-   },
-   {
     "n": "Robert Williams",
-    "gp": 16,
+    "gp": 17,
     "min": 16.6,
-    "pts": 6.5,
-    "reb": 6.2,
+    "pts": 6.1,
+    "reb": 6.4,
     "ast": 1.0,
-    "stl": 0.7,
+    "stl": 0.6,
     "blk": 1.1,
-    "fg": 68.8,
+    "fg": 63.8,
     "tp": 0.0
    },
    {
+    "n": "Ja Morant",
+    "gp": 8,
+    "min": 27.4,
+    "pts": 17.4,
+    "reb": 2.6,
+    "ast": 5.0,
+    "stl": 0.8,
+    "blk": 0.3,
+    "fg": 47.4,
+    "tp": 39.5
+   },
+   {
     "n": "Jayson Kent",
-    "gp": 10,
-    "min": 12.3,
-    "pts": 3.7,
-    "reb": 1.5,
-    "ast": 0.4,
-    "stl": 0.6,
+    "gp": 12,
+    "min": 11.4,
+    "pts": 3.3,
+    "reb": 1.4,
+    "ast": 0.3,
+    "stl": 0.5,
     "blk": 0.0,
-    "fg": 35.9,
-    "tp": 34.6
+    "fg": 35.7,
+    "tp": 34.5
    },
    {
     "n": "Branden Carlson",
-    "gp": 13,
-    "min": 8.6,
-    "pts": 2.2,
-    "reb": 2.2,
-    "ast": 0.2,
+    "gp": 16,
+    "min": 8.2,
+    "pts": 2.0,
+    "reb": 2.1,
+    "ast": 0.3,
     "stl": 0.0,
-    "blk": 0.5,
-    "fg": 44.0,
-    "tp": 15.4
+    "blk": 0.4,
+    "fg": 41.9,
+    "tp": 12.5
    },
    {
-    "n": "Yang Hansen",
-    "gp": 11,
-    "min": 8.4,
+    "n": "Micah Potter",
+    "gp": 14,
+    "min": 8.9,
     "pts": 2.9,
-    "reb": 2.3,
-    "ast": 0.8,
-    "stl": 0.3,
-    "blk": 0.1,
-    "fg": 45.5,
-    "tp": 50.0
+    "reb": 2.6,
+    "ast": 0.6,
+    "stl": 0.2,
+    "blk": 0.2,
+    "fg": 37.1,
+    "tp": 28.6
    }
   ],
   "Sacramento Kings": [
    {
     "n": "Darius Acuff Jr.",
-    "gp": 18,
-    "min": 36.6,
-    "pts": 24.4,
-    "reb": 3.4,
-    "ast": 7.3,
+    "gp": 21,
+    "min": 36.7,
+    "pts": 25.0,
+    "reb": 3.5,
+    "ast": 7.0,
     "stl": 0.8,
     "blk": 0.2,
-    "fg": 40.1,
-    "tp": 31.5
-   },
-   {
-    "n": "De'Andre Hunter",
-    "gp": 16,
-    "min": 34.2,
-    "pts": 15.3,
-    "reb": 4.8,
-    "ast": 2.1,
-    "stl": 0.4,
-    "blk": 0.2,
-    "fg": 47.2,
-    "tp": 40.7
+    "fg": 41.0,
+    "tp": 31.8
    },
    {
     "n": "Domantas Sabonis",
-    "gp": 17,
-    "min": 33.5,
-    "pts": 15.2,
-    "reb": 13.3,
-    "ast": 5.5,
+    "gp": 20,
+    "min": 32.5,
+    "pts": 15.0,
+    "reb": 13.2,
+    "ast": 5.3,
     "stl": 0.6,
     "blk": 0.1,
-    "fg": 65.4,
-    "tp": 35.7
+    "fg": 62.2,
+    "tp": 33.3
+   },
+   {
+    "n": "De'Andre Hunter",
+    "gp": 19,
+    "min": 34.1,
+    "pts": 13.9,
+    "reb": 4.4,
+    "ast": 2.1,
+    "stl": 0.6,
+    "blk": 0.2,
+    "fg": 42.7,
+    "tp": 37.1
    },
    {
     "n": "Zach LaVine",
@@ -9910,87 +9839,87 @@
    },
    {
     "n": "Keegan Murray",
-    "gp": 11,
-    "min": 32.1,
-    "pts": 11.7,
+    "gp": 14,
+    "min": 31.1,
+    "pts": 10.8,
     "reb": 4.5,
     "ast": 1.6,
     "stl": 0.9,
     "blk": 0.6,
-    "fg": 42.7,
-    "tp": 25.0
+    "fg": 40.9,
+    "tp": 23.2
    },
    {
     "n": "Precious Achiuwa",
-    "gp": 15,
-    "min": 23.1,
-    "pts": 9.3,
-    "reb": 5.6,
-    "ast": 1.0,
+    "gp": 18,
+    "min": 22.7,
+    "pts": 9.6,
+    "reb": 5.4,
+    "ast": 1.1,
     "stl": 1.1,
-    "blk": 0.9,
-    "fg": 55.0,
-    "tp": 35.7
-   },
-   {
-    "n": "Leaky Black",
-    "gp": 14,
-    "min": 17.6,
-    "pts": 4.1,
-    "reb": 2.9,
-    "ast": 1.5,
-    "stl": 1.3,
-    "blk": 0.4,
-    "fg": 37.7,
-    "tp": 39.5
+    "blk": 0.7,
+    "fg": 52.2,
+    "tp": 33.3
    },
    {
     "n": "Emanuel Sharp",
-    "gp": 18,
-    "min": 16.9,
-    "pts": 4.7,
-    "reb": 1.2,
+    "gp": 21,
+    "min": 17.8,
+    "pts": 5.6,
+    "reb": 1.3,
     "ast": 0.9,
-    "stl": 0.8,
+    "stl": 0.9,
     "blk": 0.2,
-    "fg": 34.5,
-    "tp": 32.3
+    "fg": 39.6,
+    "tp": 36.0
    },
    {
     "n": "Malik Monk",
-    "gp": 17,
-    "min": 16.1,
-    "pts": 7.8,
-    "reb": 1.2,
-    "ast": 3.6,
-    "stl": 0.5,
+    "gp": 18,
+    "min": 16.7,
+    "pts": 8.2,
+    "reb": 1.3,
+    "ast": 3.4,
+    "stl": 0.6,
     "blk": 0.2,
-    "fg": 37.9,
-    "tp": 30.5
+    "fg": 38.3,
+    "tp": 31.8
+   },
+   {
+    "n": "Leaky Black",
+    "gp": 17,
+    "min": 17.5,
+    "pts": 4.1,
+    "reb": 3.0,
+    "ast": 1.5,
+    "stl": 1.4,
+    "blk": 0.5,
+    "fg": 38.5,
+    "tp": 37.5
    },
    {
     "n": "Dylan Cardwell",
-    "gp": 11,
-    "min": 14.1,
-    "pts": 3.6,
+    "gp": 14,
+    "min": 14.8,
+    "pts": 3.7,
     "reb": 5.1,
-    "ast": 1.1,
+    "ast": 0.9,
     "stl": 0.4,
     "blk": 0.9,
-    "fg": 53.3,
+    "fg": 59.5,
     "tp": 0.0
    },
    {
     "n": "Daeqwon Plowden",
-    "gp": 12,
-    "min": 9.9,
-    "pts": 3.2,
-    "reb": 0.8,
-    "ast": 0.3,
+    "gp": 14,
+    "min": 10.9,
+    "pts": 3.0,
+    "reb": 1.0,
+    "ast": 0.4,
     "stl": 0.3,
     "blk": 0.1,
-    "fg": 46.4,
-    "tp": 40.0
+    "fg": 37.8,
+    "tp": 29.6
    },
    {
     "n": "Alex Karaban",
@@ -10007,162 +9936,210 @@
   ],
   "San Antonio Spurs": [
    {
-    "n": "Dylan Harper",
-    "gp": 16,
-    "min": 31.3,
-    "pts": 18.1,
-    "reb": 5.3,
-    "ast": 4.4,
-    "stl": 0.9,
-    "blk": 0.1,
-    "fg": 50.7,
-    "tp": 31.5
-   },
-   {
-    "n": "Devin Vassell",
-    "gp": 18,
-    "min": 30.8,
-    "pts": 11.6,
-    "reb": 4.1,
-    "ast": 2.8,
-    "stl": 1.6,
+    "n": "Stephon Castle",
+    "gp": 23,
+    "min": 31.0,
+    "pts": 17.5,
+    "reb": 5.6,
+    "ast": 6.5,
+    "stl": 1.0,
     "blk": 0.4,
-    "fg": 39.2,
-    "tp": 33.3
+    "fg": 44.2,
+    "tp": 40.3
    },
    {
     "n": "Victor Wembanyama",
-    "gp": 19,
-    "min": 30.7,
-    "pts": 30.4,
-    "reb": 12.7,
+    "gp": 22,
+    "min": 31.2,
+    "pts": 31.4,
+    "reb": 12.2,
     "ast": 3.1,
-    "stl": 1.4,
+    "stl": 1.5,
     "blk": 3.7,
-    "fg": 53.4,
-    "tp": 32.0
+    "fg": 54.1,
+    "tp": 33.1
    },
    {
-    "n": "Stephon Castle",
-    "gp": 20,
-    "min": 30.6,
-    "pts": 17.2,
-    "reb": 5.3,
-    "ast": 6.5,
-    "stl": 1.1,
-    "blk": 0.3,
-    "fg": 43.9,
-    "tp": 38.8
-   },
-   {
-    "n": "De'Aaron Fox",
-    "gp": 17,
-    "min": 29.0,
-    "pts": 12.4,
-    "reb": 4.0,
-    "ast": 5.5,
-    "stl": 1.2,
-    "blk": 0.4,
-    "fg": 47.3,
-    "tp": 25.5
+    "n": "Devin Vassell",
+    "gp": 22,
+    "min": 30.8,
+    "pts": 11.7,
+    "reb": 3.8,
+    "ast": 3.0,
+    "stl": 1.7,
+    "blk": 0.5,
+    "fg": 40.4,
+    "tp": 34.5
    },
    {
     "n": "Julian Champagnie",
-    "gp": 20,
-    "min": 27.4,
-    "pts": 10.9,
-    "reb": 4.3,
-    "ast": 1.6,
+    "gp": 24,
+    "min": 27.5,
+    "pts": 11.0,
+    "reb": 4.5,
+    "ast": 1.7,
     "stl": 0.8,
-    "blk": 0.6,
-    "fg": 44.6,
-    "tp": 40.4
+    "blk": 0.7,
+    "fg": 44.7,
+    "tp": 40.2
+   },
+   {
+    "n": "De'Aaron Fox",
+    "gp": 21,
+    "min": 29.5,
+    "pts": 12.7,
+    "reb": 4.0,
+    "ast": 5.7,
+    "stl": 1.0,
+    "blk": 0.4,
+    "fg": 46.6,
+    "tp": 24.3
+   },
+   {
+    "n": "Dylan Harper",
+    "gp": 19,
+    "min": 31.2,
+    "pts": 19.6,
+    "reb": 5.1,
+    "ast": 4.5,
+    "stl": 0.8,
+    "blk": 0.1,
+    "fg": 53.0,
+    "tp": 31.9
    },
    {
     "n": "Keldon Johnson",
-    "gp": 20,
-    "min": 24.3,
+    "gp": 24,
+    "min": 23.6,
     "pts": 8.4,
-    "reb": 5.7,
-    "ast": 2.4,
-    "stl": 0.8,
+    "reb": 5.3,
+    "ast": 2.3,
+    "stl": 0.7,
     "blk": 0.0,
-    "fg": 43.9,
-    "tp": 20.0
+    "fg": 45.3,
+    "tp": 24.4
    },
    {
     "n": "Luke Kornet",
-    "gp": 20,
-    "min": 15.2,
-    "pts": 4.1,
-    "reb": 4.1,
+    "gp": 24,
+    "min": 15.0,
+    "pts": 3.9,
+    "reb": 3.8,
     "ast": 1.3,
     "stl": 0.1,
-    "blk": 0.6,
-    "fg": 55.6,
+    "blk": 0.5,
+    "fg": 56.5,
     "tp": 0.0
    },
    {
-    "n": "Harrison Barnes",
-    "gp": 18,
-    "min": 14.6,
-    "pts": 5.1,
-    "reb": 1.2,
-    "ast": 0.7,
-    "stl": 0.1,
-    "blk": 0.1,
-    "fg": 39.0,
-    "tp": 35.4
+    "n": "Carter Bryant",
+    "gp": 23,
+    "min": 13.2,
+    "pts": 4.0,
+    "reb": 2.0,
+    "ast": 0.8,
+    "stl": 0.3,
+    "blk": 0.3,
+    "fg": 35.6,
+    "tp": 32.9
    },
    {
-    "n": "Carter Bryant",
-    "gp": 19,
-    "min": 11.5,
-    "pts": 3.4,
-    "reb": 1.5,
-    "ast": 0.6,
-    "stl": 0.2,
-    "blk": 0.3,
-    "fg": 34.3,
-    "tp": 31.4
+    "n": "Harrison Barnes",
+    "gp": 21,
+    "min": 14.0,
+    "pts": 5.0,
+    "reb": 1.2,
+    "ast": 0.8,
+    "stl": 0.0,
+    "blk": 0.1,
+    "fg": 39.8,
+    "tp": 38.5
    },
    {
     "n": "Jordan McLaughlin",
-    "gp": 13,
-    "min": 11.0,
-    "pts": 2.8,
-    "reb": 1.8,
-    "ast": 1.5,
-    "stl": 0.8,
-    "blk": 0.2,
-    "fg": 39.5,
-    "tp": 21.4
+    "gp": 16,
+    "min": 10.6,
+    "pts": 2.6,
+    "reb": 1.6,
+    "ast": 1.4,
+    "stl": 0.9,
+    "blk": 0.1,
+    "fg": 38.1,
+    "tp": 17.6
    },
    {
     "n": "Tarris Reed Jr.",
-    "gp": 11,
-    "min": 6.8,
-    "pts": 2.3,
-    "reb": 3.4,
-    "ast": 0.4,
+    "gp": 13,
+    "min": 6.9,
+    "pts": 1.9,
+    "reb": 3.2,
+    "ast": 0.3,
     "stl": 0.2,
-    "blk": 0.4,
-    "fg": 56.3,
+    "blk": 0.3,
+    "fg": 52.9,
     "tp": 0.0
    }
   ],
   "Toronto Raptors": [
    {
+    "n": "Ja'Kobe Walter",
+    "gp": 21,
+    "min": 31.0,
+    "pts": 11.6,
+    "reb": 3.8,
+    "ast": 2.0,
+    "stl": 1.1,
+    "blk": 0.2,
+    "fg": 39.5,
+    "tp": 33.8
+   },
+   {
+    "n": "Immanuel Quickley",
+    "gp": 18,
+    "min": 32.4,
+    "pts": 17.7,
+    "reb": 3.7,
+    "ast": 7.1,
+    "stl": 0.9,
+    "blk": 0.1,
+    "fg": 42.5,
+    "tp": 35.8
+   },
+   {
     "n": "Scottie Barnes",
-    "gp": 13,
-    "min": 34.5,
-    "pts": 25.5,
-    "reb": 6.5,
-    "ast": 5.0,
+    "gp": 15,
+    "min": 34.9,
+    "pts": 27.5,
+    "reb": 6.6,
+    "ast": 5.2,
     "stl": 1.7,
     "blk": 1.2,
-    "fg": 49.8,
-    "tp": 29.5
+    "fg": 50.6,
+    "tp": 30.9
+   },
+   {
+    "n": "Jamal Shead",
+    "gp": 21,
+    "min": 23.4,
+    "pts": 8.3,
+    "reb": 1.8,
+    "ast": 6.3,
+    "stl": 1.0,
+    "blk": 0.3,
+    "fg": 38.6,
+    "tp": 31.4
+   },
+   {
+    "n": "Jakob Poeltl",
+    "gp": 19,
+    "min": 25.4,
+    "pts": 9.5,
+    "reb": 7.3,
+    "ast": 2.1,
+    "stl": 1.0,
+    "blk": 0.8,
+    "fg": 58.5,
+    "tp": 0.0
    },
    {
     "n": "RJ Barrett",
@@ -10177,210 +10154,138 @@
     "tp": 28.4
    },
    {
-    "n": "Immanuel Quickley",
-    "gp": 16,
-    "min": 32.4,
-    "pts": 17.9,
-    "reb": 3.9,
-    "ast": 6.5,
-    "stl": 0.9,
-    "blk": 0.1,
-    "fg": 41.8,
-    "tp": 34.7
-   },
-   {
-    "n": "Ja'Kobe Walter",
-    "gp": 18,
-    "min": 31.3,
-    "pts": 11.6,
-    "reb": 4.0,
-    "ast": 2.2,
-    "stl": 1.2,
-    "blk": 0.3,
-    "fg": 37.8,
-    "tp": 33.1
-   },
-   {
-    "n": "Jakob Poeltl",
-    "gp": 16,
-    "min": 24.9,
-    "pts": 9.2,
-    "reb": 7.1,
-    "ast": 1.8,
-    "stl": 1.1,
-    "blk": 0.8,
-    "fg": 58.9,
-    "tp": 0.0
-   },
-   {
     "n": "Collin Murray-Boyles",
-    "gp": 16,
-    "min": 23.6,
-    "pts": 9.7,
-    "reb": 5.1,
-    "ast": 1.7,
-    "stl": 1.2,
-    "blk": 1.0,
-    "fg": 45.2,
-    "tp": 27.6
-   },
-   {
-    "n": "Jamal Shead",
     "gp": 18,
-    "min": 23.2,
-    "pts": 7.7,
-    "reb": 1.9,
-    "ast": 6.3,
-    "stl": 0.9,
-    "blk": 0.2,
-    "fg": 38.1,
-    "tp": 29.5
+    "min": 23.9,
+    "pts": 9.9,
+    "reb": 5.1,
+    "ast": 1.6,
+    "stl": 1.4,
+    "blk": 1.1,
+    "fg": 46.0,
+    "tp": 25.8
    },
    {
     "n": "Jamison Battle",
-    "gp": 18,
-    "min": 18.7,
-    "pts": 9.3,
-    "reb": 2.1,
+    "gp": 21,
+    "min": 19.6,
+    "pts": 8.8,
+    "reb": 2.5,
     "ast": 0.3,
     "stl": 0.5,
-    "blk": 0.1,
-    "fg": 48.4,
-    "tp": 42.0
+    "blk": 0.0,
+    "fg": 47.5,
+    "tp": 41.2
    },
    {
     "n": "Allen Graves",
-    "gp": 18,
-    "min": 17.8,
-    "pts": 5.8,
-    "reb": 3.5,
-    "ast": 0.8,
-    "stl": 0.7,
-    "blk": 0.4,
-    "fg": 45.1,
-    "tp": 34.0
+    "gp": 21,
+    "min": 19.5,
+    "pts": 7.1,
+    "reb": 3.9,
+    "ast": 0.9,
+    "stl": 0.9,
+    "blk": 0.3,
+    "fg": 46.9,
+    "tp": 36.7
    },
    {
     "n": "Alijah Martin",
-    "gp": 17,
-    "min": 11.9,
-    "pts": 4.7,
+    "gp": 19,
+    "min": 12.6,
+    "pts": 4.8,
     "reb": 1.8,
-    "ast": 0.7,
+    "ast": 0.8,
     "stl": 0.4,
     "blk": 0.1,
-    "fg": 58.0,
-    "tp": 50.0
+    "fg": 55.7,
+    "tp": 46.7
    },
    {
     "n": "Trayce Jackson-Davis",
-    "gp": 12,
+    "gp": 15,
     "min": 8.7,
     "pts": 3.3,
     "reb": 2.9,
     "ast": 0.5,
-    "stl": 0.8,
-    "blk": 0.4,
-    "fg": 65.4,
+    "stl": 0.7,
+    "blk": 0.5,
+    "fg": 65.6,
     "tp": 0.0
    },
    {
     "n": "Kyle Anderson",
-    "gp": 10,
-    "min": 7.2,
-    "pts": 1.4,
-    "reb": 1.1,
-    "ast": 1.4,
-    "stl": 0.3,
+    "gp": 11,
+    "min": 7.5,
+    "pts": 1.5,
+    "reb": 1.3,
+    "ast": 1.5,
+    "stl": 0.4,
     "blk": 0.4,
-    "fg": 41.2,
+    "fg": 40.0,
     "tp": 0.0
    }
   ],
   "Utah Jazz": [
    {
     "n": "Keyonte George",
-    "gp": 19,
-    "min": 33.3,
-    "pts": 20.6,
-    "reb": 4.0,
-    "ast": 6.6,
-    "stl": 0.8,
+    "gp": 22,
+    "min": 34.1,
+    "pts": 21.0,
+    "reb": 3.9,
+    "ast": 6.3,
+    "stl": 1.0,
     "blk": 0.2,
-    "fg": 43.8,
-    "tp": 33.9
-   },
-   {
-    "n": "Lauri Markkanen",
-    "gp": 8,
-    "min": 30.9,
-    "pts": 18.0,
-    "reb": 6.8,
-    "ast": 2.0,
-    "stl": 0.6,
-    "blk": 0.6,
-    "fg": 38.9,
-    "tp": 39.7
+    "fg": 44.5,
+    "tp": 35.8
    },
    {
     "n": "Darryn Peterson",
-    "gp": 20,
-    "min": 30.4,
-    "pts": 16.2,
-    "reb": 4.5,
-    "ast": 4.0,
+    "gp": 23,
+    "min": 31.2,
+    "pts": 16.7,
+    "reb": 4.3,
+    "ast": 3.8,
     "stl": 1.1,
-    "blk": 0.7,
-    "fg": 40.4,
-    "tp": 30.3
+    "blk": 0.9,
+    "fg": 41.3,
+    "tp": 31.1
    },
    {
     "n": "Ace Bailey",
-    "gp": 20,
-    "min": 30.1,
-    "pts": 13.1,
-    "reb": 6.0,
+    "gp": 23,
+    "min": 30.7,
+    "pts": 13.8,
+    "reb": 6.1,
     "ast": 2.0,
-    "stl": 1.0,
+    "stl": 1.1,
     "blk": 1.0,
-    "fg": 44.7,
-    "tp": 26.3
+    "fg": 45.7,
+    "tp": 28.8
+   },
+   {
+    "n": "Brice Sensabaugh",
+    "gp": 23,
+    "min": 19.7,
+    "pts": 11.0,
+    "reb": 3.4,
+    "ast": 2.0,
+    "stl": 0.6,
+    "blk": 0.3,
+    "fg": 46.6,
+    "tp": 42.3
    },
    {
     "n": "Jaxson Hayes",
-    "gp": 16,
-    "min": 23.6,
-    "pts": 9.4,
-    "reb": 6.3,
-    "ast": 1.4,
+    "gp": 19,
+    "min": 23.7,
+    "pts": 9.1,
+    "reb": 6.7,
+    "ast": 1.6,
     "stl": 0.8,
     "blk": 1.1,
-    "fg": 65.9,
+    "fg": 64.4,
     "tp": 0.0
-   },
-   {
-    "n": "Mo Bamba",
-    "gp": 15,
-    "min": 21.3,
-    "pts": 8.5,
-    "reb": 6.9,
-    "ast": 1.1,
-    "stl": 0.3,
-    "blk": 1.7,
-    "fg": 68.4,
-    "tp": 53.8
-   },
-   {
-    "n": "Josh Green",
-    "gp": 18,
-    "min": 20.3,
-    "pts": 4.4,
-    "reb": 1.8,
-    "ast": 0.9,
-    "stl": 0.5,
-    "blk": 0.2,
-    "fg": 40.8,
-    "tp": 34.1
    },
    {
     "n": "Svi Mykhailiuk",
@@ -10395,28 +10300,40 @@
     "tp": 37.5
    },
    {
-    "n": "Brice Sensabaugh",
+    "n": "Josh Green",
     "gp": 20,
-    "min": 18.2,
-    "pts": 10.6,
-    "reb": 3.7,
-    "ast": 1.7,
+    "min": 19.9,
+    "pts": 4.4,
+    "reb": 1.8,
+    "ast": 1.0,
     "stl": 0.5,
-    "blk": 0.3,
-    "fg": 47.1,
-    "tp": 42.4
+    "blk": 0.2,
+    "fg": 42.1,
+    "tp": 35.6
    },
    {
     "n": "Josh Okogie",
-    "gp": 19,
+    "gp": 22,
     "min": 17.9,
-    "pts": 3.9,
+    "pts": 4.1,
     "reb": 2.7,
     "ast": 1.0,
-    "stl": 0.8,
+    "stl": 0.9,
     "blk": 0.2,
-    "fg": 30.0,
-    "tp": 27.5
+    "fg": 31.8,
+    "tp": 28.6
+   },
+   {
+    "n": "Mo Bamba",
+    "gp": 16,
+    "min": 20.3,
+    "pts": 8.1,
+    "reb": 6.6,
+    "ast": 1.0,
+    "stl": 0.3,
+    "blk": 1.6,
+    "fg": 68.8,
+    "tp": 53.8
    },
    {
     "n": "Isaiah Collier",
@@ -10431,126 +10348,114 @@
     "tp": 41.2
    },
    {
+    "n": "Lauri Markkanen",
+    "gp": 8,
+    "min": 30.9,
+    "pts": 18.0,
+    "reb": 6.8,
+    "ast": 2.0,
+    "stl": 0.6,
+    "blk": 0.6,
+    "fg": 38.9,
+    "tp": 39.7
+   },
+   {
     "n": "Kyle Filipowski",
-    "gp": 13,
-    "min": 10.2,
+    "gp": 16,
+    "min": 10.5,
     "pts": 4.3,
-    "reb": 3.0,
-    "ast": 1.2,
+    "reb": 3.4,
+    "ast": 1.1,
     "stl": 0.4,
-    "blk": 0.2,
-    "fg": 44.9,
-    "tp": 21.4
+    "blk": 0.1,
+    "fg": 44.3,
+    "tp": 19.0
    }
   ],
   "Washington Wizards": [
    {
     "n": "Trae Young",
-    "gp": 20,
-    "min": 34.5,
-    "pts": 17.2,
-    "reb": 2.7,
-    "ast": 8.9,
+    "gp": 22,
+    "min": 34.1,
+    "pts": 17.3,
+    "reb": 2.6,
+    "ast": 8.8,
     "stl": 1.3,
     "blk": 0.1,
-    "fg": 37.4,
-    "tp": 34.4
-   },
-   {
-    "n": "AJ Dybantsa",
-    "gp": 16,
-    "min": 34.5,
-    "pts": 16.7,
-    "reb": 7.1,
-    "ast": 3.1,
-    "stl": 1.2,
-    "blk": 0.4,
-    "fg": 41.3,
-    "tp": 26.7
-   },
-   {
-    "n": "Anthony Davis",
-    "gp": 17,
-    "min": 34.0,
-    "pts": 25.6,
-    "reb": 10.1,
-    "ast": 2.0,
-    "stl": 1.2,
-    "blk": 1.1,
-    "fg": 53.5,
-    "tp": 35.0
+    "fg": 38.9,
+    "tp": 36.4
    },
    {
     "n": "Kyshawn George",
-    "gp": 20,
-    "min": 33.9,
-    "pts": 17.9,
+    "gp": 22,
+    "min": 33.6,
+    "pts": 18.1,
     "reb": 4.6,
-    "ast": 4.4,
+    "ast": 4.5,
     "stl": 0.7,
-    "blk": 1.2,
-    "fg": 46.8,
-    "tp": 39.7
+    "blk": 1.1,
+    "fg": 47.4,
+    "tp": 40.0
+   },
+   {
+    "n": "Anthony Davis",
+    "gp": 19,
+    "min": 34.4,
+    "pts": 24.9,
+    "reb": 10.3,
+    "ast": 2.4,
+    "stl": 1.2,
+    "blk": 1.3,
+    "fg": 52.6,
+    "tp": 32.6
+   },
+   {
+    "n": "AJ Dybantsa",
+    "gp": 18,
+    "min": 34.4,
+    "pts": 17.2,
+    "reb": 7.4,
+    "ast": 3.1,
+    "stl": 1.1,
+    "blk": 0.3,
+    "fg": 42.8,
+    "tp": 28.4
    },
    {
     "n": "Alex Sarr",
-    "gp": 19,
-    "min": 26.6,
-    "pts": 10.9,
-    "reb": 6.4,
+    "gp": 21,
+    "min": 26.4,
+    "pts": 10.5,
+    "reb": 6.3,
     "ast": 1.5,
     "stl": 0.8,
-    "blk": 1.2,
-    "fg": 51.3,
-    "tp": 33.8
+    "blk": 1.1,
+    "fg": 51.9,
+    "tp": 35.2
    },
    {
     "n": "Bilal Coulibaly",
-    "gp": 19,
-    "min": 24.9,
-    "pts": 7.5,
-    "reb": 4.2,
-    "ast": 0.7,
-    "stl": 0.9,
+    "gp": 21,
+    "min": 24.6,
+    "pts": 6.8,
+    "reb": 4.0,
+    "ast": 0.8,
+    "stl": 0.8,
     "blk": 1.0,
-    "fg": 45.6,
-    "tp": 28.1
+    "fg": 44.4,
+    "tp": 27.1
    },
    {
     "n": "Tre Johnson",
-    "gp": 18,
+    "gp": 20,
     "min": 19.7,
-    "pts": 8.1,
-    "reb": 1.9,
+    "pts": 8.7,
+    "reb": 1.8,
     "ast": 0.9,
-    "stl": 0.5,
+    "stl": 0.6,
     "blk": 0.1,
-    "fg": 37.0,
-    "tp": 27.2
-   },
-   {
-    "n": "Justin Champagnie",
-    "gp": 4,
-    "min": 18.3,
-    "pts": 7.3,
-    "reb": 7.5,
-    "ast": 1.3,
-    "stl": 0.5,
-    "blk": 0.5,
-    "fg": 60.0,
-    "tp": 28.6
-   },
-   {
-    "n": "Khris Middleton",
-    "gp": 12,
-    "min": 15.9,
-    "pts": 4.0,
-    "reb": 2.0,
-    "ast": 1.2,
-    "stl": 0.3,
-    "blk": 0.0,
-    "fg": 43.2,
-    "tp": 40.0
+    "fg": 37.7,
+    "tp": 29.3
    },
    {
     "n": "Bub Carrington",
@@ -10566,29 +10471,53 @@
    },
    {
     "n": "Deandre Ayton",
-    "gp": 20,
-    "min": 12.7,
+    "gp": 22,
+    "min": 12.4,
     "pts": 3.5,
-    "reb": 4.1,
-    "ast": 0.7,
-    "stl": 0.2,
+    "reb": 3.9,
+    "ast": 0.6,
+    "stl": 0.1,
     "blk": 0.3,
-    "fg": 64.7,
+    "fg": 66.1,
     "tp": 0.0
    },
    {
+    "n": "Khris Middleton",
+    "gp": 14,
+    "min": 15.1,
+    "pts": 3.9,
+    "reb": 1.9,
+    "ast": 1.1,
+    "stl": 0.4,
+    "blk": 0.0,
+    "fg": 42.9,
+    "tp": 41.7
+   },
+   {
     "n": "Will Riley",
-    "gp": 17,
-    "min": 7.6,
-    "pts": 2.9,
-    "reb": 0.9,
-    "ast": 0.3,
+    "gp": 19,
+    "min": 8.7,
+    "pts": 3.1,
+    "reb": 1.0,
+    "ast": 0.4,
     "stl": 0.1,
     "blk": 0.1,
-    "fg": 46.3,
-    "tp": 27.8
+    "fg": 42.9,
+    "tp": 26.1
+   },
+   {
+    "n": "Justin Champagnie",
+    "gp": 4,
+    "min": 18.3,
+    "pts": 7.3,
+    "reb": 7.5,
+    "ast": 1.3,
+    "stl": 0.5,
+    "blk": 0.5,
+    "fg": 60.0,
+    "tp": 28.6
    }
   ]
  },
- "rostersAsOf": "Stand 29.11. · Quelle: Basketball-Reference"
+ "rostersAsOf": "Stand 7.12. (nach den Spielen vom 5.12.) · Quelle: Basketball-Reference"
 }
