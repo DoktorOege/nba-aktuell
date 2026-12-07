@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:05:14+01:00",
+ "updated": "2026-12-07T18:01:54+01:00",
  "resultsLabel": "So 6.12. / Nacht auf Mo",
  "results": [
   {
@@ -80,6 +80,22 @@
    "text": "Das Cup-Finale folgt in der Nacht auf Samstag (11./12.12.); die Paarung steht erst nach den Halbfinals fest."
   },
   {
+   "tag": "Verletzung",
+   "text": "Thunder-Guard Luguentz Dort fällt mit einer Schulterverstauchung voraussichtlich sieben bis zehn Tage aus."
+  },
+  {
+   "tag": "Mavericks",
+   "text": "Center Dereck Lively II darf wieder ohne Kontakt trainieren und soll in zwei Wochen erneut untersucht werden."
+  },
+  {
+   "tag": "Liga",
+   "text": "Eine Einigung zwischen NBA und EuroLeague über eine gemeinsame Europa-Liga gilt laut Berichten derzeit als unwahrscheinlich."
+  },
+  {
+   "tag": "Nuggets",
+   "text": "Nach der jüngsten Schwächephase stellt Denver seine Rotation auf den Prüfstand."
+  },
+  {
    "tag": "Magic",
    "text": "Franz Wagner erzielt 37 Punkte beim 118:105 in Cleveland, Orlando gewinnt das vierte Spiel in Folge."
   },
@@ -102,22 +118,6 @@
   {
    "tag": "Trade",
    "text": "Nach dem Tausch von Jalen Green zu den Pelicans und Dejounte Murray zu den Suns gilt Bennedict Mathurin in New Orleans als möglicher Trade-Kandidat."
-  },
-  {
-   "tag": "Kings",
-   "text": "Mike Woodson übernimmt die Kings nach der Entlassung von Doug Christie als Interimstrainer; Sacramento verliert auch in Denver und steht bei 2:20."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Bucks-Center Myles Turner fällt mit einer Innenbandverletzung im Knie wohl noch mindestens fünf Wochen aus."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Die Pacers müssen 10 bis 12 Wochen auf Guard Quenton Jackson verzichten, der sich einen Bruch im Fuß zugezogen hat."
-  },
-  {
-   "tag": "Liga",
-   "text": "Bei der geplanten Erweiterung um ein Team in Las Vegas gilt die Investorengruppe Laurie laut Berichten als Favorit."
   }
  ],
  "days": [
@@ -184,12 +184,6 @@
  ],
  "broadcasts": [
   {
-   "away": "New York Knicks",
-   "home": "Charlotte Hornets",
-   "iso": "2026-12-11T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Chicago Bulls",
    "home": "Orlando Magic",
    "iso": "2026-12-11T00:00:00Z",
@@ -208,14 +202,20 @@
    "tv": []
   },
   {
-   "away": "New Orleans Pelicans",
-   "home": "Brooklyn Nets",
-   "iso": "2026-12-11T00:30:00Z",
+   "away": "New York Knicks",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-11T00:00:00Z",
    "tv": []
   },
   {
    "away": "Cleveland Cavaliers",
    "home": "Miami Heat",
+   "iso": "2026-12-11T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "home": "Brooklyn Nets",
    "iso": "2026-12-11T00:30:00Z",
    "tv": []
   },
@@ -244,14 +244,14 @@
    "tv": []
   },
   {
-   "away": "Utah Jazz",
-   "home": "Los Angeles Lakers",
+   "away": "Minnesota Timberwolves",
+   "home": "Sacramento Kings",
    "iso": "2026-12-11T03:00:00Z",
    "tv": []
   },
   {
-   "away": "Minnesota Timberwolves",
-   "home": "Sacramento Kings",
+   "away": "Utah Jazz",
+   "home": "Los Angeles Lakers",
    "iso": "2026-12-11T03:00:00Z",
    "tv": []
   },
@@ -350,12 +350,6 @@
    "tv": []
   },
   {
-   "away": "Toronto Raptors",
-   "home": "Charlotte Hornets",
-   "iso": "2026-12-15T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Brooklyn Nets",
    "home": "Detroit Pistons",
    "iso": "2026-12-15T00:00:00Z",
@@ -368,9 +362,21 @@
    "tv": []
   },
   {
+   "away": "Toronto Raptors",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-15T00:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Washington Wizards",
    "home": "Boston Celtics",
    "iso": "2026-12-15T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-15T01:00:00Z",
    "tv": []
   },
   {
@@ -382,12 +388,6 @@
   {
    "away": "Milwaukee Bucks",
    "home": "Dallas Mavericks",
-   "iso": "2026-12-15T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Golden State Warriors",
-   "home": "Memphis Grizzlies",
    "iso": "2026-12-15T01:00:00Z",
    "tv": []
   },
@@ -428,8 +428,14 @@
    "tv": []
   },
   {
-   "away": "Washington Wizards",
-   "home": "Boston Celtics",
+   "away": "Cleveland Cavaliers",
+   "home": "Orlando Magic",
+   "iso": "2026-12-17T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Indiana Pacers",
    "iso": "2026-12-17T00:00:00Z",
    "tv": []
   },
@@ -446,14 +452,8 @@
    "tv": []
   },
   {
-   "away": "Golden State Warriors",
-   "home": "Indiana Pacers",
-   "iso": "2026-12-17T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Cleveland Cavaliers",
-   "home": "Orlando Magic",
+   "away": "Washington Wizards",
+   "home": "Boston Celtics",
    "iso": "2026-12-17T00:00:00Z",
    "tv": []
   },
@@ -467,12 +467,6 @@
    "away": "San Antonio Spurs",
    "home": "Toronto Raptors",
    "iso": "2026-12-17T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Utah Jazz",
-   "home": "Chicago Bulls",
-   "iso": "2026-12-17T01:00:00Z",
    "tv": []
   },
   {
@@ -494,6 +488,12 @@
    "tv": []
   },
   {
+   "away": "Utah Jazz",
+   "home": "Chicago Bulls",
+   "iso": "2026-12-17T01:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Milwaukee Bucks",
    "home": "Houston Rockets",
    "iso": "2026-12-17T01:30:00Z",
@@ -506,14 +506,14 @@
    "tv": []
   },
   {
-   "away": "Portland Trail Blazers",
-   "home": "Indiana Pacers",
+   "away": "Dallas Mavericks",
+   "home": "Philadelphia 76ers",
    "iso": "2026-12-18T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Dallas Mavericks",
-   "home": "Philadelphia 76ers",
+   "away": "Portland Trail Blazers",
+   "home": "Indiana Pacers",
    "iso": "2026-12-18T00:00:00Z",
    "tv": []
   },
@@ -521,12 +521,6 @@
    "away": "Atlanta Hawks",
    "home": "Denver Nuggets",
    "iso": "2026-12-18T02:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Oklahoma City Thunder",
-   "home": "Charlotte Hornets",
-   "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
   {
@@ -542,15 +536,9 @@
    "tv": []
   },
   {
-   "away": "Utah Jazz",
-   "home": "Boston Celtics",
-   "iso": "2026-12-19T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Orlando Magic",
-   "home": "Brooklyn Nets",
-   "iso": "2026-12-19T00:30:00Z",
+   "away": "Oklahoma City Thunder",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
   {
@@ -566,14 +554,26 @@
    "tv": []
   },
   {
-   "away": "Houston Rockets",
-   "home": "Memphis Grizzlies",
+   "away": "Orlando Magic",
+   "home": "Brooklyn Nets",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Boston Celtics",
+   "iso": "2026-12-19T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs",
    "iso": "2026-12-19T01:00:00Z",
    "tv": []
   },
   {
-   "away": "Phoenix Suns",
-   "home": "Milwaukee Bucks",
+   "away": "Houston Rockets",
+   "home": "Memphis Grizzlies",
    "iso": "2026-12-19T01:00:00Z",
    "tv": []
   },
@@ -584,14 +584,14 @@
    "tv": []
   },
   {
-   "away": "Sacramento Kings",
-   "home": "New Orleans Pelicans",
+   "away": "Phoenix Suns",
+   "home": "Milwaukee Bucks",
    "iso": "2026-12-19T01:00:00Z",
    "tv": []
   },
   {
-   "away": "Chicago Bulls",
-   "home": "San Antonio Spurs",
+   "away": "Sacramento Kings",
+   "home": "New Orleans Pelicans",
    "iso": "2026-12-19T01:00:00Z",
    "tv": []
   },
@@ -638,14 +638,14 @@
    "tv": []
   },
   {
-   "away": "Utah Jazz",
-   "home": "Cleveland Cavaliers",
+   "away": "Sacramento Kings",
+   "home": "Miami Heat",
    "iso": "2026-12-20T23:00:00Z",
    "tv": []
   },
   {
-   "away": "Sacramento Kings",
-   "home": "Miami Heat",
+   "away": "Utah Jazz",
+   "home": "Cleveland Cavaliers",
    "iso": "2026-12-20T23:00:00Z",
    "tv": []
   },
@@ -1403,6 +1403,15 @@
     "home": "Bamberg Baskets",
     "iso": "2026-12-27T17:00:00Z",
     "time": "18:00",
+    "tv": [
+     "dyn"
+    ]
+   },
+   {
+    "away": "MHP Riesen Ludwigsburg",
+    "home": "FC Bayern München",
+    "iso": "2026-12-28T19:00:00Z",
+    "time": "20:00",
     "tv": [
      "dyn"
     ]
@@ -4330,7 +4339,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-07T06:05:14+01:00"
+  "updated": "2026-12-07T18:01:54+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4548,7 +4557,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-07T06:05:14+01:00",
+  "updated": "2026-12-07T18:01:54+01:00",
   "groups": [
    {
     "name": "Gruppe K",
