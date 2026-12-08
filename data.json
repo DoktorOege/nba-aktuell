@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:02:39+01:00",
+ "updated": "2026-12-08T18:01:30+01:00",
  "resultsLabel": "Mo 7.12. / Nacht auf Di",
  "results": [
   {
@@ -69,6 +69,14 @@
   {
    "tag": "Lakers",
    "text": "Die Familie Buss steht laut Berichten kurz davor, ihren restlichen Anteil an den Lakers an Josh Kushner und Bob Iger zu verkaufen; Kushner soll Mehrheitseigner werden."
+  },
+  {
+   "tag": "Wizards",
+   "text": "Zwischen Washington und Anthony Davis sind vorerst keine Gespräche über eine Vertragsverlängerung geplant."
+  },
+  {
+   "tag": "Pelicans",
+   "text": "New Orleans will Zion Williamson laut Berichten nicht abgeben, zeigt sich bei mehreren anderen Spielern aber offen für Angebote."
   },
   {
    "tag": "Auszeichnung",
@@ -631,6 +639,66 @@
    "away": "Indiana Pacers",
    "home": "LA Clippers",
    "iso": "2026-12-21T03:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-22T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Cleveland Cavaliers",
+   "iso": "2026-12-22T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "Orlando Magic",
+   "iso": "2026-12-22T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Brooklyn Nets",
+   "iso": "2026-12-22T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "Miami Heat",
+   "iso": "2026-12-22T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Phoenix Suns",
+   "home": "Minnesota Timberwolves",
+   "iso": "2026-12-22T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Memphis Grizzlies",
+   "home": "New Orleans Pelicans",
+   "iso": "2026-12-22T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Milwaukee Bucks",
+   "home": "San Antonio Spurs",
+   "iso": "2026-12-22T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Indiana Pacers",
+   "home": "Los Angeles Lakers",
+   "iso": "2026-12-22T03:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "LA Clippers",
+   "iso": "2026-12-22T03:30:00Z",
    "tv": []
   }
  ],
@@ -4284,7 +4352,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-08T06:02:39+01:00"
+  "updated": "2026-12-08T18:01:30+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4502,7 +4570,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-08T06:02:39+01:00",
+  "updated": "2026-12-08T18:01:30+01:00",
   "groups": [
    {
     "name": "Gruppe K",
