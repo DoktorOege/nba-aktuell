@@ -1,130 +1,88 @@
 {
- "updated": "2026-12-08T18:01:30+01:00",
- "resultsLabel": "Mo 7.12. / Nacht auf Di",
+ "updated": "2026-12-09T06:24:37+01:00",
+ "resultsLabel": "Di 8.12. / Nacht auf Mi · NBA-Cup-Halbfinals",
  "results": [
   {
-   "away": "Miami Heat",
-   "home": "Indiana Pacers",
-   "as": 110,
-   "hs": 138,
-   "note": "Tyrese Haliburton 33 Pkt · Bam Adebayo 20 Pkt"
-  },
-  {
-   "away": "Charlotte Hornets",
-   "home": "Toronto Raptors",
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
    "as": 111,
-   "hs": 117,
-   "note": "Scottie Barnes 54 Pkt · Naz Reid 24 Pkt"
+   "hs": 97,
+   "prime": true,
+   "note": "NBA-Cup-Halbfinale · Jayson Tatum 33 Pkt · Nickeil Alexander-Walker 20 Pkt"
   },
   {
-   "away": "Brooklyn Nets",
-   "home": "Chicago Bulls",
-   "as": 118,
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "as": 109,
    "hs": 91,
-   "note": "Julius Randle 24 Pkt · Jaylin Sellers 13 Pkt"
-  },
-  {
-   "away": "Golden State Warriors",
-   "home": "New Orleans Pelicans",
-   "as": 120,
-   "hs": 119,
-   "note": "Stephen Curry 47 Pkt · Zion Williamson 29 Pkt"
+   "prime": true,
+   "note": "NBA-Cup-Halbfinale · Victor Wembanyama 35 Pkt, 14 Reb · Cedric Coward 17 Pkt"
   }
  ],
- "featured": 3,
+ "featured": 1,
  "highlights": [
   {
-   "title": "Curry-Comeback mit 47 Punkten",
-   "text": "Nach neun Spielen Pause wegen einer Bauchmuskelverletzung meldet sich Stephen Curry mit 47 Punkten zurück – Golden State rettet ein 120:119 in New Orleans gegen den starken Zion Williamson (29).",
-   "game": 3
-  },
-  {
-   "title": "Scottie Barnes explodiert",
-   "text": "54 Punkte von Scottie Barnes tragen Toronto zum 117:111 gegen Charlotte.",
+   "title": "Wembanyama führt Spurs ins Cup-Finale",
+   "text": "Victor Wembanyama kommt auf 35 Punkte und 14 Rebounds, San Antonio führt in Memphis fast die ganze Partie und gewinnt 109:91. Stephon Castle steuert 20 Punkte bei.",
    "game": 1
   },
   {
-   "title": "Pacers überrollen Miami",
-   "text": "Tyrese Haliburton erzielt 33 Punkte beim deutlichen 138:110 der Pacers gegen die Heat – Indianas dritter Sieg in Serie.",
+   "title": "Tatum-Show in Atlanta",
+   "text": "Jayson Tatum trifft sieben Dreier und kommt auf 33 Punkte – Boston gewinnt das erste Halbfinale 111:97 bei den Hawks, Payton Pritchard legt 20 Punkte von der Bank nach.",
    "game": 0
   }
  ],
  "news": [
   {
    "tag": "NBA Cup",
-   "text": "Die Halbfinals steigen in der Nacht auf Mittwoch: Boston spielt in Atlanta (1:00 Uhr), San Antonio in Memphis (3:30 Uhr) – beide Partien live bei Prime Video."
+   "text": "Finale komplett: Die San Antonio Spurs treffen in der Nacht auf Samstag (2:00 Uhr) auf die Boston Celtics – live bei Prime Video. Das Endspiel zählt nicht zur regulären Bilanz."
   },
   {
    "tag": "NBA Cup",
-   "text": "Das Finale folgt in der Nacht auf Samstag (11./12.12.) ebenfalls bei Prime Video; die Paarung steht erst nach den Halbfinals fest."
+   "text": "Boston setzt sich im ersten Halbfinale 111:97 in Atlanta durch, Jayson Tatum erzielt 33 Punkte."
   },
   {
-   "tag": "Comeback",
-   "text": "Stephen Curry kehrt nach neun Spielen Pause mit 47 Punkten zurück und führt die Warriors zum knappen Sieg in New Orleans."
+   "tag": "NBA Cup",
+   "text": "San Antonio schlägt Memphis 109:91, Victor Wembanyama glänzt mit 35 Punkten und 14 Rebounds."
   },
   {
-   "tag": "Karrierenacht",
-   "text": "Torontos Scottie Barnes legt beim Sieg gegen Charlotte 54 Punkte auf."
+   "tag": "Verletzung",
+   "text": "Spurs-Guard Dylan Harper verletzt sich im ersten Viertel des Halbfinals am rechten Knöchel und fällt für den Rest der Partie aus."
   },
   {
-   "tag": "Lakers",
-   "text": "Die Familie Buss steht laut Berichten kurz davor, ihren restlichen Anteil an den Lakers an Josh Kushner und Bob Iger zu verkaufen; Kushner soll Mehrheitseigner werden."
+   "tag": "Suns",
+   "text": "Dejounte Murray hat erstmals voll mit Phoenix trainiert und steht vor seinem Debüt am Donnerstag gegen Oklahoma City."
+  },
+  {
+   "tag": "Pelicans",
+   "text": "Jalen Green kommt bei seinem Pelicans-Debüt auf 19 Punkte; Berichten zufolge will New Orleans nicht über einen Zion-Williamson-Trade verhandeln."
+  },
+  {
+   "tag": "Raptors",
+   "text": "Kawhi Leonard (Knie) meldet Fortschritte im Aufbautraining, ein Comeback-Termin steht aber weiter nicht fest."
+  },
+  {
+   "tag": "Clippers",
+   "text": "Mehrere Clippers-Rollenspieler wie Rui Hachimura, Brook Lopez und Max Strus sind laut ESPN bei anderen Teams gefragt – LA könnte sie für Draftpicks abgeben."
+  },
+  {
+   "tag": "Jazz",
+   "text": "Jaren Jackson Jr. und Lauri Markkanen dürfen nach ihren Verletzungen wieder an Teilen des Mannschaftstrainings teilnehmen."
   },
   {
    "tag": "Wizards",
    "text": "Zwischen Washington und Anthony Davis sind vorerst keine Gespräche über eine Vertragsverlängerung geplant."
   },
   {
-   "tag": "Pelicans",
-   "text": "New Orleans will Zion Williamson laut Berichten nicht abgeben, zeigt sich bei mehreren anderen Spielern aber offen für Angebote."
-  },
-  {
-   "tag": "Auszeichnung",
-   "text": "Franz Wagner (Orlando) und Alperen Şengün (Houston) sind die Spieler der Woche."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Pacers-Guard Quenton Jackson wurde am Fuß operiert und fällt rund zehn bis zwölf Wochen aus."
-  },
-  {
-   "tag": "Knicks",
-   "text": "Nach fünf Niederlagen in Serie nimmt Jalen Brunson die Verantwortung für die Krise in New York auf sich."
-  },
-  {
-   "tag": "Transaktionen",
-   "text": "Sacramento hat Mason Plumlee entlassen, Washington nimmt John Ukomadu per Two-Way-Vertrag unter Vertrag."
+   "tag": "Lakers",
+   "text": "Die Familie Buss steht Berichten zufolge kurz vor dem Verkauf weiterer Lakers-Anteile; Jeanie Buss soll dabei ihre Rolle als Governor abgeben."
   },
   {
    "tag": "Tabelle",
-   "text": "Im Osten führt Philadelphia (18-6), im Westen liegt San Antonio (19-5) knapp vor Houston und den Lakers (je 18-5)."
+   "text": "San Antonio (20-5) führt den Westen an, im Osten liegt Philadelphia (18-6) vorn."
   }
  ],
  "days": [
-  {
-   "label": "Di 8.12. – Nacht auf Mittwoch",
-   "games": [
-    {
-     "away": "Boston Celtics",
-     "home": "Atlanta Hawks",
-     "time": "01:00",
-     "iso": "2026-12-09T00:00:00Z",
-     "tv": [
-      "prime"
-     ],
-     "tag": "NBA Cup Halbfinale"
-    },
-    {
-     "away": "San Antonio Spurs",
-     "home": "Memphis Grizzlies",
-     "time": "03:30",
-     "iso": "2026-12-09T02:30:00Z",
-     "tv": [
-      "prime"
-     ],
-     "tag": "NBA Cup Halbfinale"
-    }
-   ]
-  },
   {
    "label": "Do 10.12. – Nacht auf Freitag",
    "games": [
@@ -220,59 +178,72 @@
      "tv": []
     }
    ]
+  },
+  {
+   "label": "Sa 12.12. – Nacht auf Sonntag",
+   "games": [
+    {
+     "away": "Milwaukee Bucks",
+     "home": "Memphis Grizzlies",
+     "time": "23:00",
+     "iso": "2026-12-12T22:00:00Z",
+     "tv": [
+      "sky"
+     ]
+    },
+    {
+     "away": "Charlotte Hornets",
+     "home": "Washington Wizards",
+     "time": "01:00",
+     "iso": "2026-12-13T00:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Orlando Magic",
+     "home": "Philadelphia 76ers",
+     "time": "01:30",
+     "iso": "2026-12-13T00:30:00Z",
+     "tv": []
+    },
+    {
+     "away": "Golden State Warriors",
+     "home": "Cleveland Cavaliers",
+     "time": "02:00",
+     "iso": "2026-12-13T01:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "New York Knicks",
+     "home": "Miami Heat",
+     "time": "02:30",
+     "iso": "2026-12-13T01:30:00Z",
+     "tv": []
+    },
+    {
+     "away": "Minnesota Timberwolves",
+     "home": "Phoenix Suns",
+     "time": "03:00",
+     "iso": "2026-12-13T02:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Denver Nuggets",
+     "home": "Utah Jazz",
+     "time": "03:30",
+     "iso": "2026-12-13T02:30:00Z",
+     "tv": []
+    },
+    {
+     "away": "Atlanta Hawks",
+     "home": "Portland Trail Blazers",
+     "time": "04:00",
+     "iso": "2026-12-13T03:00:00Z",
+     "tv": []
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Milwaukee Bucks",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-12T22:00:00Z",
-   "tv": [
-    "sky"
-   ]
-  },
-  {
-   "away": "Charlotte Hornets",
-   "home": "Washington Wizards",
-   "iso": "2026-12-13T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Orlando Magic",
-   "home": "Philadelphia 76ers",
-   "iso": "2026-12-13T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Golden State Warriors",
-   "home": "Cleveland Cavaliers",
-   "iso": "2026-12-13T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "New York Knicks",
-   "home": "Miami Heat",
-   "iso": "2026-12-13T01:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Minnesota Timberwolves",
-   "home": "Phoenix Suns",
-   "iso": "2026-12-13T02:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Denver Nuggets",
-   "home": "Utah Jazz",
-   "iso": "2026-12-13T02:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Atlanta Hawks",
-   "home": "Portland Trail Blazers",
-   "iso": "2026-12-13T03:00:00Z",
-   "tv": []
-  },
   {
    "away": "Boston Celtics",
    "home": "Brooklyn Nets",
@@ -717,7 +688,7 @@
   ],
   [
    "Boston Celtics",
-   15,
+   16,
    8
   ],
   [
@@ -733,7 +704,7 @@
   [
    "Atlanta Hawks",
    14,
-   8
+   9
   ],
   [
    "Orlando Magic",
@@ -789,7 +760,7 @@
  "west": [
   [
    "San Antonio Spurs",
-   19,
+   20,
    5
   ],
   [
@@ -808,14 +779,14 @@
    6
   ],
   [
-   "Memphis Grizzlies",
-   16,
-   8
-  ],
-  [
    "Portland Trail Blazers",
    15,
    8
+  ],
+  [
+   "Memphis Grizzlies",
+   16,
+   9
   ],
   [
    "Denver Nuggets",
@@ -904,6 +875,32 @@
    "tp": 33.1
   },
   {
+   "name": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "gp": 11,
+   "min": 26.7,
+   "pts": 29.5,
+   "reb": 3.5,
+   "ast": 3.8,
+   "stl": 0.8,
+   "blk": 0.1,
+   "fg": 51.9,
+   "tp": 49.1
+  },
+  {
+   "name": "Scottie Barnes",
+   "team": "Toronto Raptors",
+   "gp": 16,
+   "min": 35.2,
+   "pts": 29.1,
+   "reb": 6.6,
+   "ast": 5.3,
+   "stl": 1.6,
+   "blk": 1.1,
+   "fg": 51.6,
+   "tp": 31.0
+  },
+  {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
    "gp": 20,
@@ -915,32 +912,6 @@
    "blk": 1.2,
    "fg": 60.4,
    "tp": 26.8
-  },
-  {
-   "name": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "gp": 10,
-   "min": 26.3,
-   "pts": 27.8,
-   "reb": 3.7,
-   "ast": 3.9,
-   "stl": 0.9,
-   "blk": 0.1,
-   "fg": 50.0,
-   "tp": 45.7
-  },
-  {
-   "name": "Scottie Barnes",
-   "team": "Toronto Raptors",
-   "gp": 15,
-   "min": 34.9,
-   "pts": 27.5,
-   "reb": 6.6,
-   "ast": 5.2,
-   "stl": 1.7,
-   "blk": 1.2,
-   "fg": 50.6,
-   "tp": 30.9
   },
   {
    "name": "Jamal Murray",
@@ -1125,7 +1096,7 @@
    "tp": 38.9
   }
  ],
- "playersAsOf": "Stand 8.12. (nach den Spielen vom 7.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 9.12. früh · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele (Cup-Halbfinals ggf. noch nicht eingerechnet)",
  "bbl": {
   "resultsLabel": "Mo 7.12. / 11. Spieltag",
   "results": [
@@ -4352,7 +4323,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-08T18:01:30+01:00"
+  "updated": "2026-12-09T06:24:37+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4570,7 +4541,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-08T18:01:30+01:00",
+  "updated": "2026-12-09T06:24:37+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6157,7 +6128,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 8.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 9.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
