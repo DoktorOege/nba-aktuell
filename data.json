@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:03:44+01:00",
+ "updated": "2026-12-11T18:01:50+01:00",
  "resultsLabel": "Do 10.12. / Nacht auf Fr",
  "results": [
   {
@@ -114,8 +114,24 @@
  ],
  "news": [
   {
+   "tag": "Trade",
+   "text": "Großer Tausch: Brooklyn holt Trey Murphy III und Jordan Poole aus New Orleans, die Pelicans bekommen Michael Porter Jr., Terance Mann sowie zwei Erst- und zwei Zweitrundenpicks."
+  },
+  {
+   "tag": "Trade",
+   "text": "New Orleans will Porter Jr., dessen Vertrag ausläuft, langfristig halten und ist zuversichtlich, sich auf eine Verlängerung zu einigen."
+  },
+  {
    "tag": "NBA Cup",
-   "text": "Das Cup-Finale Spurs gegen Celtics steigt in der Nacht auf Samstag um 2:00 Uhr in der Hinkle Fieldhouse in Indianapolis, live bei Prime Video. Das Endspiel zählt nicht zur regulären Bilanz."
+   "text": "Das Cup-Finale Spurs gegen Celtics steigt in der Nacht auf Samstag um 2:00 Uhr in Indianapolis, live bei Prime Video. Das Endspiel zählt nicht zur regulären Bilanz."
+  },
+  {
+   "tag": "Cavaliers",
+   "text": "Nach dem 89:139 in Miami, der dritthöchsten Niederlage der Klubgeschichte, stellt Coach Kenny Atkinson alles auf den Prüfstand; Cleveland hat sechs der letzten sieben Spiele verloren."
+  },
+  {
+   "tag": "Trade-Markt",
+   "text": "Laut ESPN-Umfrage unter Managern gelten Anthony Davis (Wizards), Tyler Herro (Bucks), Julius Randle (Nets) und Norman Powell (Bulls) als mögliche Tauschkandidaten."
   },
   {
    "tag": "Verletzung",
@@ -126,32 +142,20 @@
    "text": "Memphis muss mindestens drei Wochen ohne Ty Jerome auskommen, die MRT zeigte eine mittelschwere Oberschenkelzerrung."
   },
   {
-   "tag": "Strafe",
-   "text": "Grizzlies-Center Isaiah Stewart muss 60.000 Dollar zahlen, weil er sich im Cup-Halbfinale gegenüber einem Schiedsrichter danebenbenommen hat."
+   "tag": "Pistons",
+   "text": "Cade Cunningham fehlt Detroit voraussichtlich noch mindestens zwei weitere Wochen."
   },
   {
    "tag": "Warriors",
    "text": "Jimmy Butler und Moses Moody machen nach ihren Knie-Operationen Fortschritte und sollen im Januar neu untersucht werden."
   },
   {
-   "tag": "Pistons",
-   "text": "Cade Cunningham fehlt Detroit voraussichtlich noch mindestens zwei weitere Wochen."
-  },
-  {
-   "tag": "Raptors",
-   "text": "Kawhi Leonard nennt seine Zwangspause frustrierend; einen Zeitplan für sein Comeback gibt es nicht, Toronto hat ihn vorerst ins G-League-Team geschickt."
+   "tag": "Magic",
+   "text": "Rookie Izaiyah Nelson musste ein zweites Mal am linken Knöchel operiert werden und dürfte einen Großteil der Saison verpassen."
   },
   {
    "tag": "All-Star",
    "text": "Das Fan-Voting für das All-Star-Game am 21. Februar in Phoenix startet am 15. Dezember und läuft bis zum 19. Januar."
-  },
-  {
-   "tag": "Gerüchte",
-   "text": "Die Utah Jazz sollen laut Hoops Rumors unter anderem an Jaime Jaquez Jr. und Egor Demin interessiert sein."
-  },
-  {
-   "tag": "Auszeichnung",
-   "text": "Knicks-Star Jalen Brunson, Finals-MVP 2026, wurde vom TIME Magazine zum Sportler des Jahres gekürt."
   }
  ],
  "days": [
@@ -1082,19 +1086,6 @@
    "tp": 35.2
   },
   {
-   "name": "Shai Gilgeous-Alexander",
-   "team": "Oklahoma City Thunder",
-   "gp": 22,
-   "min": 34.3,
-   "pts": 31.6,
-   "reb": 4.1,
-   "ast": 5.4,
-   "stl": 0.8,
-   "blk": 0.9,
-   "fg": 47.3,
-   "tp": 36.6
-  },
-  {
    "name": "Victor Wembanyama",
    "team": "San Antonio Spurs",
    "gp": 23,
@@ -1108,43 +1099,56 @@
    "tp": 33.8
   },
   {
-   "name": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "gp": 11,
-   "min": 26.7,
-   "pts": 29.5,
-   "reb": 3.5,
-   "ast": 3.8,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "Oklahoma City Thunder",
+   "gp": 23,
+   "min": 34.3,
+   "pts": 31.3,
+   "reb": 4.3,
+   "ast": 5.3,
    "stl": 0.8,
-   "blk": 0.1,
-   "fg": 51.9,
-   "tp": 49.1
+   "blk": 0.9,
+   "fg": 46.7,
+   "tp": 37.2
   },
   {
    "name": "Scottie Barnes",
    "team": "Toronto Raptors",
-   "gp": 16,
-   "min": 35.2,
-   "pts": 29.1,
+   "gp": 17,
+   "min": 35.4,
+   "pts": 29.0,
    "reb": 6.6,
-   "ast": 5.3,
+   "ast": 5.6,
    "stl": 1.6,
-   "blk": 1.1,
-   "fg": 51.6,
-   "tp": 31.0
+   "blk": 1.2,
+   "fg": 51.4,
+   "tp": 30.0
+  },
+  {
+   "name": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "gp": 12,
+   "min": 26.8,
+   "pts": 29.0,
+   "reb": 3.3,
+   "ast": 4.0,
+   "stl": 0.9,
+   "blk": 0.2,
+   "fg": 51.5,
+   "tp": 49.2
   },
   {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "gp": 20,
-   "min": 32.4,
-   "pts": 28.5,
-   "reb": 12.9,
+   "gp": 21,
+   "min": 32.2,
+   "pts": 28.1,
+   "reb": 12.4,
    "ast": 5.1,
-   "stl": 0.9,
+   "stl": 1.0,
    "blk": 1.2,
-   "fg": 60.4,
-   "tp": 26.8
+   "fg": 60.5,
+   "tp": 25.6
   },
   {
    "name": "Jayson Tatum",
@@ -1160,134 +1164,134 @@
    "tp": 34.3
   },
   {
-   "name": "Jamal Murray",
-   "team": "Denver Nuggets",
-   "gp": 20,
-   "min": 36.4,
-   "pts": 26.1,
-   "reb": 4.6,
-   "ast": 5.3,
-   "stl": 1.3,
-   "blk": 1.0,
-   "fg": 50.6,
-   "tp": 44.7
-  },
-  {
    "name": "Jalen Brunson",
    "team": "New York Knicks",
-   "gp": 23,
-   "min": 34.9,
-   "pts": 25.8,
-   "reb": 3.1,
+   "gp": 24,
+   "min": 35.0,
+   "pts": 25.7,
+   "reb": 3.0,
    "ast": 6.0,
    "stl": 0.8,
    "blk": 0.3,
-   "fg": 43.3,
-   "tp": 37.4
+   "fg": 43.1,
+   "tp": 36.9
   },
   {
-   "name": "Anthony Davis",
-   "team": "Washington Wizards",
-   "gp": 20,
-   "min": 34.7,
+   "name": "Jamal Murray",
+   "team": "Denver Nuggets",
+   "gp": 21,
+   "min": 36.4,
    "pts": 25.6,
-   "reb": 10.6,
-   "ast": 2.5,
-   "stl": 1.2,
-   "blk": 1.3,
-   "fg": 53.1,
-   "tp": 31.8
-  },
-  {
-   "name": "Donovan Mitchell",
-   "team": "Cleveland Cavaliers",
-   "gp": 22,
-   "min": 33.9,
-   "pts": 25.3,
-   "reb": 4.5,
+   "reb": 4.4,
    "ast": 5.3,
-   "stl": 1.5,
-   "blk": 0.5,
-   "fg": 48.5,
-   "tp": 34.2
+   "stl": 1.3,
+   "blk": 1.0,
+   "fg": 50.1,
+   "tp": 43.5
   },
   {
    "name": "Cooper Flagg",
    "team": "Dallas Mavericks",
-   "gp": 21,
-   "min": 34.3,
+   "gp": 22,
+   "min": 34.5,
    "pts": 25.2,
    "reb": 6.5,
-   "ast": 6.9,
+   "ast": 7.0,
    "stl": 2.1,
-   "blk": 1.0,
-   "fg": 47.4,
-   "tp": 31.4
-  },
-  {
-   "name": "Franz Wagner",
-   "team": "Orlando Magic",
-   "gp": 21,
-   "min": 36.3,
-   "pts": 25.2,
-   "reb": 7.0,
-   "ast": 7.8,
-   "stl": 1.1,
-   "blk": 0.4,
+   "blk": 0.9,
    "fg": 47.6,
-   "tp": 25.8
+   "tp": 30.6
   },
   {
    "name": "Darius Acuff Jr.",
    "team": "Sacramento Kings",
-   "gp": 22,
-   "min": 36.7,
-   "pts": 24.9,
-   "reb": 3.5,
+   "gp": 23,
+   "min": 36.9,
+   "pts": 25.1,
+   "reb": 3.7,
    "ast": 6.9,
    "stl": 0.8,
    "blk": 0.3,
-   "fg": 41.0,
-   "tp": 31.7
+   "fg": 40.6,
+   "tp": 32.1
+  },
+  {
+   "name": "Donovan Mitchell",
+   "team": "Cleveland Cavaliers",
+   "gp": 23,
+   "min": 33.7,
+   "pts": 25.1,
+   "reb": 4.5,
+   "ast": 5.2,
+   "stl": 1.5,
+   "blk": 0.5,
+   "fg": 48.8,
+   "tp": 34.1
+  },
+  {
+   "name": "Anthony Davis",
+   "team": "Washington Wizards",
+   "gp": 21,
+   "min": 34.6,
+   "pts": 25.0,
+   "reb": 10.8,
+   "ast": 2.7,
+   "stl": 1.1,
+   "blk": 1.5,
+   "fg": 53.0,
+   "tp": 31.8
+  },
+  {
+   "name": "Franz Wagner",
+   "team": "Orlando Magic",
+   "gp": 22,
+   "min": 36.4,
+   "pts": 25.0,
+   "reb": 7.0,
+   "ast": 7.8,
+   "stl": 1.1,
+   "blk": 0.4,
+   "fg": 47.2,
+   "tp": 24.3
   },
   {
    "name": "Devin Booker",
    "team": "Phoenix Suns",
-   "gp": 22,
-   "min": 34.9,
-   "pts": 24.8,
+   "gp": 23,
+   "min": 35.0,
+   "pts": 24.6,
    "reb": 2.8,
-   "ast": 5.2,
+   "ast": 5.3,
    "stl": 1.0,
    "blk": 0.3,
-   "fg": 46.2,
-   "tp": 33.6
+   "fg": 45.9,
+   "tp": 33.3
   },
   {
    "name": "Tyrese Maxey",
    "team": "Philadelphia 76ers",
-   "gp": 23,
-   "min": 35.4,
-   "pts": 24.7,
-   "reb": 3.4,
-   "ast": 5.7,
-   "stl": 1.3,
-   "blk": 0.4,
-   "fg": 46.4,
-   "tp": 33.1
+   "gp": 24,
+   "min": 35.3,
+   "pts": 24.5,
+   "reb": 3.5,
+   "ast": 5.6,
+   "stl": 1.2,
+   "blk": 0.5,
+   "fg": 46.2,
+   "tp": 32.3
   },
   {
-   "name": "Nikola Jokić",
-   "team": "Denver Nuggets",
-   "gp": 21,
-   "min": 36.9,
-   "pts": 24.3,
-   "reb": 11.2,
-   "ast": 9.0,
-   "stl": 1.5,
-   "blk": 0.9,
-   "fg": 53.0,
-   "tp": 32.6
+   "name": "Austin Reaves",
+   "team": "Los Angeles Lakers",
+   "gp": 18,
+   "min": 36.0,
+   "pts": 24.5,
+   "reb": 3.8,
+   "ast": 4.7,
+   "stl": 1.2,
+   "blk": 0.2,
+   "fg": 48.8,
+   "tp": 37.2
   },
   {
    "name": "Cade Cunningham",
@@ -1305,31 +1309,31 @@
   {
    "name": "Deni Avdija",
    "team": "Portland Trail Blazers",
-   "gp": 21,
+   "gp": 22,
    "min": 32.5,
-   "pts": 23.9,
-   "reb": 7.2,
+   "pts": 24.0,
+   "reb": 7.3,
    "ast": 6.0,
    "stl": 1.0,
    "blk": 0.5,
-   "fg": 49.8,
-   "tp": 39.3
+   "fg": 49.6,
+   "tp": 38.6
   },
   {
-   "name": "Austin Reaves",
-   "team": "Los Angeles Lakers",
-   "gp": 17,
-   "min": 36.1,
-   "pts": 23.9,
-   "reb": 3.8,
-   "ast": 4.5,
-   "stl": 1.0,
-   "blk": 0.2,
-   "fg": 48.4,
-   "tp": 38.9
+   "name": "Nikola Jokić",
+   "team": "Denver Nuggets",
+   "gp": 22,
+   "min": 36.6,
+   "pts": 24.0,
+   "reb": 10.9,
+   "ast": 8.9,
+   "stl": 1.5,
+   "blk": 0.9,
+   "fg": 52.7,
+   "tp": 32.3
   }
  ],
- "playersAsOf": "Stand 9.12. abends · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele (NBA-Cup-K.-o.-Spiele zählen nicht zur Statistik)",
+ "playersAsOf": "Stand 11.12. (nach den Spielen vom 10.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele (NBA-Cup-K.-o.-Spiele zählen nicht zur Statistik)",
  "bbl": {
   "resultsLabel": "Mo 7.12. / 11. Spieltag",
   "results": [
@@ -4614,7 +4618,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-11T07:03:44+01:00"
+  "updated": "2026-12-11T18:01:50+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4832,7 +4836,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-11T07:03:44+01:00",
+  "updated": "2026-12-11T18:01:50+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6419,7 +6423,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 11.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 11.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
