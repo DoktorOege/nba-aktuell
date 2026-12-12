@@ -1,180 +1,77 @@
 {
- "updated": "2026-12-11T18:01:50+01:00",
- "resultsLabel": "Do 10.12. / Nacht auf Fr",
+ "updated": "2026-12-12T06:02:21+01:00",
+ "resultsLabel": "Fr 11.12. / NBA-Cup-Finale, Nacht auf Sa",
  "results": [
   {
-   "away": "New York Knicks",
-   "home": "Charlotte Hornets",
-   "as": 114,
-   "hs": 103,
-   "note": "Karl-Anthony Towns 33 Pkt · Naz Reid 22 Pkt"
-  },
-  {
-   "away": "Chicago Bulls",
-   "home": "Orlando Magic",
-   "as": 106,
-   "hs": 101,
-   "note": "Josh Giddey 18 Pkt · Kevin Porter Jr. 24 Pkt"
-  },
-  {
-   "away": "Indiana Pacers",
-   "home": "Washington Wizards",
-   "as": 105,
-   "hs": 106,
-   "note": "Trae Young 26 Pkt · Pascal Siakam 20 Pkt"
-  },
-  {
-   "away": "Detroit Pistons",
-   "home": "Philadelphia 76ers",
-   "as": 110,
-   "hs": 93,
-   "note": "Daniss Jenkins 20 Pkt · Tyrese Maxey 19 Pkt"
-  },
-  {
-   "away": "New Orleans Pelicans",
-   "home": "Brooklyn Nets",
-   "as": 116,
-   "hs": 121,
-   "note": "nach Verlängerung · Julius Randle 32 Pkt · Zion Williamson 31 Pkt"
-  },
-  {
-   "away": "Cleveland Cavaliers",
-   "home": "Miami Heat",
-   "as": 89,
-   "hs": 139,
-   "note": "Giannis Antetokounmpo 21 Pkt · James Harden 20 Pkt"
-  },
-  {
-   "away": "Toronto Raptors",
-   "home": "Milwaukee Bucks",
-   "as": 130,
-   "hs": 119,
-   "note": "Scottie Barnes 27 Pkt · Tyler Herro 25 Pkt"
-  },
-  {
-   "away": "Portland Trail Blazers",
-   "home": "Dallas Mavericks",
-   "as": 95,
-   "hs": 129,
-   "note": "Cooper Flagg 25 Pkt · Deni Avdija 27 Pkt"
-  },
-  {
-   "away": "Oklahoma City Thunder",
-   "home": "Phoenix Suns",
-   "as": 123,
-   "hs": 104,
-   "note": "Shai Gilgeous-Alexander 25 Pkt · Dillon Brooks 33 Pkt"
-  },
-  {
-   "away": "Denver Nuggets",
-   "home": "Golden State Warriors",
-   "as": 117,
-   "hs": 142,
-   "note": "Yaxel Lendeborg 25 Pkt · Nikola Jokic 18 Pkt"
-  },
-  {
-   "away": "Utah Jazz",
-   "home": "Los Angeles Lakers",
-   "as": 120,
-   "hs": 119,
-   "note": "Keyonte George 26 Pkt · Austin Reaves 34 Pkt"
-  },
-  {
-   "away": "Minnesota Timberwolves",
-   "home": "Sacramento Kings",
-   "as": 106,
-   "hs": 109,
-   "note": "Darius Acuff Jr. 29 Pkt · Ayo Dosunmu 21 Pkt"
-  },
-  {
-   "away": "Houston Rockets",
-   "home": "LA Clippers",
-   "as": 127,
-   "hs": 113,
-   "note": "Kevin Durant 33 Pkt · Darius Garland 22 Pkt"
+   "away": "San Antonio Spurs",
+   "home": "Boston Celtics",
+   "as": 84,
+   "hs": 94,
+   "prime": true,
+   "note": "NBA-Cup-Finale in Indianapolis · Victor Wembanyama 30 Pkt · Paul George 22 Pkt"
   }
  ],
- "featured": 10,
+ "featured": 0,
  "highlights": [
   {
-   "title": "Jazz schocken die Lakers",
-   "text": "Utah gewinnt in Los Angeles knapp 120:119. Keyonte George führt die Jazz mit 26 Punkten an, Austin Reaves kommt für die Lakers auf 34 Punkte.",
-   "game": 10
+   "title": "Celtics holen den NBA Cup",
+   "text": "Boston gewinnt das Finale in Indianapolis 94:84 gegen San Antonio und sichert sich zum ersten Mal den Cup-Titel. Paul George erzielt 22 Punkte, davon 15 im Schlussviertel.",
+   "game": 0
   },
   {
-   "title": "Heat überrollen Cleveland",
-   "text": "Miami führt nach dem ersten Viertel schon deutlich und gewinnt am Ende 139:89. Giannis Antetokounmpo ist mit 21 Punkten bester Werfer, bei den Cavaliers kommt James Harden auf 20.",
-   "game": 5
+   "title": "Tatum wird Turnier-MVP",
+   "text": "Jayson Tatum wird zum wertvollsten Spieler des gesamten Cup-Wettbewerbs gewählt, Gruppenphase und K.-o.-Runde zusammengenommen.",
+   "game": 0
   },
   {
-   "title": "Kings-Rookie stoppt Minnesota",
-   "text": "Darius Acuff Jr. erzielt 29 Punkte und führt Sacramento zum 109:106 gegen die Timberwolves – erst der dritte Saisonsieg der Kings.",
-   "game": 11
+   "title": "Wembanyama allein reicht nicht",
+   "text": "Victor Wembanyama kommt trotz Knieprellung auf 30 Punkte, doch die Spurs verlieren wie im Vorjahr das Cup-Finale. De’Aaron Fox muss im dritten Viertel mit einer Oberschenkelverletzung raus.",
+   "game": 0
   }
  ],
  "news": [
   {
-   "tag": "Trade",
-   "text": "Großer Tausch: Brooklyn holt Trey Murphy III und Jordan Poole aus New Orleans, die Pelicans bekommen Michael Porter Jr., Terance Mann sowie zwei Erst- und zwei Zweitrundenpicks."
-  },
-  {
-   "tag": "Trade",
-   "text": "New Orleans will Porter Jr., dessen Vertrag ausläuft, langfristig halten und ist zuversichtlich, sich auf eine Verlängerung zu einigen."
+   "tag": "NBA Cup",
+   "text": "Boston ist erstmals Cup-Sieger: 94:84 im Finale gegen San Antonio. Das Endspiel zählt nicht zur regulären Bilanz."
   },
   {
    "tag": "NBA Cup",
-   "text": "Das Cup-Finale Spurs gegen Celtics steigt in der Nacht auf Samstag um 2:00 Uhr in Indianapolis, live bei Prime Video. Das Endspiel zählt nicht zur regulären Bilanz."
+   "text": "Jayson Tatum erhält die MVP-Auszeichnung des Turniers, die übrigen Stimmen gingen an Victor Wembanyama."
   },
   {
-   "tag": "Cavaliers",
-   "text": "Nach dem 89:139 in Miami, der dritthöchsten Niederlage der Klubgeschichte, stellt Coach Kenny Atkinson alles auf den Prüfstand; Cleveland hat sechs der letzten sieben Spiele verloren."
+   "tag": "Verletzung",
+   "text": "Spurs-Guard De’Aaron Fox zog sich im Finale eine Verletzung am rechten Oberschenkel zu, eine längere Pause ist möglich. Keldon Johnson fehlt ohnehin schon mehrere Wochen."
+  },
+  {
+   "tag": "Trade",
+   "text": "Brooklyn holt Trey Murphy III und Jordan Poole aus New Orleans, die Pelicans bekommen Michael Porter Jr., Terance Mann und Draftpicks. Einer der Erstrundenpicks ist geschützt."
   },
   {
    "tag": "Trade-Markt",
-   "text": "Laut ESPN-Umfrage unter Managern gelten Anthony Davis (Wizards), Tyler Herro (Bucks), Julius Randle (Nets) und Norman Powell (Bulls) als mögliche Tauschkandidaten."
+   "text": "Laut ESPN gelten Herbert Jones und Bennedict Mathurin als heiße Tauschkandidaten der Pelicans; Zion Williamson soll bleiben."
   },
   {
-   "tag": "Verletzung",
-   "text": "Spurs-Forward Keldon Johnson verpasst das Cup-Finale wegen einer Oberschenkelzerrung und fällt mehrere Wochen aus."
-  },
-  {
-   "tag": "Verletzung",
-   "text": "Memphis muss mindestens drei Wochen ohne Ty Jerome auskommen, die MRT zeigte eine mittelschwere Oberschenkelzerrung."
+   "tag": "Pelicans",
+   "text": "Zwischen den Pelicans und dem Bundesstaat Louisiana stocken die Gespräche über die Renovierung der Arena; der Mietvertrag läuft bis 2029."
   },
   {
    "tag": "Pistons",
-   "text": "Cade Cunningham fehlt Detroit voraussichtlich noch mindestens zwei weitere Wochen."
+   "text": "Cade Cunningham fehlt Detroit noch mindestens zwei weitere Wochen."
   },
   {
    "tag": "Warriors",
-   "text": "Jimmy Butler und Moses Moody machen nach ihren Knie-Operationen Fortschritte und sollen im Januar neu untersucht werden."
+   "text": "Jimmy Butler und Moses Moody werden nach ihren Knie-Operationen erst im Januar neu untersucht."
   },
   {
-   "tag": "Magic",
-   "text": "Rookie Izaiyah Nelson musste ein zweites Mal am linken Knöchel operiert werden und dürfte einen Großteil der Saison verpassen."
+   "tag": "Grizzlies",
+   "text": "Jerami Grant kehrt nach neun Spielen Pause gegen Milwaukee zurück, Ty Jerome fällt dagegen mindestens drei Wochen aus."
   },
   {
-   "tag": "All-Star",
-   "text": "Das Fan-Voting für das All-Star-Game am 21. Februar in Phoenix startet am 15. Dezember und läuft bis zum 19. Januar."
+   "tag": "Verletzung",
+   "text": "Portland muss am Samstag gegen Atlanta wohl auf Jrue Holiday und Damian Lillard verzichten; bei Miami ist Pelle Larsson nach einer Knöchelverletzung fraglich."
   }
  ],
  "days": [
-  {
-   "label": "Fr 11.12. – NBA-Cup-Finale, Nacht auf Samstag",
-   "games": [
-    {
-     "away": "San Antonio Spurs",
-     "home": "Boston Celtics",
-     "time": "02:00",
-     "iso": "2026-12-12T01:00:00Z",
-     "tv": [
-      "prime"
-     ],
-     "prime": true,
-     "tag": "NBA-Cup-Finale · Indianapolis"
-    }
-   ]
-  },
   {
    "label": "Sa 12.12. – Nacht auf Sonntag",
    "games": [
@@ -237,47 +134,59 @@
      "tv": []
     }
    ]
+  },
+  {
+   "label": "So 13.12. – Nacht auf Montag",
+   "games": [
+    {
+     "away": "Boston Celtics",
+     "home": "Brooklyn Nets",
+     "time": "21:00",
+     "iso": "2026-12-13T20:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Toronto Raptors",
+     "home": "Oklahoma City Thunder",
+     "time": "21:30",
+     "iso": "2026-12-13T20:30:00Z",
+     "tv": [
+      "prime"
+     ],
+     "prime": true
+    },
+    {
+     "away": "Detroit Pistons",
+     "home": "Indiana Pacers",
+     "time": "23:00",
+     "iso": "2026-12-13T22:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Houston Rockets",
+     "home": "Chicago Bulls",
+     "time": "00:00",
+     "iso": "2026-12-13T23:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "LA Clippers",
+     "home": "San Antonio Spurs",
+     "time": "01:00",
+     "iso": "2026-12-14T00:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "New Orleans Pelicans",
+     "home": "Sacramento Kings",
+     "time": "03:00",
+     "iso": "2026-12-14T02:00:00Z",
+     "tv": []
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Boston Celtics",
-   "home": "Brooklyn Nets",
-   "iso": "2026-12-13T20:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Toronto Raptors",
-   "home": "Oklahoma City Thunder",
-   "iso": "2026-12-13T20:30:00Z",
-   "tv": [
-    "prime"
-   ]
-  },
-  {
-   "away": "Detroit Pistons",
-   "home": "Indiana Pacers",
-   "iso": "2026-12-13T22:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Houston Rockets",
-   "home": "Chicago Bulls",
-   "iso": "2026-12-13T23:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "LA Clippers",
-   "home": "San Antonio Spurs",
-   "iso": "2026-12-14T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "New Orleans Pelicans",
-   "home": "Sacramento Kings",
-   "iso": "2026-12-14T02:00:00Z",
-   "tv": []
-  },
   {
    "away": "Toronto Raptors",
    "home": "Charlotte Hornets",
@@ -463,16 +372,14 @@
    "tv": []
   },
   {
-   "away": "LA Clippers",
-   "home": "Miami Heat",
-   "iso": "2026-12-19T00:00:00Z",
-   "tv": [
-    "prime"
-   ]
-  },
-  {
    "away": "New York Knicks",
    "home": "Washington Wizards",
+   "iso": "2026-12-19T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Toronto Raptors",
    "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
@@ -495,10 +402,12 @@
    "tv": []
   },
   {
-   "away": "Golden State Warriors",
-   "home": "Toronto Raptors",
-   "iso": "2026-12-19T00:30:00Z",
-   "tv": []
+   "away": "LA Clippers",
+   "home": "Miami Heat",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": [
+    "prime"
+   ]
   },
   {
    "away": "Houston Rockets",
@@ -887,14 +796,9 @@
  ],
  "prime": [
   {
-   "away": "Toronto Raptors",
-   "home": "Oklahoma City Thunder",
-   "iso": "2026-12-13T20:30:00Z"
-  },
-  {
    "away": "LA Clippers",
    "home": "Miami Heat",
-   "iso": "2026-12-19T00:00:00Z"
+   "iso": "2026-12-19T01:00:00Z"
   },
   {
    "away": "Houston Rockets",
@@ -1333,7 +1237,7 @@
    "tp": 32.3
   }
  ],
- "playersAsOf": "Stand 11.12. (nach den Spielen vom 10.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele (NBA-Cup-K.-o.-Spiele zählen nicht zur Statistik)",
+ "playersAsOf": "Stand 12.12. (nach den Spielen vom 10.12.; das Cup-Finale zählt nicht zur Statistik) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
   "resultsLabel": "Mo 7.12. / 11. Spieltag",
   "results": [
@@ -1411,6 +1315,10 @@
   "featured": 0,
   "news": [
    {
+    "tag": "EuroLeague",
+    "text": "Der FC Bayern verliert in der EuroLeague auch zu Hause gegen Paris (77:87) und kassiert damit die nächste Niederlage im europäischen Wettbewerb."
+   },
+   {
     "tag": "Europapokal",
     "text": "Unter der Woche siegen Ulm (91:73 gegen Manresa) sowie Rostock (93:81 in Riga), Chemnitz (82:78 in Klaipeda) und Frankfurt (92:85 in Siauliai); Bayern verliert in der EuroLeague 66:81 in Mailand."
    },
@@ -1441,10 +1349,6 @@
    {
     "tag": "Nachholspiel",
     "text": "Braunschweig gegen ALBA aus dem 3. Spieltag steigt am Mittwoch, 16.12., um 20 Uhr."
-   },
-   {
-    "tag": "Ausblick",
-    "text": "Der 12. Spieltag beginnt am Freitag, 18.12., mit Hamburg gegen Ludwigsburg."
    }
   ],
   "days": [
@@ -4618,7 +4522,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-11T18:01:50+01:00"
+  "updated": "2026-12-12T06:02:21+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4836,7 +4740,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-11T18:01:50+01:00",
+  "updated": "2026-12-12T06:02:21+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6423,7 +6327,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 11.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 12.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
