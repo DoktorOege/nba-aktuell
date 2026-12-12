@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:02:21+01:00",
+ "updated": "2026-12-12T18:01:23+01:00",
  "resultsLabel": "Fr 11.12. / NBA-Cup-Finale, Nacht auf Sa",
  "results": [
   {
@@ -69,6 +69,10 @@
   {
    "tag": "Verletzung",
    "text": "Portland muss am Samstag gegen Atlanta wohl auf Jrue Holiday und Damian Lillard verzichten; bei Miami ist Pelle Larsson nach einer Knöchelverletzung fraglich."
+  },
+  {
+   "tag": "Liga",
+   "text": "Magic Johnson weist Berichte zurück, wonach er eine Investorengruppe für ein mögliches Erweiterungsteam in Seattle zusammenstellt."
   }
  ],
  "days": [
@@ -728,6 +732,18 @@
    "tv": [
     "sky"
    ]
+  },
+  {
+   "away": "Oklahoma City Thunder",
+   "home": "Minnesota Timberwolves",
+   "iso": "2026-12-26T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Golden State Warriors",
+   "iso": "2026-12-26T03:30:00Z",
+   "tv": []
   },
   {
    "away": "Charlotte Hornets",
@@ -4522,7 +4538,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-12T06:02:21+01:00"
+  "updated": "2026-12-12T18:01:23+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4740,7 +4756,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-12T06:02:21+01:00",
+  "updated": "2026-12-12T18:01:23+01:00",
   "groups": [
    {
     "name": "Gruppe K",
