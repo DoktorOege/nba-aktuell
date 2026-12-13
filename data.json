@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:30:19+01:00",
+ "updated": "2026-12-13T18:00:59+01:00",
  "resultsLabel": "Sa 12.12. / Nacht auf So",
  "results": [
   {
@@ -377,14 +377,14 @@
    "tv": []
   },
   {
-   "away": "New York Knicks",
-   "home": "Washington Wizards",
+   "away": "Golden State Warriors",
+   "home": "Toronto Raptors",
    "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Golden State Warriors",
-   "home": "Toronto Raptors",
+   "away": "New York Knicks",
+   "home": "Washington Wizards",
    "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
@@ -407,18 +407,18 @@
    "tv": []
   },
   {
+   "away": "Houston Rockets",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
    "away": "LA Clippers",
    "home": "Miami Heat",
    "iso": "2026-12-19T01:00:00Z",
    "tv": [
     "prime"
    ]
-  },
-  {
-   "away": "Houston Rockets",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
   },
   {
    "away": "Phoenix Suns",
@@ -747,12 +747,54 @@
    "tv": []
   },
   {
+   "away": "Portland Trail Blazers",
+   "home": "Washington Wizards",
+   "iso": "2026-12-26T18:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Charlotte Hornets",
    "home": "Atlanta Hawks",
    "iso": "2026-12-26T20:30:00Z",
    "tv": [
     "sky"
    ]
+  },
+  {
+   "away": "Indiana Pacers",
+   "home": "Utah Jazz",
+   "iso": "2026-12-26T22:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "home": "Brooklyn Nets",
+   "iso": "2026-12-26T23:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Toronto Raptors",
+   "home": "Orlando Magic",
+   "iso": "2026-12-27T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Detroit Pistons",
+   "home": "Chicago Bulls",
+   "iso": "2026-12-27T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Phoenix Suns",
+   "home": "Dallas Mavericks",
+   "iso": "2026-12-27T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Memphis Grizzlies",
+   "home": "LA Clippers",
+   "iso": "2026-12-27T03:30:00Z",
+   "tv": []
   },
   {
    "away": "Oklahoma City Thunder",
@@ -4539,7 +4581,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-13T06:30:19+01:00"
+  "updated": "2026-12-13T18:00:59+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4757,7 +4799,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-13T06:30:19+01:00",
+  "updated": "2026-12-13T18:00:59+01:00",
   "groups": [
    {
     "name": "Gruppe K",
