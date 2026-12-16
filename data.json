@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:03:25+01:00",
+ "updated": "2026-12-16T07:59:07+01:00",
  "resultsLabel": "Di 15.12. / Nacht auf Mi",
  "results": [
   {
@@ -8,6 +8,13 @@
    "as": 117,
    "hs": 113,
    "note": "Victor Wembanyama 39 Pkt · James Harden 24 Pkt"
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Portland Trail Blazers",
+   "as": 120,
+   "hs": 111,
+   "note": "Nikola Jokić 30 Pkt · Deni Avdija 25 Pkt"
   }
  ],
  "featured": 0,
@@ -16,6 +23,11 @@
    "title": "Wembanyama entscheidet in Cleveland",
    "text": "Victor Wembanyama sammelt 39 Punkte und erzielt im Schlussviertel 15 der letzten 16 Spurs-Punkte – San Antonio gewinnt 117:113 und baut die Siegesserie auf fünf aus.",
    "game": 0
+  },
+  {
+   "title": "Jokić führt Denver in Portland",
+   "text": "Nikola Jokić erzielt 30 Punkte, DeMar DeRozan kommt von der Bank auf 17 – Denver gewinnt 120:111 und überholt die Trail Blazers, bei denen Deni Avdija 25 Punkte macht.",
+   "game": 1
   },
   {
    "title": "Cavaliers rutschen weiter ab",
@@ -31,6 +43,10 @@
   {
    "tag": "Cavaliers",
    "text": "Cleveland kassiert die vierte Niederlage in Serie und fällt mit 10-16 aus den Play-in-Rängen, James Harden kommt auf 24 Punkte."
+  },
+  {
+   "tag": "Nuggets",
+   "text": "Denver gewinnt 120:111 in Portland, Nikola Jokić verwandelt 11 Freiwürfe auf dem Weg zu 30 Punkten; die Blazers verlieren zum vierten Mal in Serie."
   },
   {
    "tag": "Trail Blazers",
@@ -876,19 +892,19 @@
    9
   ],
   [
-   "Portland Trail Blazers",
-   15,
-   10
-  ],
-  [
    "Dallas Mavericks",
    14,
    10
   ],
   [
    "Denver Nuggets",
-   13,
+   14,
    10
+  ],
+  [
+   "Portland Trail Blazers",
+   15,
+   11
   ],
   [
    "Golden State Warriors",
@@ -4473,7 +4489,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-16T06:03:25+01:00"
+  "updated": "2026-12-16T07:59:07+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4691,7 +4707,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-16T06:03:25+01:00",
+  "updated": "2026-12-16T07:59:07+01:00",
   "groups": [
    {
     "name": "Gruppe K",
