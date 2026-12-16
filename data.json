@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:59:07+01:00",
+ "updated": "2026-12-16T18:01:35+01:00",
  "resultsLabel": "Di 15.12. / Nacht auf Mi",
  "results": [
   {
@@ -737,12 +737,54 @@
    ]
   },
   {
+   "away": "Chicago Bulls",
+   "home": "Atlanta Hawks",
+   "iso": "2026-12-30T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Charlotte Hornets",
+   "iso": "2026-12-30T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Indiana Pacers",
+   "iso": "2026-12-30T00:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Miami Heat",
    "home": "Dallas Mavericks",
    "iso": "2026-12-30T01:00:00Z",
    "tv": [
     "sky"
    ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-30T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Milwaukee Bucks",
+   "home": "Oklahoma City Thunder",
+   "iso": "2026-12-30T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Portland Trail Blazers",
+   "iso": "2026-12-30T03:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "home": "Sacramento Kings",
+   "iso": "2026-12-30T03:00:00Z",
+   "tv": []
   },
   {
    "away": "Houston Rockets",
@@ -4489,7 +4531,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-16T07:59:07+01:00"
+  "updated": "2026-12-16T18:01:35+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4707,7 +4749,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-16T07:59:07+01:00",
+  "updated": "2026-12-16T18:01:35+01:00",
   "groups": [
    {
     "name": "Gruppe K",
