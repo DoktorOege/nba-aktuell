@@ -1,175 +1,71 @@
 {
- "updated": "2026-12-15T18:04:42+01:00",
- "resultsLabel": "Mo 14.12. / Nacht auf Di",
+ "updated": "2026-12-16T06:03:25+01:00",
+ "resultsLabel": "Di 15.12. / Nacht auf Mi",
  "results": [
   {
-   "away": "Toronto Raptors",
-   "home": "Charlotte Hornets",
-   "as": 99,
-   "hs": 110,
-   "note": "Scottie Barnes 29 Pkt · Brandon Miller 23 Pkt"
-  },
-  {
-   "away": "Brooklyn Nets",
-   "home": "Detroit Pistons",
-   "as": 108,
-   "hs": 106,
-   "note": "Julius Randle 25 Pkt · Daniss Jenkins 21 Pkt"
-  },
-  {
-   "away": "Philadelphia 76ers",
-   "home": "Orlando Magic",
-   "as": 101,
-   "hs": 133,
-   "note": "Joel Embiid 26 Pkt · Jalen Suggs 26 Pkt"
-  },
-  {
-   "away": "Washington Wizards",
-   "home": "Boston Celtics",
-   "as": 103,
-   "hs": 134,
-   "note": "Anthony Davis 25 Pkt · Baylor Scheierman 25 Pkt"
-  },
-  {
-   "away": "Miami Heat",
-   "home": "Chicago Bulls",
-   "as": 125,
-   "hs": 120,
-   "note": "Bam Adebayo 30 Pkt · Norman Powell 34 Pkt"
-  },
-  {
-   "away": "Milwaukee Bucks",
-   "home": "Dallas Mavericks",
-   "as": 104,
-   "hs": 119,
-   "note": "Ryan Rollins 24 Pkt · Cooper Flagg 35 Pkt"
-  },
-  {
-   "away": "Golden State Warriors",
-   "home": "Memphis Grizzlies",
-   "as": 129,
-   "hs": 135,
-   "note": "Stephen Curry 40 Pkt · Cedric Coward 44 Pkt"
-  },
-  {
-   "away": "New York Knicks",
-   "home": "Houston Rockets",
-   "as": 113,
-   "hs": 107,
-   "note": "Mikal Bridges 30 Pkt · Kevin Durant 27 Pkt"
-  },
-  {
-   "away": "Atlanta Hawks",
-   "home": "Phoenix Suns",
-   "as": 106,
-   "hs": 124,
-   "note": "Onyeka Okongwu 18 Pkt · Devin Booker 33 Pkt"
-  },
-  {
-   "away": "Minnesota Timberwolves",
-   "home": "Utah Jazz",
-   "as": 119,
-   "hs": 115,
-   "note": "LaMelo Ball 29 Pkt · Keyonte George 25 Pkt"
-  },
-  {
-   "away": "New Orleans Pelicans",
-   "home": "Los Angeles Lakers",
-   "as": 103,
-   "hs": 111,
-   "note": "Austin Reaves 31 Pkt · Zion Williamson 24 Pkt"
+   "away": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers",
+   "as": 117,
+   "hs": 113,
+   "note": "Victor Wembanyama 39 Pkt · James Harden 24 Pkt"
   }
  ],
- "featured": 6,
+ "featured": 0,
  "highlights": [
   {
-   "title": "Coward schlägt Curry im Duell",
-   "text": "Rookie Cedric Coward erzielt 44 Punkte beim 135:129 der Grizzlies gegen Golden State, Stephen Curry hält mit 40 Punkten dagegen.",
-   "game": 6
+   "title": "Wembanyama entscheidet in Cleveland",
+   "text": "Victor Wembanyama sammelt 39 Punkte und erzielt im Schlussviertel 15 der letzten 16 Spurs-Punkte – San Antonio gewinnt 117:113 und baut die Siegesserie auf fünf aus.",
+   "game": 0
   },
   {
-   "title": "Flagg mit 35 und 11 Assists",
-   "text": "Cooper Flagg führt Dallas zum 119:104 gegen Milwaukee – die Bucks verlieren zum 22. Mal.",
-   "game": 5
-  },
-  {
-   "title": "Celtics-Serie wächst auf sechs",
-   "text": "Boston überrollt Washington mit 134:103, Baylor Scheierman kommt auf 25 Punkte und 14 Rebounds.",
-   "game": 3
+   "title": "Cavaliers rutschen weiter ab",
+   "text": "Trotz 24 Punkten von James Harden verliert Cleveland zum vierten Mal hintereinander und steht nur noch bei 10-16.",
+   "game": 0
   }
  ],
  "news": [
   {
+   "tag": "Spurs",
+   "text": "Victor Wembanyama erzielt 39 Punkte, davon 15 der letzten 16 seines Teams, und dreht mit San Antonio das Spiel in Cleveland zum 117:113; die Spurs stehen bei 22-5."
+  },
+  {
+   "tag": "Cavaliers",
+   "text": "Cleveland kassiert die vierte Niederlage in Serie und fällt mit 10-16 aus den Play-in-Rängen, James Harden kommt auf 24 Punkte."
+  },
+  {
+   "tag": "Trail Blazers",
+   "text": "Das Fitness-to-Play-Gremium der Liga prüft bei Damian Lillard einen möglichen neuen Blutgerinnsel in der rechten Wade; Lillard selbst sagt, er sei gesund und wolle spielen."
+  },
+  {
    "tag": "Lakers",
-   "text": "Die Lakers drehen das Spiel gegen New Orleans und gewinnen 111:103, Austin Reaves erzielt 31 Punkte; Los Angeles steht bei 19-6 auf Rang zwei im Westen."
-  },
-  {
-   "tag": "Celtics",
-   "text": "Boston gewinnt zum sechsten Mal in Folge und übernimmt mit 18-8 die Spitze im Osten vor Miami und Philadelphia."
-  },
-  {
-   "tag": "Magic",
-   "text": "Orlando zerlegt die 76ers mit 133:101, Jalen Suggs gelingt mit 26 Punkten, 10 Rebounds und 7 Assists fast ein Triple-Double; Philadelphia verliert zum vierten Mal in Serie."
-  },
-  {
-   "tag": "Grizzlies",
-   "text": "Cedric Coward erzielt 44 Punkte gegen die Warriors und gewinnt das Scoring-Duell mit Stephen Curry (40), Memphis steht jetzt bei 18-9."
-  },
-  {
-   "tag": "Heat",
-   "text": "Giannis Antetokounmpo legt beim 125:120 in Chicago ein Triple-Double mit 28 Punkten, 13 Rebounds und 10 Assists auf."
+   "text": "Luka Dončić ist nach zwei Spielen Pause mit einer Wadenprellung für das Auswärtsspiel in Minnesota als fraglich gemeldet."
   },
   {
    "tag": "Knicks",
-   "text": "New York gewinnt 113:107 in Houston, Mikal Bridges trifft für 30 Punkte; die Rockets verlieren zum zweiten Mal hintereinander."
+   "text": "New York sucht per Trade Verstärkung auf Center und Guard, genannt werden unter anderem Jalen Smith (Bulls), Brook Lopez und Kris Dunn (Clippers) sowie Yves Missi (Pelicans)."
   },
   {
-   "tag": "Timberwolves",
-   "text": "LaMelo Ball meldet sich mit 29 Punkten zurück und führt Minnesota zum 119:115 in Utah."
+   "tag": "Pelicans",
+   "text": "Laut ClutchPoints haben auch Herbert Jones und Yves Missi um einen Wechsel gebeten, Jones gilt ligaweit als nächster Trade-Kandidat in New Orleans."
   },
   {
-   "tag": "Lakers",
-   "text": "Luka Dončić fehlt mit einer Wadenprellung, will aber zur anstehenden Auswärtsreise zurückkehren."
-  },
-  {
-   "tag": "Warriors",
-   "text": "Draymond Green spielt nach einer Injektion trotz Schulterschmerzen weiter, Charles Bassey füllt die Lücken unter dem Korb."
+   "tag": "Suns",
+   "text": "Devin Booker reagiert gelassen auf Trade-Spekulationen: Sein Ziel sei der Titel, über seinen Vertrag mache er sich keine Gedanken."
   },
   {
    "tag": "Verletzungen",
-   "text": "Jalen Johnson (Hawks) und Franz Wagner (Magic) laborieren an Knöchelverstauchungen, bei Boston fehlt Jaylen Brown mit Oberschenkelproblemen."
+   "text": "CJ McCollum (Hawks) trainiert wieder mit Ball und wird in 10 bis 14 Tagen neu bewertet; Collin Gillespie (Suns) fehlt mit einer Knöchelverstauchung in Detroit."
   },
   {
    "tag": "Gerüchte",
-   "text": "Rund um Anthony Davis nehmen die Trade-Gespräche vor der Deadline im Februar Fahrt auf, auch Boston wird als Interessent genannt."
+   "text": "Die Lakers suchen weiter einen Center und sollen sich für Jalen Smith, Daniel Gafford und Day'Ron Sharpe interessieren."
   },
   {
-   "tag": "All-Star",
-   "text": "Die Liga bestätigt für das All-Star-Spiel 2027 erneut das Format mit drei Teams im Round-Robin; beim Rookie-Event gibt es statt Mini-Turnier wieder ein einzelnes Spiel."
+   "tag": "Celtics",
+   "text": "Boston hat sechs Siege in Folge und führt den Osten mit 18-8 vor Miami (17-8) und Philadelphia (18-9) an."
   }
  ],
  "days": [
-  {
-   "label": "Di 15.12. – Nacht auf Mittwoch",
-   "games": [
-    {
-     "away": "San Antonio Spurs",
-     "home": "Cleveland Cavaliers",
-     "time": "02:00",
-     "iso": "2026-12-16T01:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Denver Nuggets",
-     "home": "Portland Trail Blazers",
-     "time": "05:00",
-     "iso": "2026-12-16T04:00:00Z",
-     "tv": [
-      "sky"
-     ]
-    }
-   ]
-  },
   {
    "label": "Mi 16.12. – Nacht auf Donnerstag",
    "games": [
@@ -265,27 +161,35 @@
      "tv": []
     }
    ]
+  },
+  {
+   "label": "Do 17.12. – Nacht auf Freitag",
+   "games": [
+    {
+     "away": "Portland Trail Blazers",
+     "home": "Indiana Pacers",
+     "time": "01:00",
+     "iso": "2026-12-18T00:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Dallas Mavericks",
+     "home": "Philadelphia 76ers",
+     "time": "01:00",
+     "iso": "2026-12-18T00:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Atlanta Hawks",
+     "home": "Denver Nuggets",
+     "time": "03:00",
+     "iso": "2026-12-18T02:00:00Z",
+     "tv": []
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "Portland Trail Blazers",
-   "home": "Indiana Pacers",
-   "iso": "2026-12-18T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Dallas Mavericks",
-   "home": "Philadelphia 76ers",
-   "iso": "2026-12-18T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Atlanta Hawks",
-   "home": "Denver Nuggets",
-   "iso": "2026-12-18T02:00:00Z",
-   "tv": []
-  },
   {
    "away": "Oklahoma City Thunder",
    "home": "Charlotte Hornets",
@@ -293,14 +197,14 @@
    "tv": []
   },
   {
-   "away": "New York Knicks",
-   "home": "Washington Wizards",
+   "away": "Golden State Warriors",
+   "home": "Toronto Raptors",
    "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Golden State Warriors",
-   "home": "Toronto Raptors",
+   "away": "New York Knicks",
+   "home": "Washington Wizards",
    "iso": "2026-12-19T00:00:00Z",
    "tv": []
   },
@@ -323,18 +227,18 @@
    "tv": []
   },
   {
+   "away": "Houston Rockets",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-19T01:00:00Z",
+   "tv": []
+  },
+  {
    "away": "LA Clippers",
    "home": "Miami Heat",
    "iso": "2026-12-19T01:00:00Z",
    "tv": [
     "prime"
    ]
-  },
-  {
-   "away": "Houston Rockets",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-19T01:00:00Z",
-   "tv": []
   },
   {
    "away": "Phoenix Suns",
@@ -910,11 +814,6 @@
    15
   ],
   [
-   "Cleveland Cavaliers",
-   10,
-   15
-  ],
-  [
    "Chicago Bulls",
    10,
    15
@@ -923,6 +822,11 @@
    "Indiana Pacers",
    10,
    15
+  ],
+  [
+   "Cleveland Cavaliers",
+   10,
+   16
   ],
   [
    "Brooklyn Nets",
@@ -948,7 +852,7 @@
  "west": [
   [
    "San Antonio Spurs",
-   21,
+   22,
    5
   ],
   [
@@ -4569,7 +4473,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-15T18:04:42+01:00"
+  "updated": "2026-12-16T06:03:25+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4787,7 +4691,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-15T18:04:42+01:00",
+  "updated": "2026-12-16T06:03:25+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6374,7 +6278,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 15.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 16.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Atlanta Hawks": [
