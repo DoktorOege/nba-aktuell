@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:04:06+01:00",
+ "updated": "2026-12-17T18:02:17+01:00",
  "resultsLabel": "Mi 16.12. / Nacht auf Do",
  "results": [
   {
@@ -122,6 +122,26 @@
    "text": "Mit dem Gordon-Deal rutscht Denver unter die zweite Gehaltsschwelle (Second Apron) und senkt die erwartete Luxussteuer deutlich."
   },
   {
+   "tag": "Liga",
+   "text": "Die NBA bestraft Nikola Jokić und Ja Morant nach ihrer Auseinandersetzung während eines Spiels mit jeweils 25.000 Dollar."
+  },
+  {
+   "tag": "Celtics",
+   "text": "Boston verlängert den Vertrag von Präsident Brad Stevens, das Team lobt seine Rolle beim jüngsten Erfolg."
+  },
+  {
+   "tag": "Verletzung",
+   "text": "Tyrese Haliburton wird nach seinem frühen Ausscheiden wegen Problemen am Oberschenkel per MRT untersucht."
+  },
+  {
+   "tag": "Bulls",
+   "text": "Rookie Caleb Wilson darf nach seiner Handverletzung wieder mit Kontakt trainieren, ein Comeback ist aber noch Wochen entfernt."
+  },
+  {
+   "tag": "G League",
+   "text": "Haywood Highsmith und Monte Morris unterschreiben G-League-Verträge, um sich für eine Rückkehr in die NBA zu empfehlen."
+  },
+  {
    "tag": "Lakers",
    "text": "Luka Dončić legt 40 Punkte beim 117:113 in Minnesota auf; die Lakers festigen Platz zwei im Westen."
   },
@@ -138,20 +158,8 @@
    "text": "New York gewinnt knapp 114:113 in New Orleans, Jalen Brunson erzielt 25 Punkte, Zion Williamson 28 für die Pelicans."
   },
   {
-   "tag": "Pistons",
-   "text": "Center Jalen Duren kehrt nach Oberschenkel- und Knöchelverletzung erstmals seit Ende Oktober zurück, Detroit verliert aber gegen Phoenix."
-  },
-  {
-   "tag": "Mavericks",
-   "text": "P.J. Washington fällt mit einer Fingerverstauchung mindestens eine Woche aus; die Verletzung zog er sich bei der Rangelei mit Ryan Rollins zu."
-  },
-  {
    "tag": "Gerüchte",
    "text": "Toronto und Portland sollen Interesse an Hornets-Big-Man Naz Reid haben, auch Sacramento und Denver wurden mit ihm in Verbindung gebracht."
-  },
-  {
-   "tag": "Clippers",
-   "text": "Die Clippers nehmen verstärkt Anrufe zu ihren Veteranen mit auslaufenden Verträgen entgegen; auch Brook Lopez gilt als begehrt."
   }
  ],
  "days": [
@@ -4543,7 +4551,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-17T06:04:06+01:00"
+  "updated": "2026-12-17T18:02:17+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4761,7 +4769,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-17T06:04:06+01:00",
+  "updated": "2026-12-17T18:02:17+01:00",
   "groups": [
    {
     "name": "Gruppe K",
