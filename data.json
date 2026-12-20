@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:03:30+01:00",
+ "updated": "2026-12-20T18:01:29+01:00",
  "resultsLabel": "Sa 19.12. / Nacht auf So",
  "results": [
   {
@@ -271,12 +271,6 @@
    ]
   },
   {
-   "away": "Detroit Pistons",
-   "home": "Atlanta Hawks",
-   "iso": "2026-12-24T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Charlotte Hornets",
    "home": "Orlando Magic",
    "iso": "2026-12-24T00:00:00Z",
@@ -287,6 +281,27 @@
    "home": "Washington Wizards",
    "iso": "2026-12-24T00:00:00Z",
    "tv": []
+  },
+  {
+   "away": "Detroit Pistons",
+   "home": "Atlanta Hawks",
+   "iso": "2026-12-24T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "Miami Heat",
+   "iso": "2026-12-24T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Houston Rockets",
+   "home": "Philadelphia 76ers",
+   "iso": "2026-12-24T00:30:00Z",
+   "tv": [
+    "prime"
+   ],
+   "prime": true
   },
   {
    "away": "Portland Trail Blazers",
@@ -301,30 +316,9 @@
    "tv": []
   },
   {
-   "away": "Chicago Bulls",
-   "home": "Miami Heat",
-   "iso": "2026-12-24T00:30:00Z",
-   "tv": []
-  },
-  {
    "away": "Utah Jazz",
    "home": "New York Knicks",
    "iso": "2026-12-24T00:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Houston Rockets",
-   "home": "Philadelphia 76ers",
-   "iso": "2026-12-24T00:30:00Z",
-   "tv": [
-    "prime"
-   ],
-   "prime": true
-  },
-  {
-   "away": "Toronto Raptors",
-   "home": "Memphis Grizzlies",
-   "iso": "2026-12-24T01:00:00Z",
    "tv": []
   },
   {
@@ -340,9 +334,21 @@
    "tv": []
   },
   {
+   "away": "Toronto Raptors",
+   "home": "Memphis Grizzlies",
+   "iso": "2026-12-24T01:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Indiana Pacers",
    "home": "Phoenix Suns",
    "iso": "2026-12-24T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Sacramento Kings",
+   "iso": "2026-12-24T03:00:00Z",
    "tv": []
   },
   {
@@ -353,12 +359,6 @@
     "prime"
    ],
    "prime": true
-  },
-  {
-   "away": "Dallas Mavericks",
-   "home": "Sacramento Kings",
-   "iso": "2026-12-24T03:00:00Z",
-   "tv": []
   },
   {
    "away": "Golden State Warriors",
@@ -462,8 +462,8 @@
    "prime": true
   },
   {
-   "away": "Washington Wizards",
-   "home": "Cleveland Cavaliers",
+   "away": "Brooklyn Nets",
+   "home": "New York Knicks",
    "iso": "2026-12-27T23:00:00Z",
    "tv": []
   },
@@ -474,12 +474,6 @@
    "tv": [
     "sky"
    ]
-  },
-  {
-   "away": "Brooklyn Nets",
-   "home": "New York Knicks",
-   "iso": "2026-12-27T23:00:00Z",
-   "tv": []
   },
   {
    "away": "Milwaukee Bucks",
@@ -494,14 +488,20 @@
    "tv": []
   },
   {
-   "away": "Portland Trail Blazers",
-   "home": "Detroit Pistons",
-   "iso": "2026-12-28T00:00:00Z",
+   "away": "Washington Wizards",
+   "home": "Cleveland Cavaliers",
+   "iso": "2026-12-27T23:00:00Z",
    "tv": []
   },
   {
    "away": "Atlanta Hawks",
    "home": "San Antonio Spurs",
+   "iso": "2026-12-28T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Detroit Pistons",
    "iso": "2026-12-28T00:00:00Z",
    "tv": []
   },
@@ -518,14 +518,14 @@
    "tv": []
   },
   {
-   "away": "Philadelphia 76ers",
-   "home": "LA Clippers",
+   "away": "Memphis Grizzlies",
+   "home": "Los Angeles Lakers",
    "iso": "2026-12-28T02:00:00Z",
    "tv": []
   },
   {
-   "away": "Memphis Grizzlies",
-   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "home": "LA Clippers",
    "iso": "2026-12-28T02:00:00Z",
    "tv": []
   },
@@ -564,14 +564,14 @@
    "tv": []
   },
   {
-   "away": "Orlando Magic",
-   "home": "Charlotte Hornets",
+   "away": "LA Clippers",
+   "home": "Indiana Pacers",
    "iso": "2026-12-30T00:00:00Z",
    "tv": []
   },
   {
-   "away": "LA Clippers",
-   "home": "Indiana Pacers",
+   "away": "Orlando Magic",
+   "home": "Charlotte Hornets",
    "iso": "2026-12-30T00:00:00Z",
    "tv": []
   },
@@ -584,14 +584,14 @@
    ]
   },
   {
-   "away": "San Antonio Spurs",
-   "home": "Memphis Grizzlies",
+   "away": "Milwaukee Bucks",
+   "home": "Oklahoma City Thunder",
    "iso": "2026-12-30T01:00:00Z",
    "tv": []
   },
   {
-   "away": "Milwaukee Bucks",
-   "home": "Oklahoma City Thunder",
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
    "iso": "2026-12-30T01:00:00Z",
    "tv": []
   },
@@ -634,14 +634,14 @@
    "tv": []
   },
   {
-   "away": "Philadelphia 76ers",
-   "home": "Phoenix Suns",
+   "away": "New York Knicks",
+   "home": "Utah Jazz",
    "iso": "2026-12-31T02:00:00Z",
    "tv": []
   },
   {
-   "away": "New York Knicks",
-   "home": "Utah Jazz",
+   "away": "Philadelphia 76ers",
+   "home": "Phoenix Suns",
    "iso": "2026-12-31T02:00:00Z",
    "tv": []
   },
@@ -658,14 +658,14 @@
    "tv": []
   },
   {
-   "away": "Milwaukee Bucks",
-   "home": "Atlanta Hawks",
+   "away": "LA Clippers",
+   "home": "Cleveland Cavaliers",
    "iso": "2026-12-31T20:00:00Z",
    "tv": []
   },
   {
-   "away": "LA Clippers",
-   "home": "Cleveland Cavaliers",
+   "away": "Milwaukee Bucks",
+   "home": "Atlanta Hawks",
    "iso": "2026-12-31T20:00:00Z",
    "tv": []
   },
@@ -715,14 +715,14 @@
    "tv": []
   },
   {
-   "away": "Orlando Magic",
-   "home": "Detroit Pistons",
+   "away": "LA Clippers",
+   "home": "Toronto Raptors",
    "iso": "2027-01-02T00:30:00Z",
    "tv": []
   },
   {
-   "away": "LA Clippers",
-   "home": "Toronto Raptors",
+   "away": "Orlando Magic",
+   "home": "Detroit Pistons",
    "iso": "2027-01-02T00:30:00Z",
    "tv": []
   },
@@ -742,6 +742,66 @@
    "away": "Boston Celtics",
    "home": "Utah Jazz",
    "iso": "2027-01-02T02:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Charlotte Hornets",
+   "iso": "2027-01-02T18:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Denver Nuggets",
+   "iso": "2027-01-02T22:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Miami Heat",
+   "home": "New Orleans Pelicans",
+   "iso": "2027-01-03T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "home": "Indiana Pacers",
+   "iso": "2027-01-03T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Atlanta Hawks",
+   "iso": "2027-01-03T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Chicago Bulls",
+   "iso": "2027-01-03T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Oklahoma City Thunder",
+   "iso": "2027-01-03T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Golden State Warriors",
+   "iso": "2027-01-03T01:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "Phoenix Suns",
+   "iso": "2027-01-03T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Boston Celtics",
+   "home": "Portland Trail Blazers",
+   "iso": "2027-01-03T03:00:00Z",
    "tv": []
   }
  ],
@@ -1185,8 +1245,36 @@
  ],
  "playersAsOf": "Stand 19.12. (Basketball-Reference, Werte nach den Spielen vom 18.12.) · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "Sa 19.12. / 12. Spieltag",
+  "resultsLabel": "So 20.12. / 12. Spieltag",
   "results": [
+   {
+    "away": "Rasta Vechta",
+    "home": "ALBA Berlin",
+    "as": 67,
+    "hs": 80,
+    "note": "12. Spieltag · So 20.12."
+   },
+   {
+    "away": "FC Bayern München",
+    "home": "Science City Jena",
+    "as": 97,
+    "hs": 65,
+    "note": "12. Spieltag · So 20.12."
+   },
+   {
+    "away": "Rostock Seawolves",
+    "home": "Gladiators Trier",
+    "as": 94,
+    "hs": 73,
+    "note": "12. Spieltag · So 20.12."
+   },
+   {
+    "away": "Skyliners Frankfurt",
+    "home": "Telekom Baskets Bonn",
+    "as": 86,
+    "hs": 90,
+    "note": "12. Spieltag · So 20.12. (n.V.)"
+   },
    {
     "away": "Phoenix Hagen",
     "home": "Bamberg Baskets",
@@ -1228,69 +1316,37 @@
     "as": 105,
     "hs": 84,
     "note": "11. Spieltag · Mo 7.12."
-   },
-   {
-    "away": "Telekom Baskets Bonn",
-    "home": "FC Bayern München",
-    "as": 72,
-    "hs": 78,
-    "note": "11. Spieltag · So 6.12."
-   },
-   {
-    "away": "Skyliners Frankfurt",
-    "home": "Löwen Braunschweig",
-    "as": 100,
-    "hs": 87,
-    "note": "11. Spieltag · So 6.12."
-   },
-   {
-    "away": "Science City Jena",
-    "home": "Phoenix Hagen",
-    "as": 74,
-    "hs": 76,
-    "note": "11. Spieltag · So 6.12."
-   },
-   {
-    "away": "Gladiators Trier",
-    "home": "EWE Baskets Oldenburg",
-    "as": 101,
-    "hs": 77,
-    "note": "11. Spieltag · So 6.12."
    }
   ],
-  "featured": 1,
+  "featured": 0,
   "news": [
    {
     "tag": "12. Spieltag",
-    "text": "Am Samstag gewinnen Chemnitz (92:73 gegen Oldenburg), Bamberg (98:84 gegen Hagen) und der MBC (98:95 in Würzburg)."
+    "text": "Am Sonntag siegen Bayern (97:65 in Jena), Rostock (94:73 in Trier), Bonn (90:86 n.V. gegen Frankfurt) und ALBA (80:67 gegen Vechta)."
    },
    {
     "tag": "Tabelle",
-    "text": "Bamberg, ALBA und der MBC stehen nach dem Samstag alle bei 7:5 Siegen auf den Rängen sieben bis neun."
+    "text": "Rostock festigt mit 9:3 Siegen Platz zwei hinter den Bayern, Trier fällt nach der Heimniederlage auf Rang drei."
    },
    {
-    "tag": "Oldenburg",
-    "text": "Die EWE Baskets kassieren die achte Saisonniederlage und rutschen mit 4:8 Siegen auf Platz 15."
+    "tag": "Jena",
+    "text": "Science City Jena kassiert die zehnte Saisonniederlage und bleibt Schlusslicht."
    },
    {
-    "tag": "Sonntag",
-    "text": "Heute: Bonn gegen Frankfurt, Trier gegen Rostock und Jena gegen Bayern (je 15 Uhr), ALBA gegen Vechta (16:30) und Braunschweig gegen Ulm (18 Uhr)."
+    "tag": "Heute Abend",
+    "text": "Zum Abschluss des 12. Spieltags empfängt Braunschweig um 18 Uhr ratiopharm Ulm."
    },
    {
     "tag": "Weihnachten",
     "text": "Der 13. Spieltag folgt am 26. und 27. Dezember, unter anderem mit Hagen gegen Bayern und Hamburg gegen ALBA."
    },
    {
-    "tag": "Hamburg",
-    "text": "Für die Veolia Towers ist es die achte Saisonniederlage, Hamburg rutscht mit 4:8 Siegen auf Platz 15 ab."
+    "tag": "Samstag",
+    "text": "Am Samstag hatten Chemnitz (92:73 gegen Oldenburg), Bamberg (98:84 gegen Hagen) und der MBC (98:95 in Würzburg) gewonnen."
    },
    {
     "tag": "Nachholspiel",
-    "text": "ALBA Berlin gewinnt das Nachholspiel in Braunschweig mit 103:88 und schiebt sich in der Tabelle auf Platz sieben (7:5)."
-   },
-   {
-    "tag": "EuroLeague",
-    "text": "Der FC Bayern verliert in der EuroLeague auch zu Hause gegen Paris (77:87) und kassiert damit die nächste Niederlage im europäischen Wettbewerb."
+    "text": "ALBA Berlin hatte zuvor das Nachholspiel in Braunschweig mit 103:88 gewonnen."
    }
   ],
   "days": [
@@ -1304,7 +1360,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "as": 86,
+      "hs": 90,
+      "status": "final"
      },
      {
       "away": "Rostock Seawolves",
@@ -1313,7 +1372,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "as": 94,
+      "hs": 73,
+      "status": "final"
      },
      {
       "away": "FC Bayern München",
@@ -1322,7 +1384,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "as": 97,
+      "hs": 65,
+      "status": "final"
      },
      {
       "away": "Rasta Vechta",
@@ -1331,7 +1396,10 @@
       "time": "16:30",
       "tv": [
        "dyn"
-      ]
+      ],
+      "as": 67,
+      "hs": 80,
+      "status": "final"
      },
      {
       "away": "ratiopharm Ulm",
@@ -1499,21 +1567,27 @@
   "table": [
    [
     "FC Bayern München",
-    10,
+    11,
     1,
-    254
+    286
+   ],
+   [
+    "Rostock Seawolves",
+    9,
+    3,
+    111
    ],
    [
     "Gladiators Trier",
     8,
-    2,
-    111
-   ],
-   [
-    "Rostock Seawolves",
-    8,
     3,
     90
+   ],
+   [
+    "Telekom Baskets Bonn",
+    8,
+    4,
+    73
    ],
    [
     "MHP Riesen Ludwigsburg",
@@ -1522,16 +1596,16 @@
     39
    ],
    [
-    "Skyliners Frankfurt",
-    7,
-    3,
-    41
+    "ALBA Berlin",
+    8,
+    5,
+    31
    ],
    [
-    "Telekom Baskets Bonn",
+    "Skyliners Frankfurt",
     7,
     4,
-    69
+    37
    ],
    [
     "Bamberg Baskets",
@@ -1540,28 +1614,22 @@
     37
    ],
    [
-    "ALBA Berlin",
-    7,
-    5,
-    18
-   ],
-   [
     "Mitteldeutscher BC",
     7,
     5,
     8
    ],
    [
-    "Rasta Vechta",
-    5,
-    6,
-    -35
-   ],
-   [
     "Chemnitz 99ers",
     5,
     7,
     40
+   ],
+   [
+    "Rasta Vechta",
+    5,
+    7,
+    -48
    ],
    [
     "ratiopharm Ulm",
@@ -1602,30 +1670,30 @@
    [
     "Science City Jena",
     2,
-    9,
-    -126
+    10,
+    -158
    ]
   ],
   "highlights": [
    {
-    "title": "MBC gewinnt Krimi in Würzburg",
-    "text": "Der Mitteldeutsche BC setzt sich 98:95 bei den Würzburg Baskets durch und klettert auf 7:5 Siege.",
+    "title": "Bayern deklassiert Jena",
+    "text": "Der Tabellenführer gewinnt 97:65 in Jena und steht bei 11:1 Siegen.",
     "game": 1
    },
    {
-    "title": "Chemnitz deklassiert Oldenburg",
-    "text": "Die Niners gewinnen 92:73 gegen die EWE Baskets und verbessern sich auf 5:7 Siege.",
+    "title": "Rostock siegt deutlich in Trier",
+    "text": "Die Seawolves gewinnen das Spitzenspiel 94:73 und sind mit 9:3 Siegen erster Verfolger der Bayern.",
     "game": 2
    },
    {
-    "title": "Bamberg schlägt Hagen",
-    "text": "Die Bamberg Baskets gewinnen 98:84 gegen Phoenix Hagen und stehen nun bei 7:5 Siegen.",
-    "game": 0
+    "title": "Bonn gewinnt nach Verlängerung",
+    "text": "Die Telekom Baskets setzen sich 90:86 nach Overtime gegen Frankfurt durch und rücken auf Platz vier.",
+    "game": 3
    },
    {
-    "title": "Ludwigsburg siegt klar in Hamburg",
-    "text": "Die MHP Riesen gewinnen zum Auftakt des 12. Spieltags 87:72 bei den Towers und verbessern sich auf 8:4 Siege.",
-    "game": 3
+    "title": "ALBA schlägt Vechta",
+    "text": "Berlin gewinnt 80:67 gegen Rasta und klettert mit 8:5 Siegen auf Rang sechs.",
+    "game": 0
    }
   ],
   "players": [
@@ -4418,7 +4486,7 @@
    ]
   },
   "rostersAsOf": "Stand 30.11. (nach 10. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-20T06:03:30+01:00"
+  "updated": "2026-12-20T18:01:29+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4636,7 +4704,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-20T06:03:30+01:00",
+  "updated": "2026-12-20T18:01:29+01:00",
   "groups": [
    {
     "name": "Gruppe K",
