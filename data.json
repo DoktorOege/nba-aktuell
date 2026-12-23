@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:05:27+01:00",
+ "updated": "2026-12-23T18:04:12+01:00",
  "resultsLabel": "Di 22.12. / Nacht auf Mi",
  "results": [
   {
@@ -44,8 +44,20 @@
  ],
  "news": [
   {
+   "tag": "Timberwolves",
+   "text": "Anthony Edwards peilt nach seinem Knie-Eingriff Ende Oktober eine Rückkehr in drei bis vier Wochen an – also etwa Mitte bis Ende Januar."
+  },
+  {
+   "tag": "Knicks",
+   "text": "New York (15-14) ist laut Berichten offen für einen Trade von Mikal Bridges, Josh Hart oder OG Anunoby; unantastbar sind nur Jalen Brunson und Karl-Anthony Towns."
+  },
+  {
    "tag": "Bucks",
    "text": "Milwaukee hat General Manager Jon Horst nach der Strafe im Fall Gary Trent Jr. entlassen; bis zu einer Neubesetzung entscheidet ein Gremium aus Front-Office und Trainer Taylor Jenkins."
+  },
+  {
+   "tag": "Thunder",
+   "text": "Bitterer Ausfall für OKC: Ajay Mitchell hat sich Kreuz- und Innenband gerissen und fällt für den Rest der Saison aus."
   },
   {
    "tag": "Expansion",
@@ -54,14 +66,6 @@
   {
    "tag": "Hall of Fame",
    "text": "Derrick Rose, Diana Taurasi, Rick Carlisle und der deutsche Ex-Profi Detlef Schrempf stehen erstmals auf der Kandidatenliste für die Hall of Fame 2027."
-  },
-  {
-   "tag": "Pistons",
-   "text": "Detroit gewinnt mit 127:117 in Oklahoma City, Duncan Robinson trifft 22 Punkte – 31 Zähler von Shai Gilgeous-Alexander reichen dem Thunder nicht."
-  },
-  {
-   "tag": "Raptors",
-   "text": "Immanuel Quickley erzielt 40 Punkte, trotzdem verliert Toronto 102:109 in Washington; AJ Dybantsa ist mit 23 Punkten bester Wizards-Werfer."
   },
   {
    "tag": "Mavericks",
@@ -4713,7 +4717,7 @@
    ]
   },
   "rostersAsOf": "Stand 21.12. (nach dem 12. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-23T07:05:27+01:00"
+  "updated": "2026-12-23T18:04:12+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4947,7 +4951,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-23T07:05:27+01:00",
+  "updated": "2026-12-23T18:04:12+01:00",
   "groups": [
    {
     "name": "Gruppe K",
