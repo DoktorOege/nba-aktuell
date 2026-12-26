@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:07:27+01:00",
+ "updated": "2026-12-26T18:01:53+01:00",
  "resultsLabel": "Fr 25.12. / Christmas Day",
  "results": [
   {
@@ -93,6 +93,10 @@
   {
    "tag": "Weihnachten",
    "text": "Zum Abschluss des Weihnachtstags gewinnt Denver 116:108 in San Francisco, Jamal Murray erzielt 27 Punkte, Nikola Jokić verteilt 14 Assists."
+  },
+  {
+   "tag": "Spurs",
+   "text": "San Antonio muss vorerst ohne De'Aaron Fox und Keldon Johnson auskommen, beide fehlen verletzt."
   },
   {
    "tag": "Nuggets",
@@ -1022,41 +1026,41 @@
   {
    "name": "Victor Wembanyama",
    "team": "San Antonio Spurs",
-   "gp": 29,
-   "min": 31.8,
-   "pts": 31.6,
+   "gp": 30,
+   "min": 31.9,
+   "pts": 31.9,
    "reb": 12.7,
-   "ast": 3.0,
-   "stl": 1.3,
-   "blk": 3.7,
-   "fg": 52.6,
+   "ast": 2.9,
+   "stl": 1.4,
+   "blk": 3.6,
+   "fg": 52.2,
    "tp": 33.5
   },
   {
    "name": "Shai Gilgeous-Alexander",
    "team": "Oklahoma City Thunder",
-   "gp": 29,
-   "min": 34.4,
-   "pts": 30.5,
+   "gp": 30,
+   "min": 34.5,
+   "pts": 30.7,
    "reb": 4.1,
-   "ast": 5.1,
+   "ast": 5.2,
    "stl": 1.0,
-   "blk": 0.9,
-   "fg": 45.8,
-   "tp": 36.2
+   "blk": 1.0,
+   "fg": 46.4,
+   "tp": 36.3
   },
   {
    "name": "Stephen Curry",
    "team": "Golden State Warriors",
-   "gp": 17,
-   "min": 28.2,
-   "pts": 29.1,
+   "gp": 18,
+   "min": 28.3,
+   "pts": 28.7,
    "reb": 3.9,
-   "ast": 4.1,
+   "ast": 3.9,
    "stl": 0.8,
-   "blk": 0.2,
-   "fg": 50.9,
-   "tp": 46.6
+   "blk": 0.3,
+   "fg": 50.7,
+   "tp": 46.2
   },
   {
    "name": "Scottie Barnes",
@@ -1074,28 +1078,28 @@
   {
    "name": "Jayson Tatum",
    "team": "Boston Celtics",
-   "gp": 27,
-   "min": 35.3,
-   "pts": 27.7,
-   "reb": 7.1,
-   "ast": 6.8,
-   "stl": 1.0,
-   "blk": 0.6,
-   "fg": 42.9,
-   "tp": 35.3
+   "gp": 28,
+   "min": 35.1,
+   "pts": 27.8,
+   "reb": 7.0,
+   "ast": 6.9,
+   "stl": 1.1,
+   "blk": 0.7,
+   "fg": 43.3,
+   "tp": 35.7
   },
   {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "gp": 28,
-   "min": 32.0,
-   "pts": 27.4,
-   "reb": 12.6,
-   "ast": 5.3,
+   "gp": 29,
+   "min": 31.8,
+   "pts": 27.2,
+   "reb": 12.4,
+   "ast": 5.1,
    "stl": 1.0,
-   "blk": 1.4,
-   "fg": 60.1,
-   "tp": 28.1
+   "blk": 1.3,
+   "fg": 59.7,
+   "tp": 30.0
   },
   {
    "name": "Cooper Flagg",
@@ -1126,41 +1130,41 @@
   {
    "name": "Jamal Murray",
    "team": "Denver Nuggets",
-   "gp": 27,
-   "min": 35.7,
+   "gp": 28,
+   "min": 35.8,
    "pts": 26.1,
    "reb": 4.5,
    "ast": 5.6,
    "stl": 1.3,
    "blk": 1.0,
-   "fg": 50.6,
-   "tp": 44.4
+   "fg": 50.0,
+   "tp": 43.8
   },
   {
    "name": "Jalen Brunson",
    "team": "New York Knicks",
-   "gp": 29,
-   "min": 35.3,
-   "pts": 25.5,
-   "reb": 2.8,
-   "ast": 6.1,
+   "gp": 30,
+   "min": 35.4,
+   "pts": 25.7,
+   "reb": 3.0,
+   "ast": 6.0,
    "stl": 0.8,
    "blk": 0.3,
    "fg": 42.9,
-   "tp": 35.4
+   "tp": 35.0
   },
   {
    "name": "Austin Reaves",
    "team": "Los Angeles Lakers",
-   "gp": 24,
-   "min": 36.0,
+   "gp": 25,
+   "min": 35.9,
    "pts": 25.1,
-   "reb": 4.0,
+   "reb": 4.1,
    "ast": 5.2,
    "stl": 1.0,
-   "blk": 0.3,
-   "fg": 47.4,
-   "tp": 36.6
+   "blk": 0.2,
+   "fg": 47.0,
+   "tp": 36.1
   },
   {
    "name": "Donovan Mitchell",
@@ -1230,15 +1234,15 @@
   {
    "name": "Tyrese Maxey",
    "team": "Philadelphia 76ers",
-   "gp": 29,
+   "gp": 30,
    "min": 35.0,
-   "pts": 24.0,
+   "pts": 24.2,
    "reb": 3.3,
-   "ast": 5.1,
+   "ast": 5.0,
    "stl": 1.1,
    "blk": 0.6,
-   "fg": 45.7,
-   "tp": 30.9
+   "fg": 45.8,
+   "tp": 30.8
   },
   {
    "name": "Deni Avdija",
@@ -1256,21 +1260,35 @@
   {
    "name": "Nikola Jokić",
    "team": "Denver Nuggets",
-   "gp": 28,
+   "gp": 29,
    "min": 35.9,
-   "pts": 23.3,
-   "reb": 10.0,
-   "ast": 8.9,
-   "stl": 1.5,
+   "pts": 23.2,
+   "reb": 10.1,
+   "ast": 9.1,
+   "stl": 1.6,
    "blk": 0.8,
-   "fg": 52.9,
-   "tp": 33.3
+   "fg": 53.1,
+   "tp": 32.5
   }
  ],
- "playersAsOf": "Stand 25.12. (Basketball-Reference, Werte nach den Spielen vom 23.12.) · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 26.12. (Basketball-Reference, inkl. Spiele vom 25.12.) · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "So 20.12. / 12. Spieltag",
+  "resultsLabel": "Sa 26.12. / 13. Spieltag",
   "results": [
+   {
+    "away": "FC Bayern München",
+    "home": "Phoenix Hagen",
+    "as": 91,
+    "hs": 93,
+    "note": "13. Spieltag · Sa 26.12."
+   },
+   {
+    "away": "Löwen Braunschweig",
+    "home": "Rostock Seawolves",
+    "as": 109,
+    "hs": 106,
+    "note": "13. Spieltag · Sa 26.12."
+   },
    {
     "away": "ratiopharm Ulm",
     "home": "Löwen Braunschweig",
@@ -1326,39 +1344,25 @@
     "as": 73,
     "hs": 92,
     "note": "12. Spieltag · Sa 19.12."
-   },
-   {
-    "away": "MHP Riesen Ludwigsburg",
-    "home": "Veolia Towers Hamburg",
-    "as": 87,
-    "hs": 72,
-    "note": "12. Spieltag · Fr 18.12."
-   },
-   {
-    "away": "ALBA Berlin",
-    "home": "Löwen Braunschweig",
-    "as": 103,
-    "hs": 88,
-    "note": "Nachholspiel 3. Spieltag · Mi 16.12."
    }
   ],
-  "featured": 1,
+  "featured": 0,
   "news": [
    {
-    "tag": "12. Spieltag",
-    "text": "Am Sonntag gewinnen Bayern (97:65 in Jena), Rostock (94:73 in Trier), Bonn (90:86 n.V. gegen Frankfurt), ALBA (102:88 gegen Vechta) und Ulm (80:64 in Braunschweig)."
+    "tag": "13. Spieltag",
+    "text": "Überraschungen zum Auftakt: Hagen besiegt Bayern 93:91, Braunschweig gewinnt 109:106 in Rostock."
+   },
+   {
+    "tag": "Braunschweig",
+    "text": "Die Löwen stoppen ihre Serie von zehn Ligapleiten ausgerechnet beim Tabellenzweiten."
+   },
+   {
+    "tag": "Bayern",
+    "text": "Der Tabellenführer steht nun bei 11:2 Siegen, zuletzt verloren die Münchner auch in der EuroLeague gegen Olympiakos."
    },
    {
     "tag": "ALBA",
     "text": "Berlin feiert vor 8.420 Fans den vierten Ligasieg in Serie und knackt zum dritten Mal nacheinander die 100-Punkte-Marke."
-   },
-   {
-    "tag": "Tabelle",
-    "text": "Bayern führt mit 11:1 Siegen vor Rostock (9:3); Trier und Frankfurt haben jeweils ein Spiel weniger absolviert."
-   },
-   {
-    "tag": "Krise",
-    "text": "Braunschweig verliert zum zehnten Mal in Folge, Schlusslicht Jena kassiert die achte Pleite am Stück."
    },
    {
     "tag": "Bonn",
@@ -1373,8 +1377,8 @@
     "text": "Guard Jack Kayil fällt mit einer Bänderverletzung im Sprunggelenk vorerst aus."
    },
    {
-    "tag": "Weihnachten",
-    "text": "Der 13. Spieltag steigt am 26. und 27. Dezember, Topspiel bei Dyn ist Hamburg gegen ALBA am Sonntag um 15 Uhr."
+    "tag": "Heute",
+    "text": "Am Samstagabend folgen noch Ludwigsburg – Frankfurt (18:30), MBC – Chemnitz und Vechta – Bonn (je 20 Uhr); am Sonntag steigt das Dyn-Topspiel Hamburg gegen ALBA um 15 Uhr."
    }
   ],
   "days": [
@@ -1388,7 +1392,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "status": "final",
+      "as": 109,
+      "hs": 106
      },
      {
       "away": "FC Bayern München",
@@ -1397,7 +1404,10 @@
       "time": "15:00",
       "tv": [
        "dyn"
-      ]
+      ],
+      "status": "final",
+      "as": 91,
+      "hs": 93
      },
      {
       "away": "Gladiators Trier",
@@ -1733,14 +1743,14 @@
    [
     "FC Bayern München",
     11,
-    1,
-    286
+    2,
+    284
    ],
    [
     "Rostock Seawolves",
     9,
-    3,
-    111
+    4,
+    108
    ],
    [
     "Gladiators Trier",
@@ -1822,15 +1832,15 @@
    ],
    [
     "Phoenix Hagen",
-    3,
+    4,
     9,
-    -92
+    -90
    ],
    [
     "Löwen Braunschweig",
-    3,
+    4,
     10,
-    -167
+    -164
    ],
    [
     "Science City Jena",
@@ -1841,24 +1851,24 @@
   ],
   "highlights": [
    {
+    "title": "Hagen schlägt den Spitzenreiter",
+    "text": "Phoenix Hagen gewinnt 93:91 gegen den FC Bayern – erst die zweite Saisonniederlage des Tabellenführers.",
+    "game": 0
+   },
+   {
+    "title": "Braunschweig beendet die Pleitenserie",
+    "text": "Nach zehn Niederlagen in Folge siegen die Löwen 109:106 beim Tabellenzweiten Rostock.",
+    "game": 1
+   },
+   {
     "title": "ALBA überrollt Vechta",
     "text": "Berlin gewinnt 102:88 gegen Rasta und holt den vierten Ligasieg in Folge.",
-    "game": 1
+    "game": 3
    },
    {
     "title": "Bayern deklassiert Jena",
     "text": "Der Tabellenführer gewinnt 97:65 in Jena und steht bei 11:1 Siegen.",
-    "game": 2
-   },
-   {
-    "title": "Rostock siegt deutlich in Trier",
-    "text": "Die Seawolves gewinnen das Spitzenspiel 94:73 und sind erster Verfolger der Bayern.",
-    "game": 3
-   },
-   {
-    "title": "Ulm vertieft Braunschweigs Krise",
-    "text": "Mit einem starken Schlussviertel gewinnt Ulm 80:64, für die Löwen ist es die zehnte Niederlage in Serie.",
-    "game": 0
+    "game": 4
    }
   ],
   "players": [
@@ -4755,7 +4765,7 @@
    ]
   },
   "rostersAsOf": "Stand 21.12. (nach dem 12. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-26T07:07:27+01:00"
+  "updated": "2026-12-26T18:01:53+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4989,7 +4999,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-26T07:07:27+01:00",
+  "updated": "2026-12-26T18:01:53+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6576,7 +6586,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 26.12.2026 morgens (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 26.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Los Angeles Lakers": [
