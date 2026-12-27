@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:10:41+01:00",
+ "updated": "2026-12-27T06:57:46+01:00",
  "resultsLabel": "Sa 26.12. / Nacht auf So",
  "results": [
   {
@@ -57,6 +57,13 @@
    "hs": 106,
    "note": "Isaiah Joe 28 Pkt · Nic Claxton 18 Pkt, 15 Reb",
    "video": "https://www.youtube.com/watch?v=PAxT9EJV5UQ"
+  },
+  {
+   "away": "Memphis Grizzlies",
+   "home": "LA Clippers",
+   "as": 122,
+   "hs": 100,
+   "note": "Taylor Hendricks 23 Pkt · Cam Spencer 11 Ast · Brandon Ingram 19 Pkt"
   }
  ],
  "featured": 0,
@@ -975,12 +982,12 @@
    8
   ],
   [
-   "Minnesota Timberwolves",
-   21,
+   "Memphis Grizzlies",
+   22,
    11
   ],
   [
-   "Memphis Grizzlies",
+   "Minnesota Timberwolves",
    21,
    11
   ],
@@ -1027,7 +1034,7 @@
   [
    "LA Clippers",
    6,
-   23
+   24
   ],
   [
    "Sacramento Kings",
@@ -1330,6 +1337,34 @@
     "note": "13. Spieltag · Sa 26.12."
    },
    {
+    "away": "Telekom Baskets Bonn",
+    "home": "Rasta Vechta",
+    "as": 78,
+    "hs": 83,
+    "note": "13. Spieltag · Sa 26.12."
+   },
+   {
+    "away": "Chemnitz 99ers",
+    "home": "Mitteldeutscher BC",
+    "as": 87,
+    "hs": 74,
+    "note": "13. Spieltag · Sa 26.12."
+   },
+   {
+    "away": "Skyliners Frankfurt",
+    "home": "MHP Riesen Ludwigsburg",
+    "as": 78,
+    "hs": 81,
+    "note": "13. Spieltag · Sa 26.12."
+   },
+   {
+    "away": "Gladiators Trier",
+    "home": "ratiopharm Ulm",
+    "as": 85,
+    "hs": 90,
+    "note": "13. Spieltag · Sa 26.12."
+   },
+   {
     "away": "FC Bayern München",
     "home": "Phoenix Hagen",
     "as": 91,
@@ -1342,34 +1377,6 @@
     "as": 109,
     "hs": 106,
     "note": "13. Spieltag · Sa 26.12."
-   },
-   {
-    "away": "ratiopharm Ulm",
-    "home": "Löwen Braunschweig",
-    "as": 80,
-    "hs": 64,
-    "note": "12. Spieltag · So 20.12."
-   },
-   {
-    "away": "Rasta Vechta",
-    "home": "ALBA Berlin",
-    "as": 88,
-    "hs": 102,
-    "note": "12. Spieltag · So 20.12."
-   },
-   {
-    "away": "FC Bayern München",
-    "home": "Science City Jena",
-    "as": 97,
-    "hs": 65,
-    "note": "12. Spieltag · So 20.12."
-   },
-   {
-    "away": "Rostock Seawolves",
-    "home": "Gladiators Trier",
-    "as": 94,
-    "hs": 73,
-    "note": "12. Spieltag · So 20.12."
    }
   ],
   "featured": 4,
@@ -1401,32 +1408,13 @@
   ],
   "days": [
    {
-    "label": "So 27.12. – 13. Spieltag",
+    "label": "Mo 28.12. – 14. Spieltag",
     "games": [
      {
-      "away": "ALBA Berlin",
-      "home": "Veolia Towers Hamburg",
-      "iso": "2026-12-27T14:00:00Z",
-      "time": "15:00",
-      "tv": [
-       "dyn"
-      ],
-      "tag": "Dyn Topspiel"
-     },
-     {
-      "away": "EWE Baskets Oldenburg",
-      "home": "Science City Jena",
-      "iso": "2026-12-27T15:30:00Z",
-      "time": "16:30",
-      "tv": [
-       "dyn"
-      ]
-     },
-     {
-      "away": "Würzburg Baskets",
-      "home": "Bamberg Baskets",
-      "iso": "2026-12-27T17:00:00Z",
-      "time": "18:00",
+      "away": "MHP Riesen Ludwigsburg",
+      "home": "FC Bayern München",
+      "iso": "2026-12-28T19:00:00Z",
+      "time": "20:00",
       "tv": [
        "dyn"
       ]
@@ -4723,7 +4711,7 @@
    ]
   },
   "rostersAsOf": "Stand 21.12. (nach dem 12. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-27T06:10:41+01:00"
+  "updated": "2026-12-27T06:57:46+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4957,7 +4945,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-27T06:10:41+01:00",
+  "updated": "2026-12-27T06:57:46+01:00",
   "groups": [
    {
     "name": "Gruppe K",
