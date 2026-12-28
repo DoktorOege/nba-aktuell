@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:15:10+01:00",
+ "updated": "2026-12-28T18:02:16+01:00",
  "resultsLabel": "So 27.12. / Nacht auf Mo",
  "results": [
   {
@@ -107,6 +107,10 @@
   }
  ],
  "news": [
+  {
+   "tag": "Verletzung",
+   "text": "Stephen Curry hat sich beim knappen 105:104-Sieg gegen Minnesota das rechte Knie überstreckt; er wird per MRT untersucht und fehlt den Warriors in der Nacht in Phoenix."
+  },
   {
    "tag": "Verletzung",
    "text": "Luka Dončić fehlt den Lakers wegen einer Prellung am Oberschenkel erneut – es ist sein fünftes Fehlspiel in den letzten neun Partien; die Untersuchung ergab eine Schwellung, aber keinen strukturellen Schaden."
@@ -471,18 +475,6 @@
    "tv": []
   },
   {
-   "away": "Cleveland Cavaliers",
-   "home": "Houston Rockets",
-   "iso": "2027-01-04T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "San Antonio Spurs",
-   "home": "Minnesota Timberwolves",
-   "iso": "2027-01-04T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Los Angeles Lakers",
    "home": "Toronto Raptors",
    "iso": "2027-01-04T00:00:00Z",
@@ -491,6 +483,18 @@
   {
    "away": "LA Clippers",
    "home": "Washington Wizards",
+   "iso": "2027-01-04T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Houston Rockets",
+   "iso": "2027-01-04T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Minnesota Timberwolves",
    "iso": "2027-01-04T00:00:00Z",
    "tv": []
   },
@@ -793,12 +797,6 @@
    "tv": []
   },
   {
-   "away": "Dallas Mavericks",
-   "home": "Memphis Grizzlies",
-   "iso": "2027-01-10T23:00:00Z",
-   "tv": []
-  },
-  {
    "away": "New Orleans Pelicans",
    "home": "Miami Heat",
    "iso": "2027-01-10T23:00:00Z",
@@ -813,6 +811,12 @@
   {
    "away": "Philadelphia 76ers",
    "home": "Toronto Raptors",
+   "iso": "2027-01-10T23:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies",
    "iso": "2027-01-10T23:00:00Z",
    "tv": []
   },
@@ -1071,15 +1075,15 @@
   {
    "name": "Stephen Curry",
    "team": "Golden State Warriors",
-   "gp": 18,
-   "min": 28.3,
-   "pts": 28.7,
-   "reb": 3.9,
+   "gp": 19,
+   "min": 28.5,
+   "pts": 28.4,
+   "reb": 4.1,
    "ast": 3.9,
    "stl": 0.8,
-   "blk": 0.3,
-   "fg": 50.7,
-   "tp": 46.2
+   "blk": 0.4,
+   "fg": 49.5,
+   "tp": 46.0
   },
   {
    "name": "Scottie Barnes",
@@ -1088,9 +1092,9 @@
    "min": 35.0,
    "pts": 28.1,
    "reb": 6.8,
-   "ast": 5.5,
+   "ast": 5.6,
    "stl": 1.6,
-   "blk": 1.1,
+   "blk": 1.2,
    "fg": 50.7,
    "tp": 28.6
   },
@@ -1108,95 +1112,121 @@
    "tp": 35.7
   },
   {
+   "name": "Cooper Flagg",
+   "team": "Dallas Mavericks",
+   "gp": 29,
+   "min": 35.3,
+   "pts": 27.6,
+   "reb": 6.9,
+   "ast": 8.2,
+   "stl": 2.1,
+   "blk": 1.0,
+   "fg": 49.3,
+   "tp": 29.9
+  },
+  {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "gp": 29,
-   "min": 31.8,
+   "gp": 30,
+   "min": 31.9,
    "pts": 27.2,
-   "reb": 12.4,
+   "reb": 12.3,
    "ast": 5.1,
    "stl": 1.0,
    "blk": 1.3,
    "fg": 59.7,
-   "tp": 30.0
-  },
-  {
-   "name": "Cooper Flagg",
-   "team": "Dallas Mavericks",
-   "gp": 28,
-   "min": 35.2,
-   "pts": 27.1,
-   "reb": 6.9,
-   "ast": 7.9,
-   "stl": 2.1,
-   "blk": 1.0,
-   "fg": 48.9,
-   "tp": 30.8
+   "tp": 32.3
   },
   {
    "name": "Devin Booker",
    "team": "Phoenix Suns",
-   "gp": 30,
-   "min": 35.0,
-   "pts": 26.5,
-   "reb": 3.0,
-   "ast": 5.0,
+   "gp": 31,
+   "min": 35.1,
+   "pts": 26.6,
+   "reb": 3.1,
+   "ast": 4.9,
    "stl": 1.0,
    "blk": 0.2,
-   "fg": 45.0,
-   "tp": 34.8
+   "fg": 45.4,
+   "tp": 35.0
   },
   {
    "name": "Jamal Murray",
    "team": "Denver Nuggets",
-   "gp": 28,
+   "gp": 29,
    "min": 35.8,
-   "pts": 26.1,
-   "reb": 4.5,
-   "ast": 5.6,
+   "pts": 26.6,
+   "reb": 4.4,
+   "ast": 5.5,
    "stl": 1.3,
-   "blk": 1.0,
-   "fg": 50.0,
+   "blk": 0.9,
+   "fg": 50.3,
    "tp": 43.8
   },
   {
    "name": "Jalen Brunson",
    "team": "New York Knicks",
-   "gp": 30,
-   "min": 35.4,
+   "gp": 31,
+   "min": 35.5,
    "pts": 25.7,
    "reb": 3.0,
-   "ast": 6.0,
+   "ast": 6.1,
    "stl": 0.8,
    "blk": 0.3,
    "fg": 42.9,
-   "tp": 35.0
+   "tp": 34.6
   },
   {
    "name": "Austin Reaves",
    "team": "Los Angeles Lakers",
-   "gp": 25,
+   "gp": 26,
    "min": 35.9,
-   "pts": 25.1,
+   "pts": 25.7,
    "reb": 4.1,
-   "ast": 5.2,
+   "ast": 5.3,
    "stl": 1.0,
    "blk": 0.2,
-   "fg": 47.0,
-   "tp": 36.1
+   "fg": 47.8,
+   "tp": 36.8
   },
   {
    "name": "Donovan Mitchell",
    "team": "Cleveland Cavaliers",
-   "gp": 30,
-   "min": 34.1,
-   "pts": 25.0,
+   "gp": 31,
+   "min": 34.2,
+   "pts": 25.3,
    "reb": 4.2,
    "ast": 5.2,
    "stl": 1.6,
    "blk": 0.4,
-   "fg": 48.7,
-   "tp": 35.5
+   "fg": 49.1,
+   "tp": 35.8
+  },
+  {
+   "name": "Darius Acuff Jr.",
+   "team": "Sacramento Kings",
+   "gp": 30,
+   "min": 36.7,
+   "pts": 25.0,
+   "reb": 3.4,
+   "ast": 7.2,
+   "stl": 0.8,
+   "blk": 0.3,
+   "fg": 40.6,
+   "tp": 33.5
+  },
+  {
+   "name": "Tyrese Maxey",
+   "team": "Philadelphia 76ers",
+   "gp": 31,
+   "min": 35.1,
+   "pts": 24.7,
+   "reb": 3.4,
+   "ast": 5.1,
+   "stl": 1.2,
+   "blk": 0.6,
+   "fg": 46.6,
+   "tp": 32.1
   },
   {
    "name": "Franz Wagner",
@@ -1212,32 +1242,6 @@
    "tp": 24.3
   },
   {
-   "name": "Darius Acuff Jr.",
-   "team": "Sacramento Kings",
-   "gp": 29,
-   "min": 36.7,
-   "pts": 24.6,
-   "reb": 3.5,
-   "ast": 7.3,
-   "stl": 0.8,
-   "blk": 0.3,
-   "fg": 40.1,
-   "tp": 32.8
-  },
-  {
-   "name": "Anthony Davis",
-   "team": "Washington Wizards",
-   "gp": 26,
-   "min": 34.6,
-   "pts": 24.3,
-   "reb": 11.3,
-   "ast": 2.5,
-   "stl": 1.2,
-   "blk": 1.6,
-   "fg": 52.5,
-   "tp": 32.0
-  },
-  {
    "name": "Cade Cunningham",
    "team": "Detroit Pistons",
    "gp": 15,
@@ -1251,46 +1255,46 @@
    "tp": 31.5
   },
   {
-   "name": "Tyrese Maxey",
-   "team": "Philadelphia 76ers",
-   "gp": 30,
-   "min": 35.0,
+   "name": "Anthony Davis",
+   "team": "Washington Wizards",
+   "gp": 27,
+   "min": 34.5,
    "pts": 24.2,
-   "reb": 3.3,
-   "ast": 5.0,
+   "reb": 11.3,
+   "ast": 2.4,
    "stl": 1.1,
-   "blk": 0.6,
-   "fg": 45.8,
-   "tp": 30.8
-  },
-  {
-   "name": "Deni Avdija",
-   "team": "Portland Trail Blazers",
-   "gp": 28,
-   "min": 33.5,
-   "pts": 23.4,
-   "reb": 7.5,
-   "ast": 6.4,
-   "stl": 1.1,
-   "blk": 0.5,
-   "fg": 46.9,
-   "tp": 33.5
+   "blk": 1.6,
+   "fg": 52.7,
+   "tp": 33.3
   },
   {
    "name": "Nikola Jokić",
    "team": "Denver Nuggets",
-   "gp": 29,
-   "min": 35.9,
-   "pts": 23.2,
-   "reb": 10.1,
-   "ast": 9.1,
-   "stl": 1.6,
+   "gp": 30,
+   "min": 35.7,
+   "pts": 23.3,
+   "reb": 10.0,
+   "ast": 9.2,
+   "stl": 1.5,
    "blk": 0.8,
-   "fg": 53.1,
-   "tp": 32.5
+   "fg": 53.0,
+   "tp": 32.2
+  },
+  {
+   "name": "Alperen Şengün",
+   "team": "Houston Rockets",
+   "gp": 28,
+   "min": 33.4,
+   "pts": 23.0,
+   "reb": 9.2,
+   "ast": 7.3,
+   "stl": 0.9,
+   "blk": 0.8,
+   "fg": 55.8,
+   "tp": 40.0
   }
  ],
- "playersAsOf": "Stand 28.12. (Basketball-Reference, Spiele bis 26.12. teils noch nicht vollständig eingepflegt) · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 28.12. abends (Spiele bis 27.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
   "resultsLabel": "So 27.12. / 13. Spieltag",
   "results": [
@@ -4696,7 +4700,7 @@
    ]
   },
   "rostersAsOf": "Stand 28.12. (nach dem 13. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-28T06:15:10+01:00"
+  "updated": "2026-12-28T18:02:16+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4930,7 +4934,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-28T06:15:10+01:00",
+  "updated": "2026-12-28T18:02:16+01:00",
   "groups": [
    {
     "name": "Gruppe K",
