@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:10:44+01:00",
+ "updated": "2026-12-29T18:02:41+01:00",
  "resultsLabel": "Mo 28.12. / Nacht auf Di",
  "results": [
   {
@@ -83,10 +83,6 @@
    "text": "New Orleans verliert 95:108 in Toronto, es ist die achte Pleite in Folge; Basketball-Chef Joe Dumars sieht sein Team trotzdem über weite Strecken konkurrenzfähig."
   },
   {
-   "tag": "Kings",
-   "text": "Interimscoach Mike Woodson bekommt laut Berichten eine echte Chance, sich für den Cheftrainerposten in Sacramento zu empfehlen."
-  },
-  {
    "tag": "Bucks",
    "text": "Milwaukee hat zehn Spiele in Folge verloren und ist mit 5:28 das schlechteste Team der Liga; in der Nacht wartet Oklahoma City."
   },
@@ -95,8 +91,12 @@
    "text": "Detroit sucht laut Berichten nach einem zweiten Ballhandler, solange Cade Cunningham noch mindestens zwei Wochen fehlt."
   },
   {
-   "tag": "Raptors",
-   "text": "Der Österreicher Jakob Pöltl steuert beim Raptors-Sieg über New Orleans 20 Punkte und 9 Rebounds bei."
+   "tag": "Nuggets",
+   "text": "DeMar DeRozan soll auf sein restliches Gehalt verzichtet haben, um von Denver freigestellt zu werden, und ist nun Free Agent."
+  },
+  {
+   "tag": "Gerüchte",
+   "text": "Miami interessiert sich laut Berichten für Pacers-Flügelspieler Aaron Nesmith, der eine starke Saison spielt."
   }
  ],
  "days": [
@@ -392,18 +392,6 @@
    "tv": []
   },
   {
-   "away": "Los Angeles Lakers",
-   "home": "Toronto Raptors",
-   "iso": "2027-01-04T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "LA Clippers",
-   "home": "Washington Wizards",
-   "iso": "2027-01-04T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Cleveland Cavaliers",
    "home": "Houston Rockets",
    "iso": "2027-01-04T00:00:00Z",
@@ -412,6 +400,18 @@
   {
    "away": "San Antonio Spurs",
    "home": "Minnesota Timberwolves",
+   "iso": "2027-01-04T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Toronto Raptors",
+   "iso": "2027-01-04T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Washington Wizards",
    "iso": "2027-01-04T00:00:00Z",
    "tv": []
   },
@@ -714,6 +714,12 @@
    "tv": []
   },
   {
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies",
+   "iso": "2027-01-10T23:00:00Z",
+   "tv": []
+  },
+  {
    "away": "New Orleans Pelicans",
    "home": "Miami Heat",
    "iso": "2027-01-10T23:00:00Z",
@@ -732,12 +738,6 @@
    "tv": []
   },
   {
-   "away": "Dallas Mavericks",
-   "home": "Memphis Grizzlies",
-   "iso": "2027-01-10T23:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Chicago Bulls",
    "home": "Phoenix Suns",
    "iso": "2027-01-11T00:00:00Z",
@@ -747,6 +747,42 @@
    "away": "Charlotte Hornets",
    "home": "Sacramento Kings",
    "iso": "2027-01-11T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Indiana Pacers",
+   "iso": "2027-01-12T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "New York Knicks",
+   "iso": "2027-01-12T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Washington Wizards",
+   "iso": "2027-01-12T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Houston Rockets",
+   "home": "Boston Celtics",
+   "iso": "2027-01-12T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Minnesota Timberwolves",
+   "iso": "2027-01-12T02:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "LA Clippers",
+   "iso": "2027-01-12T03:30:00Z",
    "tv": []
   },
   {
@@ -4604,7 +4640,7 @@
    ]
   },
   "rostersAsOf": "Stand 28.12. (nach dem 13. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-29T07:10:44+01:00"
+  "updated": "2026-12-29T18:02:41+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4838,7 +4874,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-29T07:10:44+01:00",
+  "updated": "2026-12-29T18:02:41+01:00",
   "groups": [
    {
     "name": "Gruppe K",
