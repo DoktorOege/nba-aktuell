@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:11:55+01:00",
+ "updated": "2026-12-30T18:01:31+01:00",
  "resultsLabel": "Di 29.12. / Nacht auf Mi",
  "results": [
   {
@@ -4625,7 +4625,7 @@
    ]
   },
   "rostersAsOf": "Stand 28.12. (nach dem 13. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-30T07:11:55+01:00"
+  "updated": "2026-12-30T18:01:31+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4859,7 +4859,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-30T07:11:55+01:00",
+  "updated": "2026-12-30T18:01:31+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6446,7 +6446,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 30.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 30.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Dallas Mavericks": [
