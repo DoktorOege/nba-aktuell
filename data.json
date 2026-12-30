@@ -1,177 +1,132 @@
 {
- "updated": "2026-12-29T18:02:41+01:00",
- "resultsLabel": "Mo 28.12. / Nacht auf Di",
+ "updated": "2026-12-30T07:11:55+01:00",
+ "resultsLabel": "Di 29.12. / Nacht auf Mi",
  "results": [
   {
-   "away": "New Orleans Pelicans",
-   "home": "Toronto Raptors",
-   "as": 95,
-   "hs": 108,
-   "note": "RJ Barrett 27 Pkt · Jakob Pöltl 20 Pkt, 9 Reb · Saddiq Bey 16 Pkt"
+   "away": "Chicago Bulls",
+   "home": "Atlanta Hawks",
+   "as": 111,
+   "hs": 112,
+   "note": "Nickeil Alexander-Walker 28 Pkt · Norman Powell 17 Pkt"
   },
   {
-   "away": "Cleveland Cavaliers",
-   "home": "Boston Celtics",
-   "as": 120,
-   "hs": 134,
-   "note": "Payton Pritchard 28 Pkt · James Harden 24 Pkt"
+   "away": "Orlando Magic",
+   "home": "Charlotte Hornets",
+   "as": 79,
+   "hs": 102,
+   "note": "Naz Reid 20 Pkt · Kevin Porter Jr. 19 Pkt"
   },
   {
-   "away": "Golden State Warriors",
-   "home": "Phoenix Suns",
-   "as": 107,
-   "hs": 110,
-   "note": "Devin Booker 32 Pkt · Brandon Williams 34 Pkt"
+   "away": "LA Clippers",
+   "home": "Indiana Pacers",
+   "as": 118,
+   "hs": 120,
+   "note": "Pascal Siakam 26 Pkt · Aaron Gordon 21 Pkt"
   },
   {
-   "away": "Minnesota Timberwolves",
-   "home": "Denver Nuggets",
+   "away": "Miami Heat",
+   "home": "Dallas Mavericks",
+   "as": 99,
+   "hs": 115,
+   "note": "Cooper Flagg 39 Pkt · Myron Gardner 17 Pkt"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "as": 123,
+   "hs": 104,
+   "note": "Victor Wembanyama 25 Pkt · Cedric Coward 19 Pkt"
+  },
+  {
+   "away": "Milwaukee Bucks",
+   "home": "Oklahoma City Thunder",
+   "as": 104,
+   "hs": 116,
+   "note": "Shai Gilgeous-Alexander 40 Pkt · Brayden Burries 24 Pkt"
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Portland Trail Blazers",
+   "as": 118,
+   "hs": 132,
+   "note": "Deni Avdija 34 Pkt · Julius Randle 26 Pkt"
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "home": "Sacramento Kings",
+   "as": 128,
+   "hs": 85,
+   "note": "Dominick Barlow 22 Pkt · Malik Monk 14 Pkt"
+  },
+  {
+   "away": "Houston Rockets",
+   "home": "Los Angeles Lakers",
    "as": 113,
-   "hs": 101,
-   "note": "Rudy Gobert 17 Pkt, 20 Reb · Nikola Jokić 32 Pkt"
+   "hs": 131,
+   "note": "Luka Dončić 40 Pkt, 10 Ast · Alperen Şengün 30 Pkt"
   }
  ],
- "featured": 1,
+ "featured": 3,
  "highlights": [
   {
-   "title": "Zwölf am Stück für Boston",
-   "text": "Die Celtics schlagen Cleveland 134:120 und bauen ihre Siegesserie auf zwölf Spiele aus – Payton Pritchard trifft für 28 Punkte.",
-   "game": 1
-  },
-  {
-   "title": "Booker setzt sich im Duell durch",
-   "text": "Devin Booker erzielt 32 Punkte, Phoenix gewinnt 110:107 gegen die ersatzgeschwächten Warriors, bei denen Brandon Williams 34 Punkte auflegt.",
-   "game": 2
-  },
-  {
-   "title": "Gobert dominiert in Denver",
-   "text": "Rudy Gobert sammelt 17 Punkte und 20 Rebounds, Minnesota gewinnt 113:101 bei den Nuggets trotz 32 Punkten von Nikola Jokić.",
+   "title": "Flagg mit 39 gegen Miami",
+   "text": "Cooper Flagg erzielt 39 Punkte, Dallas schlägt die Heat 115:99 und gewinnt weiter auch ohne den verletzten Kyrie Irving.",
    "game": 3
+  },
+  {
+   "title": "SGA legt 40 Punkte auf",
+   "text": "Shai Gilgeous-Alexander führt Oklahoma City mit 40 Punkten zum 116:104 gegen Milwaukee.",
+   "game": 5
+  },
+  {
+   "title": "Dončić mit 40 gegen Houston",
+   "text": "Luka Dončić erzielt 40 Punkte und zehn Assists, die Lakers schlagen die Rockets 131:113 trotz 30 Punkten von Alperen Şengün.",
+   "game": 8
   }
  ],
  "news": [
   {
-   "tag": "Celtics",
-   "text": "Boston gewinnt 134:120 gegen Cleveland, feiert den zwölften Sieg in Serie und steht bei 24:8 an der Spitze des Ostens."
+   "tag": "Trade",
+   "text": "Die Warriors haben sich mit den Wizards auf einen Tausch geeinigt: Anthony Davis soll nach Golden State wechseln, Draymond Green gehört zum Paket Richtung Washington. Offiziell ist der Deal noch nicht."
   },
   {
-   "tag": "Verletzung",
-   "text": "Entwarnung bei Stephen Curry: Die Untersuchung des rechten Knies ergab nur eine Knochenprellung, er gilt als tageweise fraglich."
+   "tag": "Wizards",
+   "text": "Washington sucht für Draymond Green einen neuen Abnehmer. Klappt das nicht, gelten bei einem Buyout unter anderem die Sixers, Lakers, Celtics und Pistons als Interessenten."
   },
   {
-   "tag": "Warriors",
-   "text": "Ohne Curry, Draymond Green und Al Horford verliert Golden State knapp 107:110 in Phoenix, Brandon Williams kommt auf 34 Punkte."
+   "tag": "Comeback",
+   "text": "Damian Lillard ist nach über einem Monat Pause vom medizinischen Gremium der Liga freigegeben worden und kehrte gegen Brooklyn zurück, Portland gewann 132:118."
   },
   {
-   "tag": "Lakers",
-   "text": "Luka Dončić steht nach zwei Fehlspielen mit einer Oberschenkelprellung als fraglich auf dem Spielbericht für das Duell mit Houston."
-  },
-  {
-   "tag": "Spurs",
-   "text": "Auch Victor Wembanyama (Knöchel) ist für die Partie in Memphis fraglich, Trainer Mitch Johnson will kurzfristig entscheiden."
+   "tag": "Mavericks",
+   "text": "Cooper Flagg führt Dallas mit 39 Punkten zum 115:99 gegen Miami und liegt im All-Star-Voting im Westen auf Rang vier."
   },
   {
    "tag": "Thunder",
-   "text": "Shai Gilgeous-Alexander, Isaiah Hartenstein und Alex Caruso kehren gegen Milwaukee zurück, nachdem OKC zuletzt auch ohne sie in Houston gewann."
+   "text": "Shai Gilgeous-Alexander kommt beim 116:104 gegen Milwaukee auf 40 Punkte, die Bucks verlieren damit erneut."
   },
   {
-   "tag": "Blazers",
-   "text": "Damian Lillard könnte nach 14 Spielen Pause wegen Wadenproblemen gegen Brooklyn sein Comeback geben, er wird als fraglich geführt."
+   "tag": "76ers",
+   "text": "Philadelphia fertigt Sacramento 128:85 ab, LeBron James gelingt ein Triple-Double. Jaylen Brown fehlte wegen Oberschenkelproblemen."
   },
   {
-   "tag": "Pelicans",
-   "text": "New Orleans verliert 95:108 in Toronto, es ist die achte Pleite in Folge; Basketball-Chef Joe Dumars sieht sein Team trotzdem über weite Strecken konkurrenzfähig."
+   "tag": "Verletzung",
+   "text": "Hornets-Aufbauspieler Coby White fällt mit einer Leistenzerrung mindestens zwei Wochen aus."
   },
   {
-   "tag": "Bucks",
-   "text": "Milwaukee hat zehn Spiele in Folge verloren und ist mit 5:28 das schlechteste Team der Liga; in der Nacht wartet Oklahoma City."
+   "tag": "Magic",
+   "text": "Orlando erhält nach dem Saisonaus von Goga Bitadze eine Ausnahmegenehmigung über rund 3,8 Millionen Dollar für einen Ersatzspieler."
   },
   {
-   "tag": "Pistons",
-   "text": "Detroit sucht laut Berichten nach einem zweiten Ballhandler, solange Cade Cunningham noch mindestens zwei Wochen fehlt."
+   "tag": "Heat",
+   "text": "Ab dem 6. Januar darf Giannis Antetokounmpo in Miami verlängern, ein späterer Abschluss im Sommer könnte für ihn allerdings lukrativer sein."
   },
   {
-   "tag": "Nuggets",
-   "text": "DeMar DeRozan soll auf sein restliches Gehalt verzichtet haben, um von Denver freigestellt zu werden, und ist nun Free Agent."
-  },
-  {
-   "tag": "Gerüchte",
-   "text": "Miami interessiert sich laut Berichten für Pacers-Flügelspieler Aaron Nesmith, der eine starke Saison spielt."
+   "tag": "Knicks",
+   "text": "New York ist laut Berichten offen für Gespräche über Starter, Jalen Brunson und Karl-Anthony Towns gelten aber als unantastbar."
   }
  ],
  "days": [
-  {
-   "label": "Di 29.12. – Nacht auf Mittwoch",
-   "games": [
-    {
-     "away": "Chicago Bulls",
-     "home": "Atlanta Hawks",
-     "time": "01:00",
-     "iso": "2026-12-30T00:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Orlando Magic",
-     "home": "Charlotte Hornets",
-     "time": "01:00",
-     "iso": "2026-12-30T00:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "LA Clippers",
-     "home": "Indiana Pacers",
-     "time": "01:00",
-     "iso": "2026-12-30T00:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Miami Heat",
-     "home": "Dallas Mavericks",
-     "time": "02:00",
-     "iso": "2026-12-30T01:00:00Z",
-     "tv": [
-      "sky"
-     ]
-    },
-    {
-     "away": "San Antonio Spurs",
-     "home": "Memphis Grizzlies",
-     "time": "02:00",
-     "iso": "2026-12-30T01:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Milwaukee Bucks",
-     "home": "Oklahoma City Thunder",
-     "time": "02:00",
-     "iso": "2026-12-30T01:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Brooklyn Nets",
-     "home": "Portland Trail Blazers",
-     "time": "04:00",
-     "iso": "2026-12-30T03:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Philadelphia 76ers",
-     "home": "Sacramento Kings",
-     "time": "04:00",
-     "iso": "2026-12-30T03:00:00Z",
-     "tv": []
-    },
-    {
-     "away": "Houston Rockets",
-     "home": "Los Angeles Lakers",
-     "time": "04:30",
-     "iso": "2026-12-30T03:30:00Z",
-     "tv": [
-      "sky"
-     ]
-    }
-   ]
-  },
   {
    "label": "Mi 30.12. – Nacht auf Donnerstag",
    "games": [
@@ -218,65 +173,79 @@
      "tv": []
     }
    ]
+  },
+  {
+   "label": "Do 31.12. – Nacht auf Freitag",
+   "games": [
+    {
+     "away": "San Antonio Spurs",
+     "home": "Charlotte Hornets",
+     "time": "19:00",
+     "iso": "2026-12-31T18:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Milwaukee Bucks",
+     "home": "Atlanta Hawks",
+     "time": "21:00",
+     "iso": "2026-12-31T20:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "LA Clippers",
+     "home": "Cleveland Cavaliers",
+     "time": "21:00",
+     "iso": "2026-12-31T20:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Orlando Magic",
+     "home": "Indiana Pacers",
+     "time": "21:00",
+     "iso": "2026-12-31T20:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Denver Nuggets",
+     "home": "Minnesota Timberwolves",
+     "time": "22:00",
+     "iso": "2026-12-31T21:00:00Z",
+     "tv": [
+      "prime"
+     ]
+    },
+    {
+     "away": "Brooklyn Nets",
+     "home": "Sacramento Kings",
+     "time": "00:00",
+     "iso": "2026-12-31T23:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Los Angeles Lakers",
+     "home": "New Orleans Pelicans",
+     "time": "02:00",
+     "iso": "2027-01-01T01:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "Miami Heat",
+     "home": "Oklahoma City Thunder",
+     "time": "02:00",
+     "iso": "2027-01-01T01:00:00Z",
+     "tv": []
+    },
+    {
+     "away": "New York Knicks",
+     "home": "Phoenix Suns",
+     "time": "03:00",
+     "iso": "2027-01-01T02:00:00Z",
+     "tv": []
+    }
+   ]
   }
  ],
  "broadcasts": [
-  {
-   "away": "San Antonio Spurs",
-   "home": "Charlotte Hornets",
-   "iso": "2026-12-31T18:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Milwaukee Bucks",
-   "home": "Atlanta Hawks",
-   "iso": "2026-12-31T20:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "LA Clippers",
-   "home": "Cleveland Cavaliers",
-   "iso": "2026-12-31T20:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Orlando Magic",
-   "home": "Indiana Pacers",
-   "iso": "2026-12-31T20:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Denver Nuggets",
-   "home": "Minnesota Timberwolves",
-   "iso": "2026-12-31T21:00:00Z",
-   "tv": [
-    "prime"
-   ]
-  },
-  {
-   "away": "Brooklyn Nets",
-   "home": "Sacramento Kings",
-   "iso": "2026-12-31T23:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Los Angeles Lakers",
-   "home": "New Orleans Pelicans",
-   "iso": "2027-01-01T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Miami Heat",
-   "home": "Oklahoma City Thunder",
-   "iso": "2027-01-01T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "New York Knicks",
-   "home": "Phoenix Suns",
-   "iso": "2027-01-01T02:00:00Z",
-   "tv": []
-  },
   {
    "away": "San Antonio Spurs",
    "home": "Washington Wizards",
@@ -392,18 +361,6 @@
    "tv": []
   },
   {
-   "away": "Cleveland Cavaliers",
-   "home": "Houston Rockets",
-   "iso": "2027-01-04T00:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "San Antonio Spurs",
-   "home": "Minnesota Timberwolves",
-   "iso": "2027-01-04T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Los Angeles Lakers",
    "home": "Toronto Raptors",
    "iso": "2027-01-04T00:00:00Z",
@@ -412,6 +369,18 @@
   {
    "away": "LA Clippers",
    "home": "Washington Wizards",
+   "iso": "2027-01-04T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Houston Rockets",
+   "iso": "2027-01-04T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Minnesota Timberwolves",
    "iso": "2027-01-04T00:00:00Z",
    "tv": []
   },
@@ -714,12 +683,6 @@
    "tv": []
   },
   {
-   "away": "Dallas Mavericks",
-   "home": "Memphis Grizzlies",
-   "iso": "2027-01-10T23:00:00Z",
-   "tv": []
-  },
-  {
    "away": "New Orleans Pelicans",
    "home": "Miami Heat",
    "iso": "2027-01-10T23:00:00Z",
@@ -734,6 +697,12 @@
   {
    "away": "Philadelphia 76ers",
    "home": "Toronto Raptors",
+   "iso": "2027-01-10T23:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies",
    "iso": "2027-01-10T23:00:00Z",
    "tv": []
   },
@@ -756,14 +725,14 @@
    "tv": []
   },
   {
-   "away": "Denver Nuggets",
-   "home": "New York Knicks",
+   "away": "Atlanta Hawks",
+   "home": "Washington Wizards",
    "iso": "2027-01-12T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Atlanta Hawks",
-   "home": "Washington Wizards",
+   "away": "Denver Nuggets",
+   "home": "New York Knicks",
    "iso": "2027-01-12T00:00:00Z",
    "tv": []
   },
@@ -786,6 +755,54 @@
    "tv": []
   },
   {
+   "away": "Brooklyn Nets",
+   "home": "Miami Heat",
+   "iso": "2027-01-13T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Detroit Pistons",
+   "home": "Toronto Raptors",
+   "iso": "2027-01-13T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Philadelphia 76ers",
+   "iso": "2027-01-13T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies",
+   "iso": "2027-01-13T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Milwaukee Bucks",
+   "iso": "2027-01-13T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "Utah Jazz",
+   "iso": "2027-01-13T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "Golden State Warriors",
+   "iso": "2027-01-13T03:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Portland Trail Blazers",
+   "iso": "2027-01-13T04:00:00Z",
+   "tv": []
+  },
+  {
    "away": "New Orleans Pelicans",
    "home": "San Antonio Spurs",
    "iso": "2027-01-14T19:00:00Z",
@@ -805,11 +822,6 @@
   }
  ],
  "prime": [
-  {
-   "away": "Denver Nuggets",
-   "home": "Minnesota Timberwolves",
-   "iso": "2026-12-31T21:00:00Z"
-  },
   {
    "away": "Minnesota Timberwolves",
    "home": "Toronto Raptors",
@@ -839,13 +851,18 @@
   ],
   [
    "Philadelphia 76ers",
-   21,
+   22,
    11
   ],
   [
    "Miami Heat",
    20,
-   12
+   13
+  ],
+  [
+   "Atlanta Hawks",
+   19,
+   13
   ],
   [
    "Detroit Pistons",
@@ -853,14 +870,9 @@
    13
   ],
   [
-   "Atlanta Hawks",
-   18,
-   13
-  ],
-  [
    "Orlando Magic",
    17,
-   14
+   15
   ],
   [
    "New York Knicks",
@@ -874,17 +886,12 @@
   ],
   [
    "Indiana Pacers",
-   14,
-   18
-  ],
-  [
-   "Chicago Bulls",
-   13,
+   15,
    18
   ],
   [
    "Charlotte Hornets",
-   13,
+   14,
    18
   ],
   [
@@ -893,9 +900,14 @@
    19
   ],
   [
+   "Chicago Bulls",
+   13,
+   19
+  ],
+  [
    "Brooklyn Nets",
    12,
-   20
+   21
   ],
   [
    "Washington Wizards",
@@ -905,29 +917,24 @@
   [
    "Milwaukee Bucks",
    5,
-   28
+   29
   ]
  ],
  "west": [
   [
    "San Antonio Spurs",
-   28,
+   29,
    6
   ],
   [
    "Los Angeles Lakers",
-   24,
+   25,
    8
   ],
   [
    "Houston Rockets",
    22,
-   9
-  ],
-  [
-   "Memphis Grizzlies",
-   22,
-   12
+   10
   ],
   [
    "Minnesota Timberwolves",
@@ -936,8 +943,13 @@
   ],
   [
    "Dallas Mavericks",
-   19,
+   20,
    11
+  ],
+  [
+   "Memphis Grizzlies",
+   22,
+   13
   ],
   [
    "Denver Nuggets",
@@ -946,12 +958,12 @@
   ],
   [
    "Oklahoma City Thunder",
-   18,
+   19,
    14
   ],
   [
    "Portland Trail Blazers",
-   17,
+   18,
    15
   ],
   [
@@ -977,12 +989,12 @@
   [
    "LA Clippers",
    6,
-   25
+   26
   ],
   [
    "Sacramento Kings",
    4,
-   26
+   27
   ]
  ],
  "players": [
@@ -1052,19 +1064,6 @@
    "tp": 28.6
   },
   {
-   "name": "Jayson Tatum",
-   "team": "Boston Celtics",
-   "gp": 28,
-   "min": 35.1,
-   "pts": 27.8,
-   "reb": 7.0,
-   "ast": 6.9,
-   "stl": 1.1,
-   "blk": 0.7,
-   "fg": 43.3,
-   "tp": 35.7
-  },
-  {
    "name": "Cooper Flagg",
    "team": "Dallas Mavericks",
    "gp": 29,
@@ -1076,6 +1075,19 @@
    "blk": 1.0,
    "fg": 49.3,
    "tp": 29.9
+  },
+  {
+   "name": "Jayson Tatum",
+   "team": "Boston Celtics",
+   "gp": 29,
+   "min": 35.0,
+   "pts": 27.6,
+   "reb": 6.9,
+   "ast": 6.9,
+   "stl": 1.1,
+   "blk": 0.7,
+   "fg": 43.1,
+   "tp": 35.4
   },
   {
    "name": "Giannis Antetokounmpo",
@@ -1093,28 +1105,28 @@
   {
    "name": "Devin Booker",
    "team": "Phoenix Suns",
-   "gp": 31,
-   "min": 35.1,
-   "pts": 26.6,
-   "reb": 3.1,
+   "gp": 32,
+   "min": 35.2,
+   "pts": 26.8,
+   "reb": 3.0,
    "ast": 4.9,
    "stl": 1.0,
    "blk": 0.2,
-   "fg": 45.4,
-   "tp": 35.0
+   "fg": 45.9,
+   "tp": 35.7
   },
   {
    "name": "Jamal Murray",
    "team": "Denver Nuggets",
-   "gp": 29,
+   "gp": 30,
    "min": 35.8,
-   "pts": 26.6,
+   "pts": 26.3,
    "reb": 4.4,
-   "ast": 5.5,
-   "stl": 1.3,
-   "blk": 0.9,
-   "fg": 50.3,
-   "tp": 43.8
+   "ast": 5.6,
+   "stl": 1.4,
+   "blk": 1.0,
+   "fg": 49.6,
+   "tp": 43.3
   },
   {
    "name": "Jalen Brunson",
@@ -1145,15 +1157,15 @@
   {
    "name": "Donovan Mitchell",
    "team": "Cleveland Cavaliers",
-   "gp": 31,
+   "gp": 32,
    "min": 34.2,
-   "pts": 25.3,
+   "pts": 25.2,
    "reb": 4.2,
    "ast": 5.2,
    "stl": 1.6,
-   "blk": 0.4,
-   "fg": 49.1,
-   "tp": 35.8
+   "blk": 0.3,
+   "fg": 48.7,
+   "tp": 35.1
   },
   {
    "name": "Darius Acuff Jr.",
@@ -1223,15 +1235,15 @@
   {
    "name": "Nikola Jokić",
    "team": "Denver Nuggets",
-   "gp": 30,
+   "gp": 31,
    "min": 35.7,
-   "pts": 23.3,
-   "reb": 10.0,
-   "ast": 9.2,
+   "pts": 23.5,
+   "reb": 9.9,
+   "ast": 8.9,
    "stl": 1.5,
-   "blk": 0.8,
-   "fg": 53.0,
-   "tp": 32.2
+   "blk": 0.7,
+   "fg": 52.7,
+   "tp": 33.3
   },
   {
    "name": "Alperen Şengün",
@@ -1247,10 +1259,24 @@
    "tp": 40.0
   }
  ],
- "playersAsOf": "Stand 29.12. früh (Spiele bis ca. 27.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
+ "playersAsOf": "Stand 30.12. früh (Spiele bis ca. 28.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "Mo 28.12. / 14. Spieltag",
+  "resultsLabel": "Di 29.12. / 14. Spieltag",
   "results": [
+   {
+    "away": "Science City Jena",
+    "home": "Würzburg Baskets",
+    "as": 85,
+    "hs": 83,
+    "note": "14. Spieltag · Di 29.12."
+   },
+   {
+    "away": "Mitteldeutscher BC",
+    "home": "Gladiators Trier",
+    "as": 84,
+    "hs": 106,
+    "note": "14. Spieltag · Di 29.12."
+   },
    {
     "away": "MHP Riesen Ludwigsburg",
     "home": "FC Bayern München",
@@ -1306,77 +1332,36 @@
     "as": 85,
     "hs": 90,
     "note": "13. Spieltag · Sa 26.12."
-   },
-   {
-    "away": "FC Bayern München",
-    "home": "Phoenix Hagen",
-    "as": 91,
-    "hs": 93,
-    "note": "13. Spieltag · Sa 26.12."
-   },
-   {
-    "away": "Löwen Braunschweig",
-    "home": "Rostock Seawolves",
-    "as": 109,
-    "hs": 106,
-    "note": "13. Spieltag · Sa 26.12."
    }
   ],
   "featured": 0,
   "news": [
    {
     "tag": "14. Spieltag",
-    "text": "Bayern gewinnt das Montagsspiel gegen Ludwigsburg 96:90 und hat nun zwölf Siege bei zwei Niederlagen."
+    "text": "Trier gewinnt am Dienstag 106:84 gegen den MBC, Jena siegt 85:83 in Würzburg."
    },
    {
     "tag": "Tabelle",
-    "text": "Die Münchner führen mit drei Siegen mehr vor Rostock und Ludwigsburg, die Riesen haben ein Spiel mehr ausgetragen."
+    "text": "Bayern (12:2) führt vor Rostock und Trier (je 9:4), Ludwigsburg ist mit 9:5 nun Vierter."
    },
    {
     "tag": "Heute",
-    "text": "Am Dienstag empfängt Trier um 18:30 Uhr den MBC, um 20 Uhr spielt Würzburg gegen Schlusslicht Jena."
-   },
-   {
-    "tag": "Mittwoch",
-    "text": "Drei Partien am 30.12.: Braunschweig gegen Hamburg sowie Bonn gegen Hagen und Vechta gegen Oldenburg."
+    "text": "Drei Partien am Mittwoch: Braunschweig gegen Hamburg um 18:30 Uhr, dazu Bonn gegen Hagen und Vechta gegen Oldenburg um 20 Uhr."
    },
    {
     "tag": "Silvester",
     "text": "Zum Jahresabschluss empfängt ALBA Berlin am 31.12. um 14 Uhr die Rostock Seawolves."
    },
    {
-    "tag": "Derby",
-    "text": "Würzburg gewann am Sonntag das Frankenderby in Bamberg deutlich mit 96:81."
+    "tag": "15. Spieltag",
+    "text": "Am 2. Januar empfängt Bayern um 15 Uhr Ulm (Dyn Topspiel), am 4. Januar folgt das Nachholspiel in Trier."
    },
    {
     "tag": "Topscorer",
-    "text": "Spencer Reaves (MBC) führt die Scorerliste mit 19,1 Punkten an; Ishmael Leggett (Ludwigsburg) hat sich auf 17,2 Punkte verbessert."
+    "text": "Spencer Reaves (MBC) führt die Scorerliste weiter an, nach dem Spiel in Trier mit 18,5 Punkten im Schnitt."
    }
   ],
   "days": [
-   {
-    "label": "Di 29.12. – 14. Spieltag",
-    "games": [
-     {
-      "away": "Mitteldeutscher BC",
-      "home": "Gladiators Trier",
-      "iso": "2026-12-29T17:30:00Z",
-      "time": "18:30",
-      "tv": [
-       "dyn"
-      ]
-     },
-     {
-      "away": "Science City Jena",
-      "home": "Würzburg Baskets",
-      "iso": "2026-12-29T19:00:00Z",
-      "time": "20:00",
-      "tv": [
-       "dyn"
-      ]
-     }
-    ]
-   },
    {
     "label": "Mi 30.12. – 14. Spieltag",
     "games": [
@@ -1408,18 +1393,23 @@
       ]
      }
     ]
+   },
+   {
+    "label": "Do 31.12. – 14. Spieltag",
+    "games": [
+     {
+      "away": "Rostock Seawolves",
+      "home": "ALBA Berlin",
+      "iso": "2026-12-31T13:00:00Z",
+      "time": "14:00",
+      "tv": [
+       "dyn"
+      ]
+     }
+    ]
    }
   ],
   "broadcasts": [
-   {
-    "away": "Rostock Seawolves",
-    "home": "ALBA Berlin",
-    "iso": "2026-12-31T13:00:00Z",
-    "time": "14:00",
-    "tv": [
-     "dyn"
-    ]
-   },
    {
     "away": "ratiopharm Ulm",
     "home": "FC Bayern München",
@@ -1628,16 +1618,16 @@
     108
    ],
    [
+    "Gladiators Trier",
+    9,
+    4,
+    107
+   ],
+   [
     "MHP Riesen Ludwigsburg",
     9,
     5,
     36
-   ],
-   [
-    "Gladiators Trier",
-    8,
-    4,
-    85
    ],
    [
     "Telekom Baskets Bonn",
@@ -1666,8 +1656,8 @@
    [
     "Mitteldeutscher BC",
     7,
-    6,
-    -5
+    7,
+    -27
    ],
    [
     "Chemnitz 99ers",
@@ -1688,16 +1678,16 @@
     -44
    ],
    [
-    "Würzburg Baskets",
-    5,
-    8,
-    -19
-   ],
-   [
     "Veolia Towers Hamburg",
     5,
     8,
     -83
+   ],
+   [
+    "Würzburg Baskets",
+    5,
+    9,
+    -21
    ],
    [
     "Phoenix Hagen",
@@ -1712,53 +1702,48 @@
     -140
    ],
    [
+    "Science City Jena",
+    4,
+    10,
+    -150
+   ],
+   [
     "Löwen Braunschweig",
     4,
     10,
     -164
-   ],
-   [
-    "Science City Jena",
-    3,
-    10,
-    -152
    ]
   ],
   "highlights": [
    {
-    "title": "Bayern meldet sich zurück",
-    "text": "Zwei Tage nach der Niederlage in Hagen gewinnt der Tabellenführer das Verfolgerduell gegen Ludwigsburg 96:90.",
+    "title": "Jena gewinnt in Würzburg",
+    "text": "Schlusslicht Science City Jena siegt knapp mit 85:83 bei den Würzburg Baskets und holt den vierten Saisonsieg.",
     "game": 0
    },
    {
-    "title": "Würzburg gewinnt in Bamberg",
-    "text": "Die Würzburg Baskets setzen sich im Frankenderby deutlich mit 96:81 in Bamberg durch.",
+    "title": "Trier deklassiert den MBC",
+    "text": "Die Gladiators Trier schlagen den Mitteldeutschen BC deutlich mit 106:84 und ziehen in der Tabelle an Ludwigsburg vorbei auf Rang drei.",
     "game": 1
    },
    {
-    "title": "Jena siegt nach Verlängerung",
-    "text": "Science City Jena schlägt Oldenburg 89:83 nach Overtime und feiert den dritten Saisonsieg.",
+    "title": "Bayern gewinnt das Verfolgerduell",
+    "text": "Der Tabellenführer setzte sich am Montag mit 96:90 gegen Ludwigsburg durch.",
     "game": 2
-   },
-   {
-    "title": "Hamburg schlägt ALBA",
-    "text": "Die Veolia Towers gewinnen das Dyn-Topspiel gegen ALBA Berlin mit 95:91.",
-    "game": 3
    }
   ],
   "players": [
    {
     "name": "Spencer Reaves",
     "team": "Mitteldeutscher BC",
-    "gp": 10,
-    "min": 31.0,
-    "pts": 19.1,
-    "reb": 2.3,
+    "gp": 11,
+    "min": 30.3,
+    "pts": 18.5,
+    "reb": 2.2,
     "ast": 3.1,
-    "stl": 0.8,
+    "stl": 0.7,
     "blk": 0.1,
-    "fg": 47.6,
-    "tp": 46.2
+    "fg": 47.1,
+    "tp": 45.7
    },
    {
     "name": "Phlandrous Fleming Jr.",
@@ -1855,7 +1840,7 @@
     "name": "Matt Lewis",
     "team": "Rasta Vechta",
     "gp": 13,
-    "min": 27.3,
+    "min": 27.4,
     "pts": 16.1,
     "reb": 3.2,
     "ast": 2.0,
@@ -1863,19 +1848,6 @@
     "blk": 0.0,
     "fg": 48.2,
     "tp": 42.6
-   },
-   {
-    "name": "Jordan Roland",
-    "team": "Gladiators Trier",
-    "gp": 12,
-    "min": 25.3,
-    "pts": 16.0,
-    "reb": 3.0,
-    "ast": 3.2,
-    "stl": 1.1,
-    "blk": 0.1,
-    "fg": 42.5,
-    "tp": 38.1
    },
    {
     "name": "Stefan Smith",
@@ -1889,6 +1861,19 @@
     "blk": 0.1,
     "fg": 41.7,
     "tp": 29.7
+   },
+   {
+    "name": "Jordan Roland",
+    "team": "Gladiators Trier",
+    "gp": 12,
+    "min": 25.3,
+    "pts": 16.0,
+    "reb": 3.0,
+    "ast": 3.2,
+    "stl": 1.1,
+    "blk": 0.1,
+    "fg": 42.5,
+    "tp": 38.1
    },
    {
     "name": "Eli Brooks",
@@ -2008,7 +1993,7 @@
     "tp": 35.4
    }
   ],
-  "playersAsOf": "Stand 29.12. (inkl. Montagsspiel des 14. Spieltags) · Quelle: easycredit-bbl.de",
+  "playersAsOf": "Stand 30.12. (Plätze 1–10 inkl. Dienstagsspiele; Plätze 11–20 Stand 29.12.) · Quelle: easycredit-bbl.de",
   "rosters": {
    "FC Bayern München": [
     {
@@ -4640,7 +4625,7 @@
    ]
   },
   "rostersAsOf": "Stand 28.12. (nach dem 13. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-29T18:02:41+01:00"
+  "updated": "2026-12-30T07:11:55+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4874,7 +4859,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-29T18:02:41+01:00",
+  "updated": "2026-12-30T07:11:55+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6461,7 +6446,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 29.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 30.12.2026 (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Dallas Mavericks": [
