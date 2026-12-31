@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:32:02+01:00",
+ "updated": "2026-12-31T18:01:56+01:00",
  "resultsLabel": "Mi 30.12. / Nacht auf Do",
  "results": [
   {
@@ -89,20 +89,24 @@
    "text": "Miles McBride (Leistenprobleme) bleibt während des fünf Spiele langen Roadtrips in New York, Jordan Clarkson ist dagegen zurück."
   },
   {
-   "tag": "Pistons",
-   "text": "Center Jalen Duren feierte gegen New Orleans mit Minutenbegrenzung sein Comeback nach langer Oberschenkelverletzung."
-  },
-  {
    "tag": "LeBron",
    "text": "LeBron James legte am Vorabend seines 42. Geburtstags in nur 23 Minuten ein Triple-Double gegen Sacramento auf."
   },
   {
-   "tag": "Heat",
-   "text": "Miami steckt in der zweiten Serie mit vier Niederlagen, Erik Spoelstra setzte Wiggins, Portis und Conwell zeitweise auf die Bank."
-  },
-  {
    "tag": "Raptors",
    "text": "Toronto war für Anthony Davis nie ernsthaft im Rennen und prüft nun, ob ein Paket mit RJ Barrett für einen Star möglich ist."
+  },
+  {
+   "tag": "Warriors",
+   "text": "Brandin Podziemski musste nach seinen 26 Punkten gegen Houston mit Hüftproblemen raus und wird per MRT untersucht."
+  },
+  {
+   "tag": "76ers",
+   "text": "Entwarnung bei VJ Edgecombe: Nach seinem harten Sturz in Phoenix zeigten die Röntgenbilder keinen Befund am Rücken."
+  },
+  {
+   "tag": "Thunder",
+   "text": "Oklahoma City hat wegen Ajay Mitchells Saison-Aus (Knieverletzung) eine Ausnahmegenehmigung für einen Ersatzspieler beantragt."
   }
  ],
  "days": [
@@ -1247,8 +1251,15 @@
  ],
  "playersAsOf": "Stand 31.12. früh (Spiele bis ca. 29.12.) · Quelle: Basketball-Reference · nach Punkten pro Spiel, mind. 7 Spiele",
  "bbl": {
-  "resultsLabel": "Mi 30.12. / 14. Spieltag",
+  "resultsLabel": "Do 31.12. / 14. Spieltag",
   "results": [
+   {
+    "away": "Rostock Seawolves",
+    "home": "ALBA Berlin",
+    "as": 97,
+    "hs": 86,
+    "note": "14. Spieltag · Do 31.12."
+   },
    {
     "away": "Veolia Towers Hamburg",
     "home": "Löwen Braunschweig",
@@ -1311,32 +1322,25 @@
     "as": 91,
     "hs": 95,
     "note": "13. Spieltag · So 27.12."
-   },
-   {
-    "away": "Telekom Baskets Bonn",
-    "home": "Rasta Vechta",
-    "as": 78,
-    "hs": 83,
-    "note": "13. Spieltag · Sa 26.12."
    }
   ],
-  "featured": 2,
+  "featured": 0,
   "news": [
+   {
+    "tag": "Silvester",
+    "text": "Rostock beendet das Jahr mit einem 97:86-Auswärtssieg bei ALBA Berlin und klettert auf Platz zwei."
+   },
    {
     "tag": "14. Spieltag",
     "text": "Bonn schlägt Hagen 90:74, Vechta besiegt Oldenburg 105:86 und Hamburg gewinnt 91:74 in Braunschweig."
    },
    {
-    "tag": "Silvester",
-    "text": "Zum Jahresabschluss empfängt ALBA Berlin am Donnerstag um 14 Uhr die Rostock Seawolves."
-   },
-   {
     "tag": "Tabelle",
-    "text": "Bayern (12:2) führt vor Rostock und Trier (je 9:4), Bonn ist mit 9:5 nun Vierter vor Ludwigsburg."
+    "text": "Bayern (12:2) führt vor Rostock (10:4) und Trier (9:4); ALBA fällt nach der Heimpleite auf eine Bilanz von 8:7."
    },
    {
     "tag": "Keller",
-    "text": "Braunschweig ist nach der 15. Saisonpartie mit 4:11 Siegen Letzter, Jena, Oldenburg und Hagen stehen bei je vier Siegen."
+    "text": "Braunschweig ist mit 4:11 Siegen Letzter, Jena, Oldenburg und Hagen stehen bei je vier Siegen."
    },
    {
     "tag": "Topspiel",
@@ -1344,24 +1348,10 @@
    },
    {
     "tag": "Nachholspiele",
-    "text": "Die Partien Bamberg – Chemnitz (22.1.) und Frankfurt – Ulm (27.1.) aus dem 14. Spieltag werden nachgeholt, Trier – Bayern steigt am 4.1."
+    "text": "Trier – Bayern steigt am 4.1., die Partien Bamberg – Chemnitz (22.1.) und Frankfurt – Ulm (27.1.) aus dem 14. Spieltag werden nachgeholt."
    }
   ],
   "days": [
-   {
-    "label": "Do 31.12. – 14. Spieltag",
-    "games": [
-     {
-      "away": "Rostock Seawolves",
-      "home": "ALBA Berlin",
-      "iso": "2026-12-31T13:00:00Z",
-      "time": "14:00",
-      "tv": [
-       "dyn"
-      ]
-     }
-    ]
-   },
    {
     "label": "Sa 2.1. – 15. Spieltag",
     "games": [
@@ -1421,36 +1411,41 @@
       ]
      }
     ]
+   },
+   {
+    "label": "So 3.1. – 15. Spieltag",
+    "games": [
+     {
+      "away": "Phoenix Hagen",
+      "home": "Mitteldeutscher BC",
+      "iso": "2027-01-03T14:00:00Z",
+      "time": "15:00",
+      "tv": [
+       "dyn"
+      ]
+     },
+     {
+      "away": "Löwen Braunschweig",
+      "home": "EWE Baskets Oldenburg",
+      "iso": "2027-01-03T15:30:00Z",
+      "time": "16:30",
+      "tv": [
+       "dyn"
+      ]
+     },
+     {
+      "away": "ALBA Berlin",
+      "home": "Science City Jena",
+      "iso": "2027-01-03T17:00:00Z",
+      "time": "18:00",
+      "tv": [
+       "dyn"
+      ]
+     }
+    ]
    }
   ],
   "broadcasts": [
-   {
-    "away": "Phoenix Hagen",
-    "home": "Mitteldeutscher BC",
-    "iso": "2027-01-03T14:00:00Z",
-    "time": "15:00",
-    "tv": [
-     "dyn"
-    ]
-   },
-   {
-    "away": "Löwen Braunschweig",
-    "home": "EWE Baskets Oldenburg",
-    "iso": "2027-01-03T15:30:00Z",
-    "time": "16:30",
-    "tv": [
-     "dyn"
-    ]
-   },
-   {
-    "away": "ALBA Berlin",
-    "home": "Science City Jena",
-    "iso": "2027-01-03T17:00:00Z",
-    "time": "18:00",
-    "tv": [
-     "dyn"
-    ]
-   },
    {
     "away": "FC Bayern München",
     "home": "Gladiators Trier",
@@ -1653,9 +1648,9 @@
    ],
    [
     "Rostock Seawolves",
-    9,
+    10,
     4,
-    108
+    119
    ],
    [
     "Gladiators Trier",
@@ -1678,8 +1673,8 @@
    [
     "ALBA Berlin",
     8,
-    6,
-    28
+    7,
+    17
    ],
    [
     "Skyliners Frankfurt",
@@ -1756,24 +1751,24 @@
   ],
   "highlights": [
    {
+    "title": "Rostock gewinnt in Berlin",
+    "text": "Die Seawolves setzen sich am Silvestertag mit 97:86 bei ALBA Berlin durch und sind nun alleiniger Tabellenzweiter.",
+    "game": 0
+   },
+   {
     "title": "Vechta überrollt Oldenburg",
     "text": "Rasta Vechta gewinnt das Niedersachsen-Derby gegen die EWE Baskets deutlich mit 105:86.",
-    "game": 2
+    "game": 3
    },
    {
     "title": "Bonn souverän gegen Hagen",
     "text": "Die Telekom Baskets schlagen Phoenix Hagen 90:74 und springen auf Rang vier.",
-    "game": 1
+    "game": 2
    },
    {
     "title": "Hamburg siegt in Braunschweig",
     "text": "Die Veolia Towers gewinnen beim Tabellenletzten mit 91:74.",
-    "game": 0
-   },
-   {
-    "title": "Trier deklassiert den MBC",
-    "text": "Die Gladiators Trier schlagen den Mitteldeutschen BC am Dienstag deutlich mit 106:84.",
-    "game": 4
+    "game": 1
    }
   ],
   "players": [
@@ -4670,7 +4665,7 @@
    ]
   },
   "rostersAsOf": "Stand 28.12. (nach dem 13. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2026-12-31T06:32:02+01:00"
+  "updated": "2026-12-31T18:01:56+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4904,7 +4899,7 @@
     -28
    ]
   ],
-  "updated": "2026-12-31T06:32:02+01:00",
+  "updated": "2026-12-31T18:01:56+01:00",
   "groups": [
    {
     "name": "Gruppe K",
@@ -6491,7 +6486,7 @@
     ]
    }
   ],
-  "groupsNote": "Stand 31.12.2026 früh (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
+  "groupsNote": "Stand 31.12.2026 abends (keine neuen Spiele seit dem 1.12.; nächstes Fenster Ende Februar 2027), Tabellen inkl. 1. Runde. Quellen: sportschau.de, fiba.basketball."
  },
  "rosters": {
   "Dallas Mavericks": [
