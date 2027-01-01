@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:02:37+01:00",
+ "updated": "2027-01-01T18:01:36+01:00",
  "resultsLabel": "Do 31.12. / Nacht auf Fr",
  "results": [
   {
@@ -92,10 +92,6 @@
   },
   {
    "tag": "Wizards",
-   "text": "Washington will Draymond Green laut Berichten nicht herauskaufen, der Forward ist derzeit aber nicht beim Team."
-  },
-  {
-   "tag": "Wizards",
    "text": "Kristaps Porziņģis und die Wizards stehen vor einer Einigung über einen Buyout."
   },
   {
@@ -125,6 +121,18 @@
   {
    "tag": "Celtics",
    "text": "Boston (25-8) führt nach 13 Siegen in Serie den Osten an, die Spurs (30-6) sind weiter das beste Team der Liga."
+  },
+  {
+   "tag": "Knicks",
+   "text": "Nach der klaren Niederlage in Phoenix stehen die Knicks nur noch bei einer ausgeglichenen Bilanz, Coach Mike Brown bemängelt vor allem die Arbeit am offensiven Brett."
+  },
+  {
+   "tag": "Nets",
+   "text": "Ein Wechsel von Domantas Sabonis nach Brooklyn gilt laut Berichten als unwahrscheinlich."
+  },
+  {
+   "tag": "Heat",
+   "text": "Erik Spoelstra hat Miamis Rotation umgebaut, Myron Gardner rückte in die Startformation – gegen Oklahoma City reichte es trotzdem nicht."
   }
  ],
  "days": [
@@ -275,8 +283,8 @@
    "tv": []
   },
   {
-   "away": "Los Angeles Lakers",
-   "home": "Toronto Raptors",
+   "away": "Cleveland Cavaliers",
+   "home": "Houston Rockets",
    "iso": "2027-01-04T00:00:00Z",
    "tv": []
   },
@@ -287,8 +295,8 @@
    "tv": []
   },
   {
-   "away": "Cleveland Cavaliers",
-   "home": "Houston Rockets",
+   "away": "Los Angeles Lakers",
+   "home": "Toronto Raptors",
    "iso": "2027-01-04T00:00:00Z",
    "tv": []
   },
@@ -305,18 +313,18 @@
    "tv": []
   },
   {
+   "away": "Atlanta Hawks",
+   "home": "Philadelphia 76ers",
+   "iso": "2027-01-05T00:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Chicago Bulls",
    "home": "Indiana Pacers",
    "iso": "2027-01-05T00:00:00Z",
    "tv": [
     "sky"
    ]
-  },
-  {
-   "away": "Atlanta Hawks",
-   "home": "Philadelphia 76ers",
-   "iso": "2027-01-05T00:00:00Z",
-   "tv": []
   },
   {
    "away": "Dallas Mavericks",
@@ -349,12 +357,6 @@
    "tv": []
   },
   {
-   "away": "Toronto Raptors",
-   "home": "Cleveland Cavaliers",
-   "iso": "2027-01-06T00:00:00Z",
-   "tv": []
-  },
-  {
    "away": "LA Clippers",
    "home": "Orlando Magic",
    "iso": "2027-01-06T00:00:00Z",
@@ -363,6 +365,12 @@
   {
    "away": "Los Angeles Lakers",
    "home": "Washington Wizards",
+   "iso": "2027-01-06T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Toronto Raptors",
+   "home": "Cleveland Cavaliers",
    "iso": "2027-01-06T00:00:00Z",
    "tv": []
   },
@@ -387,6 +395,12 @@
    ]
   },
   {
+   "away": "Detroit Pistons",
+   "home": "Sacramento Kings",
+   "iso": "2027-01-06T03:00:00Z",
+   "tv": []
+  },
+  {
    "away": "Phoenix Suns",
    "home": "Denver Nuggets",
    "iso": "2027-01-06T03:00:00Z",
@@ -395,9 +409,9 @@
    ]
   },
   {
-   "away": "Detroit Pistons",
-   "home": "Sacramento Kings",
-   "iso": "2027-01-06T03:00:00Z",
+   "away": "Oklahoma City Thunder",
+   "home": "Philadelphia 76ers",
+   "iso": "2027-01-07T00:30:00Z",
    "tv": []
   },
   {
@@ -407,20 +421,14 @@
    "tv": []
   },
   {
-   "away": "Oklahoma City Thunder",
-   "home": "Philadelphia 76ers",
-   "iso": "2027-01-07T00:30:00Z",
+   "away": "Indiana Pacers",
+   "home": "San Antonio Spurs",
+   "iso": "2027-01-07T01:00:00Z",
    "tv": []
   },
   {
    "away": "Portland Trail Blazers",
    "home": "New Orleans Pelicans",
-   "iso": "2027-01-07T01:00:00Z",
-   "tv": []
-  },
-  {
-   "away": "Indiana Pacers",
-   "home": "San Antonio Spurs",
    "iso": "2027-01-07T01:00:00Z",
    "tv": []
   },
@@ -431,8 +439,8 @@
    "tv": []
   },
   {
-   "away": "Indiana Pacers",
-   "home": "Atlanta Hawks",
+   "away": "Cleveland Cavaliers",
+   "home": "Orlando Magic",
    "iso": "2027-01-08T00:00:00Z",
    "tv": []
   },
@@ -443,8 +451,8 @@
    "tv": []
   },
   {
-   "away": "Cleveland Cavaliers",
-   "home": "Orlando Magic",
+   "away": "Indiana Pacers",
+   "home": "Atlanta Hawks",
    "iso": "2027-01-08T00:00:00Z",
    "tv": []
   },
@@ -469,14 +477,14 @@
    ]
   },
   {
-   "away": "Portland Trail Blazers",
-   "home": "Dallas Mavericks",
+   "away": "LA Clippers",
+   "home": "Milwaukee Bucks",
    "iso": "2027-01-08T01:00:00Z",
    "tv": []
   },
   {
-   "away": "LA Clippers",
-   "home": "Milwaukee Bucks",
+   "away": "Portland Trail Blazers",
+   "home": "Dallas Mavericks",
    "iso": "2027-01-08T01:00:00Z",
    "tv": []
   },
@@ -484,12 +492,6 @@
    "away": "Memphis Grizzlies",
    "home": "Houston Rockets",
    "iso": "2027-01-08T01:30:00Z",
-   "tv": []
-  },
-  {
-   "away": "Detroit Pistons",
-   "home": "Golden State Warriors",
-   "iso": "2027-01-08T03:00:00Z",
    "tv": []
   },
   {
@@ -503,6 +505,12 @@
   {
    "away": "Chicago Bulls",
    "home": "Sacramento Kings",
+   "iso": "2027-01-08T03:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Detroit Pistons",
+   "home": "Golden State Warriors",
    "iso": "2027-01-08T03:00:00Z",
    "tv": []
   },
@@ -525,14 +533,14 @@
    "tv": []
   },
   {
-   "away": "Orlando Magic",
-   "home": "New Orleans Pelicans",
+   "away": "Memphis Grizzlies",
+   "home": "San Antonio Spurs",
    "iso": "2027-01-09T01:00:00Z",
    "tv": []
   },
   {
-   "away": "Memphis Grizzlies",
-   "home": "San Antonio Spurs",
+   "away": "Orlando Magic",
+   "home": "New Orleans Pelicans",
    "iso": "2027-01-09T01:00:00Z",
    "tv": []
   },
@@ -597,8 +605,8 @@
    "tv": []
   },
   {
-   "away": "Utah Jazz",
-   "home": "Detroit Pistons",
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies",
    "iso": "2027-01-10T23:00:00Z",
    "tv": []
   },
@@ -621,8 +629,8 @@
    "tv": []
   },
   {
-   "away": "Dallas Mavericks",
-   "home": "Memphis Grizzlies",
+   "away": "Utah Jazz",
+   "home": "Detroit Pistons",
    "iso": "2027-01-10T23:00:00Z",
    "tv": []
   },
@@ -639,14 +647,14 @@
    "tv": []
   },
   {
-   "away": "Brooklyn Nets",
-   "home": "Indiana Pacers",
+   "away": "Atlanta Hawks",
+   "home": "Washington Wizards",
    "iso": "2027-01-12T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Atlanta Hawks",
-   "home": "Washington Wizards",
+   "away": "Brooklyn Nets",
+   "home": "Indiana Pacers",
    "iso": "2027-01-12T00:00:00Z",
    "tv": []
   },
@@ -687,12 +695,6 @@
    "tv": []
   },
   {
-   "away": "Washington Wizards",
-   "home": "Philadelphia 76ers",
-   "iso": "2027-01-13T01:00:00Z",
-   "tv": []
-  },
-  {
    "away": "Dallas Mavericks",
    "home": "Memphis Grizzlies",
    "iso": "2027-01-13T01:00:00Z",
@@ -701,6 +703,12 @@
   {
    "away": "Denver Nuggets",
    "home": "Milwaukee Bucks",
+   "iso": "2027-01-13T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Philadelphia 76ers",
    "iso": "2027-01-13T01:00:00Z",
    "tv": []
   },
@@ -729,14 +737,14 @@
    "tv": []
   },
   {
-   "away": "New York Knicks",
-   "home": "Boston Celtics",
+   "away": "Milwaukee Bucks",
+   "home": "Indiana Pacers",
    "iso": "2027-01-14T00:00:00Z",
    "tv": []
   },
   {
-   "away": "Milwaukee Bucks",
-   "home": "Indiana Pacers",
+   "away": "New York Knicks",
+   "home": "Boston Celtics",
    "iso": "2027-01-14T00:00:00Z",
    "tv": []
   },
@@ -772,6 +780,54 @@
     "prime"
    ],
    "tag": "NBA Paris Game"
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Philadelphia 76ers",
+   "iso": "2027-01-15T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Detroit Pistons",
+   "iso": "2027-01-15T00:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Miami Heat",
+   "home": "New York Knicks",
+   "iso": "2027-01-15T00:30:00Z",
+   "tv": []
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "home": "Chicago Bulls",
+   "iso": "2027-01-15T01:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Charlotte Hornets",
+   "home": "Utah Jazz",
+   "iso": "2027-01-15T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Memphis Grizzlies",
+   "home": "Denver Nuggets",
+   "iso": "2027-01-15T02:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Sacramento Kings",
+   "iso": "2027-01-15T03:00:00Z",
+   "tv": []
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Los Angeles Lakers",
+   "iso": "2027-01-15T03:00:00Z",
+   "tv": []
   },
   {
    "away": "San Antonio Spurs",
@@ -4637,7 +4693,7 @@
    ]
   },
   "rostersAsOf": "Stand 28.12. (nach dem 13. Spieltag) · Quelle: easycredit-bbl.de",
-  "updated": "2027-01-01T06:02:37+01:00"
+  "updated": "2027-01-01T18:01:36+01:00"
  },
  "dbb": {
   "broadcasts": [],
@@ -4871,7 +4927,7 @@
     -28
    ]
   ],
-  "updated": "2027-01-01T06:02:37+01:00",
+  "updated": "2027-01-01T18:01:36+01:00",
   "groups": [
    {
     "name": "Gruppe K",
